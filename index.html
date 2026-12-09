@@ -492,7 +492,7 @@ const go=v=>{if(!views.some(x=>x.dataset.v===v))v='inicio';
   document.body.classList.toggle('home',v==='inicio');foot.style.display=v==='inicio'?'none':'';
   document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.dataset.go===v));
   document.documentElement.style.scrollBehavior='auto';scrollTo(0,0);document.documentElement.style.scrollBehavior='';
-  onScroll();window.bmjTrack&&bmjTrack('page_view',{page_title:'BMJ · '+v,page_location:location.origin+location.pathname+'#'+v})};
+  onScroll()};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();const v=a.dataset.go;go(v);try{if(location.hash!=='#'+v)location.hash=v}catch(err){}});
 addEventListener('hashchange',()=>go(location.hash.slice(1)||'inicio'));
 document.getElementById('wab').href=wa('Hola BMJ, quiero información sobre una web para mi negocio.');
@@ -538,7 +538,7 @@ go(location.hash.slice(1)||'inicio');
 <script>
 // ===== Google Analytics 4 con consentimiento =====
 // Pega aquí tu ID de medición de GA4 (formato G-XXXXXXXXXX). Vacío = sin Analytics, sin cookies y sin aviso.
-const GA_ID='';
+const GA_ID='G-HSQXF5BW8B';
 (()=>{
   const K='bmj_consent',ck=document.getElementById('ck');
   const get=()=>{try{return localStorage.getItem(K)}catch(e){return null}};
@@ -547,9 +547,8 @@ const GA_ID='';
   window.bmjTrack=(n,p)=>{if(on&&window.gtag)gtag('event',n,p||{})};
   const load=()=>{if(on||!GA_ID)return;on=true;
     window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
-    gtag('js',new Date());gtag('config',GA_ID,{anonymize_ip:true,send_page_view:false});
-    const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);
-    gtag('event','page_view',{page_title:document.title,page_location:location.href})};
+    gtag('js',new Date());gtag('config',GA_ID);
+    const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);};
   const ask=()=>{if(GA_ID)ck.classList.add('on')};
   document.getElementById('ckY').onclick=()=>{set('si');ck.classList.remove('on');load()};
   document.getElementById('ckN').onclick=()=>{set('no');ck.classList.remove('on');
