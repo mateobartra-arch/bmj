@@ -166,202 +166,116 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 </div>
 <div class="view" data-v="sistemas">
 <style>
+.sxh{padding:clamp(110px,14vh,160px) 0 40px}
 .sytag{display:inline-flex;align-items:center;gap:10px;font:500 12px "JetBrains Mono",monospace;letter-spacing:.22em;color:var(--gold);padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px #d9a35b55;background:#d9a35b12;margin-bottom:22px}
 .sytag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
-.syt{font-size:clamp(44px,8vw,112px);line-height:.92;letter-spacing:-.045em;font-weight:700;margin:0}
+.syt{font-size:clamp(46px,8.4vw,124px);line-height:.9;letter-spacing:-.045em;font-weight:700;margin:0}
 .syt em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
 .syt span{color:var(--gold)}
-.syl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:28px;align-items:start}
-.syl p{margin:0;color:var(--mut);font-size:18px;max-width:46ch}
-.bl{margin:0;padding:0;list-style:none;display:grid;gap:8px}
-.bl li{position:relative;padding-left:22px;color:#d8d3ca;font-size:15px;line-height:1.45}
-.bl li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:2px;background:var(--gold)}
-.bl li b{color:var(--ink);font-weight:600}
-.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border-radius:16px;overflow:hidden;margin:44px 0 10px}
-.flow div{background:var(--bg);padding:18px 16px}
-.flow i{font:normal 11px "JetBrains Mono",monospace;color:var(--gold)}
-.flow b{display:block;font-size:15px;margin:6px 0 4px}
-.flow span{font-size:13px;color:var(--mut);line-height:1.4;display:block}
-.case{padding:clamp(48px,6vw,80px) 0;border-bottom:1px solid var(--line)}
-.ch{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
-.ch .n{font:500 12px "JetBrains Mono",monospace;color:var(--gold);letter-spacing:.15em}
-.ch h3{margin:8px 0 0;font-size:clamp(30px,4vw,52px);line-height:1;letter-spacing:-.03em}
-.ch p{margin:0;color:var(--mut);max-width:40ch}
-.c3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
-.box2{border-radius:16px;padding:20px;box-shadow:inset 0 0 0 1px var(--line);background:var(--bg2)}
-.box2 h4{margin:0 0 12px;font:500 11px "JetBrains Mono",monospace;letter-spacing:.16em;color:var(--mut);text-transform:uppercase}
-.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
-.mod{border-radius:16px;padding:20px;box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .3s,background .3s}
-.mod:hover{box-shadow:inset 0 0 0 1px #d9a35b80;background:#d9a35b0a}
-.mod h5{margin:0 0 12px;font-size:17px;display:flex;align-items:center;gap:10px}
-.mod h5 i{font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#ffffff10;font-size:15px}
-.mod .bl li{font-size:14px}
-.two2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.chipz{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
-.chipz i{font-style:normal;font-size:12px;padding:5px 10px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);color:var(--mut)}
-/* mocks */
-.mk{border-radius:14px;overflow:hidden;background:#f4f5f7;color:#1d2433;box-shadow:0 30px 80px #000a,0 0 0 1px #ffffff14;font:12px/1.4 "Inter Tight",system-ui,sans-serif;user-select:none}
-.mk .bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#e6e8ec}
-.mk .bar i{width:9px;height:9px;border-radius:50%;background:#c9ccd3}
-.mk .bar em{margin-left:10px;font-style:normal;font-size:11px;color:#7a8190;background:#fff;border-radius:6px;padding:2px 10px}
-.mk .hd{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#16324f;color:#fff;font-weight:600}
-.mk .hd small{font-weight:400;opacity:.7}
-.mk .bd{padding:14px}
-.erp{display:grid;grid-template-columns:150px 1fr}
-.erp nav{background:#0f2238;color:#b8c4d6;padding:12px 8px;font-size:11px}
-.erp nav b{display:block;color:#5fd3a5;font-size:9px;letter-spacing:.12em;margin:11px 6px 4px}
-.erp nav span{display:block;padding:4px 7px;border-radius:5px}
-.erp nav .on{background:#ffffff1a;color:#fff}
-.kp{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:10px}
-.kp div{background:#fff;border-radius:9px;padding:9px 10px;box-shadow:0 1px 2px #0001}
-.kp span{display:block;color:#7a8190;font-size:9.5px;letter-spacing:.04em}
-.kp b{display:block;font-size:17px;margin-top:2px}
-.kp small{font-size:9.5px;font-weight:600}
-.up{color:#0f7b55}.dn{color:#b91c1c}
-.g2{display:grid;grid-template-columns:1.3fr 1fr;gap:8px}
-.pn{background:#fff;border-radius:9px;padding:10px 12px;box-shadow:0 1px 2px #0001}
-.pn h6{margin:0 0 8px;font-size:10px;letter-spacing:.1em;color:#6b7280}
-.bars{display:flex;align-items:flex-end;gap:7px;height:96px;padding-top:4px}
-.bars div{flex:1;display:flex;gap:2px;align-items:flex-end;height:100%}
-.bars i{flex:1;border-radius:3px 3px 0 0;background:#16324f}
-.bars i+i{background:#f4a259}
-.bx{display:flex;justify-content:space-between;font-size:9px;color:#9aa1ad;margin-top:4px}
-.lg2{display:flex;gap:10px;font-size:9.5px;color:#6b7280;margin-bottom:4px}.lg2 i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:-1px}
-.rows div{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-top:1px solid #eef1f5;font-size:10.5px}
-.rows div:first-child{border-top:0}
-.pill{display:inline-block;border-radius:999px;padding:1px 7px;font-size:9.5px;font-weight:600}
-.pill.ok{background:#dcfce7;color:#15803d}.pill.lo{background:#fef3c7;color:#b45309}.pill.no{background:#fee2e2;color:#b91c1c}
-.fl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
-.cal{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;font-size:10px}
-.cal th{background:#eef1f5;color:#6b7280;font-weight:500;padding:4px 2px}
-.cal td{border-top:1px solid #eef1f5;height:20px;text-align:center;padding:0 2px}
-.cal td:first-child{text-align:left;padding-left:8px;font-weight:600;width:62px}
-.c{display:inline-block;min-width:18px;border-radius:4px;font-size:9px;font-weight:700;padding:1px 3px;text-align:center}
-.c.r{background:#16324f;color:#fff}.c.a{background:#dbe9ff;color:#1d4ed8}.c.b{background:#ffe7c2;color:#b45309}.c.m{background:#ffe1e1;color:#b91c1c}.c.f{background:#e5e7eb;color:#4b5563}
-.leg{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px;font-size:9.5px;color:#6b7280}
-.k4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
-.k4 div{background:#fff;border-radius:8px;padding:8px 10px;box-shadow:0 1px 2px #0001}
-.k4 b{display:block;font-size:17px}.k4 span{color:#7a8190;font-size:10px}
-.syend{margin-top:56px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.syend p{margin:0;color:var(--mut);max-width:56ch;font-size:14px}
-@media(max-width:1000px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.mods,.c3{grid-template-columns:repeat(2,minmax(0,1fr))}.kp{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:720px){.syl,.two2{grid-template-columns:minmax(0,1fr)}.flow,.mods,.c3{grid-template-columns:minmax(0,1fr)}.erp{grid-template-columns:1fr}.erp nav{display:none}.kp{grid-template-columns:repeat(2,1fr)}.g2{grid-template-columns:1fr}.k4{grid-template-columns:repeat(2,1fr)}.syt em{-webkit-text-stroke:1px var(--ink)}}
+.sxr{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:30px}
+.sxr p{margin:0;color:var(--mut);font-size:18px;max-width:40ch}
+.roles{display:flex;gap:8px;flex-wrap:wrap}
+.roles span{font-size:14px;padding:9px 15px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);color:var(--ink)}
+.roles span b{color:var(--gold);font-weight:500;margin-right:6px;font:500 11px "JetBrains Mono",monospace}
+/* exhibition */
+.xp{position:relative;height:640vh}
+.xs{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:1700px;perspective-origin:50% 30%}
+.xs::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 45% at 62% 55%,#d9a35b1c,transparent 70%);pointer-events:none}
+.xk{position:absolute;left:max(5vw,20px);top:clamp(70px,11vh,110px);font:500 11px "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--mut);z-index:3}
+.xk b{color:var(--gold);font-weight:500}
+.xfr{position:absolute;left:50%;top:54%;width:min(60vw,calc((100vh - 250px)*2.07));aspect-ratio:1568/756;transform-style:preserve-3d;will-change:transform;border-radius:14px;background:#e9ecef;box-shadow:0 60px 140px #000c,0 0 0 1px #ffffff22;overflow:hidden;z-index:2}
+.xfr .xb{height:3.6%;min-height:18px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#dfe2e6}
+.xfr .xb i{width:9px;height:9px;border-radius:50%;background:#c3c7ce}
+.xfr .xb em{margin-left:10px;font:normal 11px "Inter Tight",sans-serif;color:#7a8190;background:#fff;border-radius:6px;padding:2px 12px}
+.xfr .xi{position:relative;height:96.4%}
+.xfr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.7,.2,1);transform:scale(1.04)}
+.xfr img.on{opacity:1;transform:none}
+.xc{position:absolute;left:max(5vw,20px);bottom:clamp(90px,14vh,140px);width:min(30vw,420px);z-index:3}
+.xc .n{font:500 clamp(54px,7vw,96px)/1 "Inter Tight",sans-serif;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px #ffffff55}
+.xc h3{margin:6px 0 10px;font-size:clamp(28px,3.2vw,46px);line-height:1;letter-spacing:-.03em}
+.xc p{margin:0;color:#cfc9bf;font-size:17px;line-height:1.45}
+.xc>div{transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.xc>div.out{opacity:0;transform:translateY(14px)}
+.xt{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;background:#141312e6;backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px #d9a35b55,0 20px 40px #0008;font-size:14px;white-space:nowrap;opacity:0;transform:translateY(10px) scale(.96);transition:opacity .4s,transform .5s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.xt::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.xt.on{opacity:1;transform:none}
+.xrail{position:absolute;right:max(5vw,20px);top:clamp(58px,9.5vh,96px);display:flex;gap:6px;z-index:3;padding:6px;border-radius:999px;background:#ffffff08;box-shadow:inset 0 0 0 1px var(--line)}
+.xrail button{font:500 12px "Inter Tight",sans-serif;color:var(--mut);padding:7px 12px;border-radius:999px;background:none;border:0;cursor:pointer;transition:.3s}
+.xrail button.on{background:var(--ink);color:#0a0a0a}
+.xbar{position:absolute;left:0;top:0;height:2px;background:var(--gold);z-index:5;width:0}
+.sxe{padding:70px 0 90px;border-top:1px solid var(--line)}
+.sxe .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.sxe h3{margin:0;font-size:clamp(28px,3.4vw,48px);letter-spacing:-.03em;line-height:1}
+.sxe h3 span{color:var(--gold)}
+.sxe small{display:block;color:var(--mut);margin-top:10px;font-size:13px}
+@media(max-width:900px){
+ .xp{height:560vh}
+ .xfr{top:40%;width:92vw}
+ .xc{left:20px;right:20px;width:auto;bottom:clamp(80px,15vh,120px)}
+ .xc .n{font-size:44px}.xc h3{font-size:28px}.xc p{font-size:15px}
+ .xt{display:none}
+ .xk{top:72px}
+ .xrail{left:12px;right:12px;top:104px;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}
+ .xfr{top:44%}
+ .xrail button{flex:none}
+}
 </style>
-<section class="band"><div class="wrap">
-  <div class="rv">
-    <span class="sytag">DISEÑO DE PRODUCTO DIGITAL</span>
-    <h2 class="syt">No solo webs.<br><em>Producto</em> <span>digital.</span></h2>
-    <div class="syl">
-      <p>Diseñamos y construimos el software con el que una empresa opera todos los días. Pensado como producto: usuarios, problema, prioridades y métricas.</p>
-      <ul class="bl">
-        <li><b>Product Owner:</b> definimos qué se construye primero y por qué</li>
-        <li><b>UX:</b> flujos basados en cómo trabaja de verdad cada área</li>
-        <li><b>UI:</b> pantallas claras, por rol, también en celular</li>
-        <li><b>Desarrollo:</b> del prototipo al sistema en producción</li>
-      </ul>
-    </div>
+<section class="sxh"><div class="wrap rv">
+  <span class="sytag">DISEÑO DE PRODUCTO DIGITAL</span>
+  <h2 class="syt">No solo webs.<br><em>Producto</em> <span>digital.</span></h2>
+  <div class="sxr">
+    <p>Sistemas que una empresa usa todos los días. Pensados como producto, construidos de punta a punta.</p>
+    <div class="roles"><span><b>01</b>Product Owner</span><span><b>02</b>UX</span><span><b>03</b>UI</span><span><b>04</b>Desarrollo</span></div>
   </div>
-  <div class="flow rv">
-    <div><i>01</i><b>Descubrir</b><span>Entrevistas y observación en campo</span></div>
-    <div><i>02</i><b>Ordenar</b><span>Arquitectura de información y roles</span></div>
-    <div><i>03</i><b>Prototipar</b><span>Pantallas UX/UI antes del código</span></div>
-    <div><i>04</i><b>Construir</b><span>Módulos por prioridad de negocio</span></div>
-    <div><i>05</i><b>Medir e iterar</b><span>Versiones según el uso diario</span></div>
-  </div>
-
-  <article class="case">
-    <div class="ch rv"><div><span class="n">CASO 01 · ERP A MEDIDA</span><h3>Toda la empresa en un solo portal</h3></div><p>Empresa de transporte de carga pesada · más de 30 módulos · usuarios de gerencia, oficina, taller y conductores</p></div>
-    <div class="mk rv" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><em>sistema.empresa.com/gerencia</em></div>
-      <div class="erp"><nav><span>⌂ Inicio</span><b>GERENCIA</b><span class="on">Tablero gerencial</span><span>Rentabilidad</span><span>Alertas</span><b>FINANZAS</b><span>Facturas por cobrar</span><span>Facturas por pagar</span><span>Liquidar viajes</span><b>FLOTA</b><span>Seguimiento</span><span>Estatus de flota</span><b>PERSONAS</b><span>Planilla</span><span>Asistencia</span><b>SSOMA</b><span>EPP · Kardex</span></nav>
-        <div class="bd">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><b style="font-size:15px">Tablero gerencial</b><span style="font-size:10px;color:#6b7280;background:#fff;border-radius:6px;padding:3px 8px;box-shadow:0 1px 2px #0001">Marzo ▾</span></div>
-          <div class="kp">
-            <div><span>INGRESOS</span><b>S/ 482 k</b><small class="up">▲ 8%</small></div>
-            <div><span>GASTOS</span><b>S/ 351 k</b><small class="dn">▲ 3%</small></div>
-            <div><span>UTILIDAD</span><b>S/ 131 k</b><small class="up">27% margen</small></div>
-            <div><span>POR COBRAR</span><b>S/ 96 k</b><small class="dn">2 vencidas</small></div>
-            <div><span>POR PAGAR</span><b>S/ 54 k</b><small style="color:#b45309">5 esta semana</small></div>
-          </div>
-          <div class="g2">
-            <div class="pn"><h6>INGRESOS VS GASTOS</h6><div class="lg2"><span><i style="background:#16324f"></i>Ingresos</span><span><i style="background:#f4a259"></i>Gastos</span></div>
-              <div class="bars"><div><i style="height:62%"></i><i style="height:48%"></i></div><div><i style="height:70%"></i><i style="height:52%"></i></div><div><i style="height:58%"></i><i style="height:50%"></i></div><div><i style="height:78%"></i><i style="height:57%"></i></div><div><i style="height:84%"></i><i style="height:60%"></i></div><div><i style="height:92%"></i><i style="height:66%"></i></div></div>
-              <div class="bx"><span>Oct</span><span>Nov</span><span>Dic</span><span>Ene</span><span>Feb</span><span>Mar</span></div></div>
-            <div class="pn"><h6>NECESITA ATENCIÓN HOY</h6><div class="rows">
-              <div><span>SOAT · ABC-104</span><span class="pill no">vence en 3 días</span></div>
-              <div><span>Factura F001-238</span><span class="pill lo">por pagar</span></div>
-              <div><span>Vacaciones · 2 pedidos</span><span class="pill lo">aprobar</span></div>
-              <div><span>Botas de jebe</span><span class="pill no">sin stock</span></div>
-              <div><span>Llantas · ABC-102</span><span class="pill ok">al día</span></div></div></div>
-          </div>
-          <div class="fl"><div class="pn"><h6>FLOTA DISPONIBLE</h6><b style="font-size:17px">11 / 12</b></div><div class="pn"><h6>COSTO POR KM</h6><b style="font-size:17px">S/ 4.82</b></div><div class="pn"><h6>RENDIMIENTO</h6><b style="font-size:17px">9.4 km/gal</b></div></div>
-        </div></div></div>
-
-    <div class="c3 rv">
-      <div class="box2"><h4>Problema</h4><ul class="bl">
-        <li>Cada área con su propio Excel</li>
-        <li>Documentos en Drive y pedidos por WhatsApp</li>
-        <li>Gerencia sin vista del mes ni del día</li>
-        <li>Vencimientos y facturas que se pasaban</li></ul></div>
-      <div class="box2"><h4>Solución</h4><ul class="bl">
-        <li>Un portal único con menú por área</li>
-        <li>Tablero gerencial con ingresos, gastos y utilidad</li>
-        <li>Alertas de lo que necesita atención hoy</li>
-        <li>"Mi espacio" de autoservicio para cada trabajador</li></ul></div>
-      <div class="box2"><h4>Decisiones de producto</h4><ul class="bl">
-        <li><b>Una sola fuente de verdad:</b> unidades, personas y rutas se registran una vez</li>
-        <li><b>Nada se escribe dos veces:</b> los totales se calculan solos</li>
-        <li><b>Roles:</b> cada usuario ve solo lo suyo</li>
-        <li><b>Portada de pendientes</b> en vez de menús</li></ul></div>
-    </div>
-
-    <div class="mods rv">
-      <div class="mod"><h5><i>📊</i>Gerencia</h5><ul class="bl"><li>Resultado del mes: ingresos, gastos, utilidad</li><li>Rentabilidad por unidad y por ruta</li><li>Costo por km y rendimiento km/galón</li><li>Alertas y vencimientos</li></ul></div>
-      <div class="mod"><h5><i>💰</i>Finanzas</h5><ul class="bl"><li>Facturas por cobrar y por pagar</li><li>Liquidación de viajes</li><li>Contabilidad y guías de remisión</li><li>Abastecimientos y gastos</li></ul></div>
-      <div class="mod"><h5><i>🚛</i>Flota y operaciones</h5><ul class="bl"><li>Programación diaria y seguimiento de unidades</li><li>Estatus de flota: llantas y mantenimiento</li><li>Talleres, rutas y tarifas</li><li>Integración con GPS</li></ul></div>
-      <div class="mod"><h5><i>👥</i>Personas (RRHH)</h5><ul class="bl"><li>Legajos y asistencia geolocalizada</li><li>Planilla, boletas y CTS</li><li>Vacaciones y roster</li><li>Solicitudes y tareas delegadas</li></ul></div>
-      <div class="mod"><h5><i>🦺</i>SSOMA · Kardex de EPP</h5><ul class="bl"><li>Compras suman y entregas restan</li><li>Stock por talla con avisos de "stock bajo"</li><li>Cada entrega queda en el legajo del trabajador</li><li>Exporta en el formato oficial</li></ul></div>
-      <div class="mod"><h5><i>🔐</i>Accesos y control</h5><ul class="bl"><li>Usuarios y permisos por rol</li><li>"Mi espacio": boletas, CTS y vacaciones</li><li>Respaldo de la base de datos</li><li>Acceso desde el celular</li></ul></div>
-    </div>
-    <div class="chipz rv"><i>Product ownership</i><i>Arquitectura de información</i><i>Roles y permisos</i><i>Dashboards</i><i>Autoservicio</i><i>Diseño responsive</i></div>
-  </article>
-
-  <article class="case">
-    <div class="two2">
-      <div class="rv">
-        <div class="ch" style="margin-bottom:22px"><div><span class="n">CASO 02 · OPERACIONES</span><h3>Seguimiento de unidades por excepción</h3></div></div>
-        <div style="display:grid;gap:20px">
-          <div><h4 style="margin:0 0 10px;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:var(--mut)">PROBLEMA</h4><ul class="bl">
-            <li>Calendario llenado a mano, día por día y camión por camión</li>
-            <li>Doble trabajo: los viajes ya se registraban al liquidarlos</li>
-            <li>Los números nunca cuadraban</li></ul></div>
-          <div><h4 style="margin:0 0 10px;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:var(--mut)">SOLUCIÓN</h4><ul class="bl">
-            <li>Solo se marcan las <b>excepciones</b>: taller o fuera de servicio</li>
-            <li>Vueltas, días en ruta y rendimiento se calculan solos</li>
-            <li>Un color por ruta, notas con clic derecho y exportación a Excel</li></ul></div>
-          <div><h4 style="margin:0 0 10px;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:var(--mut)">DECISIÓN UX</h4><ul class="bl">
-            <li>Diseñar <b>por excepción</b>: el usuario solo registra lo que es distinto</li>
-            <li>Los datos se derivan de otro módulo en vez de pedirlos de nuevo</li></ul></div>
-        </div>
-        <div class="chipz"><i>Diseño por excepción</i><i>Datos derivados</i><i>Codificación visual</i></div>
-      </div>
-      <div class="mk rv" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><em>sistema.empresa.com/flota/seguimiento</em></div>
-        <div class="hd">Seguimiento de unidades <small>Marzo</small></div>
-        <div class="bd">
-          <div class="leg"><span class="c r">R1</span>Ruta 1 <span class="c a">R2</span>Ruta 2 <span class="c b">R3</span>Ruta 3 <span class="c m">TA</span>Taller <span class="c f">FS</span>Fuera de servicio</div>
-          <table class="cal"><tr><th>Unidad</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
-            <tr><td>ABC-101</td><td><span class="c r">R1</span></td><td></td><td><span class="c r">R1</span></td><td></td><td></td><td><span class="c a">R2</span></td><td></td><td></td><td><span class="c r">R1</span></td><td></td></tr>
-            <tr><td>ABC-102</td><td></td><td><span class="c b">R3</span></td><td></td><td><span class="c m">TA</span></td><td><span class="c m">TA</span></td><td></td><td><span class="c b">R3</span></td><td></td><td></td><td></td></tr>
-            <tr><td>ABC-103</td><td><span class="c a">R2</span></td><td></td><td></td><td><span class="c a">R2</span></td><td></td><td></td><td><span class="c a">R2</span></td><td></td><td></td><td><span class="c a">R2</span></td></tr>
-            <tr><td>ABC-104</td><td><span class="c f">FS</span></td><td><span class="c f">FS</span></td><td><span class="c f">FS</span></td><td></td><td><span class="c r">R1</span></td><td></td><td></td><td><span class="c r">R1</span></td><td></td><td></td></tr>
-            <tr><td>ABC-105</td><td></td><td><span class="c r">R1</span></td><td></td><td></td><td><span class="c b">R3</span></td><td></td><td></td><td><span class="c b">R3</span></td><td></td><td><span class="c r">R1</span></td></tr>
-          </table>
-          <div class="k4"><div><b>41</b><span>vueltas del mes</span></div><div><b style="color:#b91c1c">5</b><span>días en taller</span></div><div><b>92%</b><span>disponibilidad</span></div><div><b>12</b><span>unidades</span></div></div>
-        </div></div>
-    </div>
-  </article>
-
-  <div class="syend rv"><p>Pantallas recreadas con datos de ejemplo para proteger la información de nuestros clientes.</p><a class="btn" href="#contacto" data-go="contacto">Quiero un sistema así →</a></div>
 </div></section>
+
+<section class="xp" id="xp" aria-label="Recorrido por el ERP">
+  <div class="xs">
+    <div class="xbar" id="xbar"></div>
+    <div class="xk"><b>CASO</b> · ERP A MEDIDA · TRANSPORTE DE CARGA PESADA</div>
+    <div class="xfr" id="xfr"><div class="xb"><i></i><i></i><i></i><em>sistema.empresa.com</em></div><div class="xi" id="xi"></div></div>
+    <div class="xc" id="xc"><div><div class="n" id="xn">01</div><h3 id="xh"></h3><p id="xd"></p></div></div>
+    <div class="xt" id="xt1"></div><div class="xt" id="xt2"></div>
+    <div class="xrail" id="xrail"></div>
+  </div>
+</section>
+
+<section class="sxe"><div class="wrap rv">
+  <div><h3>6 de más de <span>30 módulos</span>.<br>Un solo sistema.</h3><small>Capturas reales del sistema, con nombres, placas y montos reemplazados por datos de ejemplo.</small></div>
+  <a class="btn" href="#contacto" data-go="contacto">Quiero un sistema así →</a>
+</div></section>
+<script>
+(()=>{
+const S=[
+ {i:'1-inicio',t:'Inicio',h:'Lo de hoy, primero',d:'Cada persona entra y ve solo sus pendientes.',a:'Roles por usuario',b:'Autoservicio del trabajador'},
+ {i:'2-liquidaciones',t:'Finanzas',h:'Utilidad por viaje',d:'Ingresos, costos y margen, calculados solos.',a:'Cero Excel',b:'Avisa qué dato falta'},
+ {i:'3-cobranzas',t:'Facturas',h:'Por cobrar, al día',d:'Facturas, factoring y detracciones en una vista.',a:'Estado en un clic',b:'Exporta a Excel'},
+ {i:'4-flota',t:'Flota',h:'Toda la flota a la vista',d:'Checklist diario, llantas, pagos y fallas.',a:'Tractos y carretas',b:'Fallas en tiempo real'},
+ {i:'5-programacion',t:'Operación',h:'La salida genera el viaje',d:'Se programa una vez y nace el viaje y su guía.',a:'Nada se escribe dos veces',b:'Se adapta a cada cliente'},
+ {i:'6-epp',t:'Seguridad',h:'Kardex de EPP',d:'Compras suman, entregas restan. Stock por talla.',a:'Saldo automático',b:'Formato oficial'}];
+const xp=document.getElementById('xp'),fr=document.getElementById('xfr'),xi=document.getElementById('xi'),xc=document.querySelector('#xc>div'),rail=document.getElementById('xrail'),bar=document.getElementById('xbar'),t1=document.getElementById('xt1'),t2=document.getElementById('xt2');
+xi.innerHTML=S.map((s,k)=>`<img src="assets/erp/${s.i}.webp" alt="Pantalla ${s.t} del ERP" ${k?'loading="lazy"':''}>`).join('');
+rail.innerHTML=S.map((s,k)=>`<button data-k="${k}">${s.t}</button>`).join('');
+const imgs=[...xi.children],btns=[...rail.children];let cur=-1;imgs[0].classList.add('on');
+const INTRO=.13,mob=()=>innerWidth<=900;
+const set=k=>{if(k===cur)return;cur=k;const s=S[k];imgs.forEach((im,j)=>im.classList.toggle('on',j===k));btns.forEach((b,j)=>b.classList.toggle('on',j===k));
+  xc.classList.add('out');t1.classList.remove('on');t2.classList.remove('on');
+  setTimeout(()=>{document.getElementById('xn').textContent=String(k+1).padStart(2,'0');document.getElementById('xh').textContent=s.h;document.getElementById('xd').textContent=s.d;t1.textContent=s.a;t2.textContent=s.b;xc.classList.remove('out');setTimeout(()=>{t1.classList.add('on');setTimeout(()=>t2.classList.add('on'),140)},180)},220)};
+const ease=x=>1-Math.pow(1-x,3);
+const upd=()=>{if(!xp.offsetParent)return;const r=xp.getBoundingClientRect(),L=r.height-innerHeight,p=Math.min(1,Math.max(0,-r.top/L));
+  bar.style.width=(p*100)+'%';
+  const a=ease(Math.min(1,p/INTRO)),m=mob();
+  const rx=34*(1-a),rz=-9*(1-a),ry=m?0:-7*a,sc=.82+.18*a,tx=m?0:16*a,ty=m?0:(1-a)*6;
+  fr.style.transform=`translate(-50%,-50%) translate(${tx}vw,${ty}vh) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc})`;
+  xc.parentElement.style.opacity=a;
+  const k=Math.min(S.length-1,Math.floor(Math.max(0,p-INTRO)/(1-INTRO)*S.length));
+  if(a>.6)set(k);
+  const fb=fr.getBoundingClientRect();t1.style.left=(fb.left+fb.width*.58)+'px';t1.style.top=(fb.top-22)+'px';t2.style.left=(fb.left-60)+'px';t2.style.top=(fb.top+fb.height*.62)+'px';};
+addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);
+rail.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.k,r=xp.getBoundingClientRect(),L=r.height-innerHeight,y=scrollY+r.top+L*(INTRO+(k+.5)/S.length*(1-INTRO));scrollTo({top:y,behavior:'smooth'})});
+addEventListener('hashchange',()=>setTimeout(upd,50));setTimeout(upd,60);
+})();
+</script>
 </div>
 <div class="view" data-v="nosotros">
 <style>
