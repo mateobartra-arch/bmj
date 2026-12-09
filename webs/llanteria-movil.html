@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Llantería · Template BMJ</title>
+
+<meta name="viewport" content="width=375">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap" rel="stylesheet">
+<style>
+:root{--rojo:#e01b22;--negro:#0b0b0c;--gris:#55565a;--linea:#dcdcde;--cab:64px;--r:10px;--m:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--cab);-webkit-text-size-adjust:100%}
+body{font:400 17px/1.5 Lato,Arial,sans-serif;color:var(--negro);background:#fff;overflow-x:hidden}
+body.fijo{overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--negro)}
+svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+svg.wa{width:24px;height:24px;flex:none;fill:currentColor}
+.caja{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--m)}
+h1,h2,h3.t{font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(38px,10.6vw,68px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 26px;border-radius:var(--r);background:var(--rojo);color:#fff;font-weight:900;font-size:18px;text-decoration:none;white-space:nowrap;transition:background .2s,transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.negro{background:var(--negro)}
+.btn.linea{background:none;color:var(--negro);box-shadow:inset 0 0 0 2px var(--negro)}
+@media(hover:hover){.btn:hover{background:#b9141a}.btn.negro:hover{background:#2a2a2d}.btn.linea:hover{background:var(--negro);color:#fff}}
+
+/* Cabecera */
+.cab{position:fixed;inset:0 0 auto;z-index:50;height:var(--cab);color:#fff;transition:background .25s}
+.cab.solida,.fijo .cab{background:var(--negro)}
+.cab .caja{height:100%;display:flex;align-items:center;gap:6px}
+.cab .marca{margin-right:auto;display:block}
+.cab .marca img{width:158px;height:auto}
+.cab .ico{width:48px;height:48px;display:grid;place-items:center;border-radius:var(--r)}
+.ham span{display:block;width:26px;height:3px;background:#fff;transition:transform .25s,opacity .2s}
+.ham span+span{margin-top:5px}
+.fijo .ham span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.fijo .ham span:nth-child(2){opacity:0}
+.fijo .ham span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.menu{position:fixed;inset:var(--cab) 0 0;z-index:49;background:var(--negro);color:#fff;padding:16px var(--m) 28px;display:flex;flex-direction:column;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s;overflow:auto}
+.fijo .menu{visibility:visible;opacity:1}
+.menu a:not(.btn){font-weight:900;font-size:30px;text-transform:uppercase;text-decoration:none;padding:15px 0;border-bottom:1px solid #2c2c30}
+.menu .btn{margin-top:26px}
+
+/* Portada */
+.foto{position:relative;isolation:isolate;background:var(--negro);color:#fff;overflow:hidden}
+.foto>.f{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.foto::before{content:"";position:absolute;inset:0;z-index:-1}
+.portada{min-height:740px;min-height:740px;display:flex;text-align:center}
+.portada .f{object-position:72% 50%}
+.portada::before{background:linear-gradient(#0b0b0c99 0,#0b0b0c40 30%,#0b0b0ca6 58%,#0b0b0cf2 88%)}
+.portada .caja{display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:calc(var(--cab) + 8px);padding-bottom:96px}
+.portada .logo{width:auto;height:clamp(150px,199.8px,240px)}
+.portada h1{font-size:clamp(50px,16.2vw,148px);margin-top:26px;white-space:nowrap}
+.portada h1 span{display:block;font-size:clamp(22px,6.7vw,46px);line-height:1.1;letter-spacing:0;text-transform:none;margin-top:12px}
+.portada p{font-size:18px;line-height:1.4;margin:10px 0 30px;color:#d9d9dc}
+
+/* Carrusel */
+.intro{padding:44px 0 26px}
+.carr{height:calc(740px - var(--cab));height:calc(740px - var(--cab));min-height:470px;max-height:900px;display:flex;flex-direction:column;touch-action:pan-y;user-select:none}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+.slide.on{opacity:1;visibility:visible}
+.slide img{width:100%;height:76%;object-fit:cover;-webkit-user-drag:none}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0b0c40 0,#0b0b0c1a 30%,#0b0b0cb3 58%,#0b0b0c 75%)}
+.slide .txt{position:absolute;z-index:1;right:0;left:0;bottom:124px;padding:0 var(--m);text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.slide h3.t{font-size:clamp(50px,15.5vw,120px);line-height:.92}
+.slide h3.largo{font-size:clamp(38px,13vw,102px)}
+.slide p{margin:12px 0 18px;max-width:25ch;font-size:18px;line-height:1.35;text-wrap:balance}
+.tabs{position:absolute;z-index:3;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:0 10px 12px}
+.tabs button{border-radius:8px;overflow:hidden;background:#1b1b1e;color:#fff;font-weight:700;font-size:clamp(10.5px,3vw,13px);letter-spacing:-.02em;line-height:1;box-shadow:inset 0 0 0 1px #ffffff2e;position:relative}
+.tabs img{width:100%;height:56px;object-fit:cover;opacity:.6;transition:opacity .2s}
+.tabs span{display:block;padding:9px 0 10px}
+.tabs [aria-selected=true]{background:var(--rojo)}
+.tabs [aria-selected=true] img{opacity:1}
+
+/* Marcas */
+.marcas{padding:72px 0}
+.marcas::before{background:#0b0b0cc7}
+.marcas ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0}
+.marcas li{background:#fff;color:var(--negro);border:3px solid var(--rojo);border-radius:var(--r);min-height:76px;display:grid;place-items:center;text-align:center;font-weight:900;font-size:20px;text-transform:uppercase;letter-spacing:-.01em}
+
+/* Razones */
+.razones{padding:72px 0}
+.razones ul{list-style:none;margin-top:30px}
+.razones li{display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:center;padding:20px 0;border-top:2px solid var(--negro)}
+.razones li:last-child{border-bottom:2px solid var(--negro)}
+.razones b{font-weight:900;font-size:52px;line-height:1;letter-spacing:-.04em;color:var(--rojo)}
+.razones h3{font-size:20px;font-weight:900;line-height:1.2}
+.razones p{color:var(--gris);font-size:16px;line-height:1.4;margin-top:4px}
+
+/* Servicios */
+.serv{padding:72px 0}
+.serv::before{background:linear-gradient(#0b0b0cb3,#0b0b0ce6)}
+.serv ul{list-style:none;display:grid;gap:10px;margin:28px 0}
+.serv li{display:flex;align-items:center;gap:16px;background:#161618e6;border-radius:var(--r);padding:14px 16px}
+.serv .ic{width:50px;height:50px;border-radius:8px;background:var(--rojo);display:grid;place-items:center;flex:none}
+.serv .ic svg{width:28px;height:28px}
+.serv h3{font-size:18px;font-weight:900;line-height:1.2}
+.serv p{font-size:15px;line-height:1.35;color:#d3d3d6;margin-top:2px}
+
+/* Sedes */
+.sedes{padding:72px 0}
+.eleg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:26px 0 20px}
+.eleg button{min-height:68px;padding:9px 12px;border-radius:var(--r);box-shadow:inset 0 0 0 2px var(--linea);text-align:left;line-height:1.2;font-weight:900;font-size:15px}
+.eleg small{display:block;font-weight:400;font-size:13px;color:var(--gris);margin-top:3px}
+.eleg [aria-pressed=true]{background:var(--negro);color:#fff;box-shadow:none}
+.eleg [aria-pressed=true] small{color:#d3d3d6}
+.ficha{border-radius:var(--r);overflow:hidden;background:#f2f2f3}
+.ficha .fs{width:100%;aspect-ratio:816/373;object-fit:cover}
+.ficha .d{padding:22px 18px}
+.ficha h3{font-size:25px;font-weight:900;line-height:1.1}
+.ficha dl{margin:16px 0 20px;display:grid;gap:12px}
+.ficha dl div{display:flex;gap:12px}
+.ficha dt svg{color:var(--rojo)}
+.ficha dd{font-size:16px;line-height:1.4}
+.ficha dd a{display:inline-block;font-weight:700;padding:2px 0}
+.ficha .bs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ficha .bs .btn{padding:0 8px;font-size:16px}
+.ficha iframe{display:block;width:100%;height:320px;border:0;background:#e2e2e4}
+
+/* Cierre */
+.cierre{background:var(--rojo);color:#fff;padding:72px 0}
+.cierre p.s{margin-top:12px;font-size:18px}
+fieldset{border:0;margin:26px 0 18px}
+legend,.lab{font-weight:900;font-size:17px;margin-bottom:10px;display:block}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.chips span{display:grid;place-items:center;min-height:54px;border-radius:var(--r);box-shadow:inset 0 0 0 2px #fff;font-weight:700;font-size:16px}
+.chips input:checked+span{background:#fff;color:var(--negro);font-weight:900}
+.chips input:focus-visible+span{outline:3px solid var(--negro);outline-offset:2px}
+.campo{width:100%;height:58px;border:0;border-radius:var(--r);background:#fff;color:var(--negro);padding:0 16px;font-size:17px;margin-bottom:18px}
+.campo::placeholder{color:#6b6c70}
+.cierre .btn{width:100%}
+
+/* Pie */
+.pie{background:var(--negro);color:#c9c9cc;padding:44px 0 108px;font-size:16px}
+.pie img{width:190px;margin-bottom:22px}
+.pie p{margin-top:6px}
+.pie strong{color:#fff}
+.pie a{display:inline-block;padding:5px 0}
+.pie .redes a{margin-right:18px}
+.pie .demo{margin-top:22px;padding-top:16px;border-top:1px solid #2c2c30;font-size:14px;color:#a3a3a8}
+
+/* Botón flotante */
+.flota{position:fixed;z-index:40;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));width:60px;height:60px;border-radius:50%;background:#1da851;color:#fff;display:grid;place-items:center;box-shadow:0 4px 16px #0006;transition:transform .22s ease-out}
+.flota svg{width:34px;height:34px}
+
+@media(max-height:620px) and (max-width:700px){.portada .logo{height:124px}.portada h1{margin-top:16px}.slide .txt{bottom:112px}.slide p{margin:8px 0 12px}}
+
+@media(min-width:760px){
+  :root{--m:40px;--cab:76px}
+  .cab .marca img{width:210px}
+  .carr{min-height:560px}
+  .slide img{height:100%}
+  .slide.corre img{width:136%;max-width:none;margin-left:-36%}
+  .slide::after{background:linear-gradient(90deg,#0b0b0c40 0,#0b0b0c66 40%,#0b0b0ce6 100%),linear-gradient(transparent 60%,#0b0b0cd9)}
+  .slide .txt{left:auto;right:max(var(--m),calc((100vw - 1200px)/2 + var(--m)));width:min(58vw,720px);padding:0;bottom:auto;top:calc(50% - 66px);transform:translateY(-50%)}
+  .slide p{font-size:21px;margin:18px 0 26px}
+  .tabs{max-width:1200px;margin:0 auto;gap:12px;padding:0 var(--m) 24px}
+  .tabs button{font-size:16px;letter-spacing:0}
+  .portada .caja{padding-bottom:40px}
+  .tabs img{height:76px}
+  .tabs span{padding:12px 0 13px}
+  .intro{padding:72px 0 40px}
+  .marcas,.razones,.serv,.sedes,.cierre{padding:104px 0}
+  .marcas ul{grid-template-columns:repeat(5,1fr);gap:16px;margin:40px 0}
+  .marcas li{min-height:104px;font-size:22px}
+  .razones ul{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;margin-top:44px}
+  .razones li{grid-template-columns:170px 1fr;padding:30px 0}
+  .razones li:nth-child(3){border-bottom:2px solid var(--negro)}
+  .razones b{font-size:76px}
+  .razones h3{font-size:23px}
+  .serv ul{grid-template-columns:1fr 1fr;gap:14px;margin:40px 0}
+  .serv li{padding:20px}
+  .eleg{grid-template-columns:repeat(3,1fr);gap:12px;margin:36px 0 24px}
+  .eleg button{font-size:17px;padding:12px 18px}
+  .eleg small{font-size:15px}
+  .ficha{display:grid;grid-template-columns:1fr 1fr}
+  .ficha .d{padding:30px}
+  .ficha iframe{height:100%;min-height:520px}
+  .ficha .bs{max-width:420px}
+  .chips{grid-template-columns:repeat(6,1fr)}
+  .cierre .fin{align-items:start;display:grid;grid-template-columns:1fr auto;gap:12px}
+  .cierre .btn{width:auto}
+  .pie{padding-bottom:60px}
+  .pie .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px}
+}
+@media(min-width:1000px){
+  .ham{display:none!important}
+  .serv ul{grid-template-columns:repeat(4,1fr)}
+  .serv li{flex-direction:column;align-items:flex-start}
+  .menu{position:fixed;inset:0 auto auto;right:max(96px,calc((100vw - 1200px)/2 + 96px));height:var(--cab);z-index:51;flex-direction:row;align-items:center;gap:28px;padding:0;background:none;visibility:visible;opacity:1;overflow:visible}
+  .menu a:not(.btn){font-size:15px;border:0;padding:12px 0}
+  .menu .btn{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.lienzo{position:relative;width:375px;height:6617px;overflow:hidden;background:#fff}.cab,.menu{position:absolute!important}.flota{position:absolute!important;top:664px;bottom:auto!important;transform:none!important}.ficha .mapa{width:100%;height:320px;object-fit:cover}</style>
+</head>
+<body>
+
+
+<div class="lienzo">
+
+
+
+<header class="cab" id="cab"><div class="caja">
+  <a class="marca" href="#inicio" aria-label="Rodante, inicio"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NTUgOTIiPjx0ZXh0IHg9IjAiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSI3OCIgZmlsbD0iI2UwMWIyMiIgbGV0dGVyLXNwYWNpbmc9IjIiPlJPREFOVEU8L3RleHQ+PHJlY3QgeD0iNDIwIiB5PSIyMiIgd2lkdGg9IjEzMCIgaGVpZ2h0PSI1MCIgcng9IjI1IiBmaWxsPSIjZTAxYjIyIi8+PHRleHQgeD0iNDg1IiB5PSI1NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNmZmYiPkxMQU5UQVM8L3RleHQ+PC9zdmc+" alt="Rodante" width="555" height="92"></a>
+  <a class="ico" aria-label="Escribir por WhatsApp" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true" style="width:28px;height:28px"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.24 8.24 0 0 1 0 16.47Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path></svg></a>
+  <button class="ico ham" id="ham" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><div><span></span><span></span><span></span></div></button>
+</div></header>
+
+
+<main>
+<section class="foto portada" id="inicio">
+  <img class="f" src="img/35b60067.jpg" alt="">
+  <div class="caja">
+    <img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNDgwIj48Y2lyY2xlIGN4PSIyNDAiIGN5PSIyNDAiIHI9IjIzMCIgZmlsbD0iI2UwMWIyMiIvPjxjaXJjbGUgY3g9IjI0MCIgY3k9IjI0MCIgcj0iMTUwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNDQiLz48Y2lyY2xlIGN4PSIyNDAiIGN5PSIyNDAiIHI9IjQ2IiBmaWxsPSIjZmZmIi8+PGcgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjE4Ij48bGluZSB4MT0iMjQwIiB5MT0iMjQwIiB4Mj0iMzYwLjAiIHkyPSIyNDAuMCIvPjxsaW5lIHgxPSIyNDAiIHkxPSIyNDAiIHgyPSIyNzcuMDg2MjY5MDAxOTQxNiIgeTI9IjM1NC4xMjU0MDc1NjM0MTUyIi8+PGxpbmUgeDE9IjI0MCIgeTE9IjI0MCIgeDI9IjE0Mi45MjMxODkxNDE0MDYyMyIgeTI9IjMxMC41NDE0MjYwODA4ODM5Ii8+PGxpbmUgeDE9IjI0MCIgeTE9IjI0MCIgeDI9IjE0Mi45MTAxMTg5NzU1MTgxNyIgeTI9IjE2OS40NzY1NjQxNjAxODg4Ii8+PGxpbmUgeDE9IjI0MCIgeTE9IjI0MCIgeDI9IjI3Ny4wNjUxMjAxMDc5MTk3NyIgeTI9IjEyNS44Njc3MjIwNDQxNzU5NiIvPjwvZz48L3N2Zz4=" alt="Logo de Rodante" width="480" height="480">
+    <h1>Rodante <span>Tus aliados de confianza</span></h1>
+    <p>Llantas, aros y taller en Arequipa</p>
+    <a class="btn" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.24 8.24 0 0 1 0 16.47Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path></svg>Cotizar por WhatsApp</a>
+  </div>
+</section>
+
+<div class="intro"><div class="caja"><h2>Contigo en cada camino</h2></div></div>
+<section class="foto carr" id="llantas" aria-roledescription="carrusel" aria-label="Llantas y aros por tipo de vehículo">
+  <div id="slides"><div class="slide on" role="tabpanel" id="p-autos" aria-labelledby="t-autos">
+    <img src="img/090b1915.jpg" alt="" style="object-position:50% 42%">
+    <div class="txt"><h3 class="t">Autos</h3><p>Llantas para auto y SUV. Dinos tu medida o tu modelo.</p><a class="btn" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.24 8.24 0 0 1 0 16.47Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path></svg>Cotizar</a></div></div></div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Tipo de vehículo"><button role="tab" id="t-autos" aria-controls="p-autos" aria-selected="true" tabindex="0"><img src="img/a02409d0.jpg" alt=""><span>Autos</span></button><button role="tab" id="t-camionetas" aria-controls="p-camionetas" aria-selected="false" tabindex="-1"><img src="img/e8e51392.jpg" alt=""><span>Camionetas</span></button><button role="tab" id="t-camion" aria-controls="p-camion" aria-selected="false" tabindex="-1"><img src="img/7e6706d5.jpg" alt=""><span>Camión</span></button><button role="tab" id="t-mineria" aria-controls="p-mineria" aria-selected="false" tabindex="-1"><img src="img/67598c9b.jpg" alt=""><span>Minería</span></button><button role="tab" id="t-aros" aria-controls="p-aros" aria-selected="false" tabindex="-1"><img src="img/7a1557ed.jpg" alt=""><span>Aros</span></button></div>
+</section>
+
+<section class="foto marcas" id="marcas">
+  <img class="f" src="img/c2fdbf44.jpg" alt="">
+  <div class="caja">
+    <h2>Nuestras marcas</h2>
+    <ul id="lmarcas"><li>Hankook</li><li>Toyo Tires</li><li>Kumho</li><li>Kenda</li><li>Davanti</li><li>Blacklion</li><li>Sunfull</li><li>Annaite</li><li>Aeolus</li><li>Vikrant</li></ul>
+    <a class="btn" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.24 8.24 0 0 1 0 16.47Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path></svg>Consultar mi medida</a>
+  </div>
+</section>
+
+<section class="razones" id="nosotros"><div class="caja">
+  <h2>Por qué elegirnos</h2>
+  <ul id="lrazones"><li><b>6</b><div><h3>Sedes en Arequipa</h3><p>Centro, Norte y Sur de la ciudad.</p></div></li><li><b>2005</b><div><h3>Año en que empezamos</h3><p>Seguimos en el mismo rubro: llantas y aros.</p></div></li><li><b>10</b><div><h3>Marcas de llantas</h3><p>Comparas opciones y eliges según tu uso y tu presupuesto.</p></div></li><li><b>3D</b><div><h3>Alineamiento 3D</h3><p>Computarizado, en la sede de Av. Central.</p></div></li></ul>
+</div></section>
+
+<section class="foto serv" id="taller">
+  <img class="f" src="img/g_taller.jpg" alt="">
+  <div class="caja">
+    <h2>Cuidamos tu vehículo</h2>
+    <ul id="lserv"><li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle><path d="M12 7v4M12 13v4M7 12h4M13 12h4"></path></svg></span><div><h3>Enllante y balanceo</h3><p>Autos, camionetas y camiones.</p></div></li><li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="4.5" height="14" rx="1.5"></rect><rect x="17" y="5" width="4.5" height="14" rx="1.5"></rect><path d="M7 12h10M12 3v18" stroke-dasharray="3 2.4"></path></svg></span><div><h3>Alineamiento</h3><p>3D computarizado en Av. Central.</p></div></li><li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="12" r="8.5"></circle><circle cx="11" cy="12" r="3"></circle><path d="M17 4.5c3 1.7 4.700 4.400 4.700 7.500s-1.700 5.800-4.700 7.500M11 6v.01M11 18v.01M5 12h.01"></path></svg></span><div><h3>Frenos</h3><p>Pastillas, discos, líquido y rectificado.</p></div></li><li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v3M6 5h12M7 8l10 2.500M7 12l10 2.500M7 16l10 2.500M17 8 7 10M17 12 7 14M6 19h12M12 19v3"></path></svg></span><div><h3>Suspensión y dirección</h3><p>Revisión y reparación.</p></div></li><li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9h3l2-2h5v3h2l1.500 2H22v5h-2.500L18 19H9l-3-3zM2 10v6M2 13h4M10 4h6M13 4v3"></path></svg></span><div><h3>Motor y transmisión</h3><p>También línea de escape.</p></div></li><li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2.500" width="16" height="13" rx="2"></rect><path d="M7 9.500h2.500L11 6.500l2 5.500 1.500-2.500H17M12 15.500V19a2.500 2.500 0 0 1-2.500 2.500H6"></path></svg></span><div><h3>Escáner y eléctrico</h3><p>Diagnóstico de fallas.</p></div></li><li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M20.500 9A9 9 0 0 0 4.600 6.900M3.500 15a9 9 0 0 0 15.900 2.100M4 2.800v4.400h4.400M20 21.200v-4.400h-4.400"></path></svg></span><div><h3>Reencauche</h3><p>En la sede Carretera Sur.</p></div></li><li><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h12v12H9.500M4.500 17H2V5M14 9h4l4 4v4h-2M15 17h-1"></path><circle cx="7" cy="17.500" r="2.300"></circle><circle cx="17.500" cy="17.500" r="2.300"></circle></svg></span><div><h3>Mecánica pesada</h3><p>Camiones, camionetas de mina y maquinaria.</p></div></li></ul>
+    <a class="btn" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.24 8.24 0 0 1 0 16.47Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path></svg>Consultar por el taller</a>
+  </div>
+</section>
+
+<section class="sedes" id="sedes"><div class="caja">
+  <h2>Elige tu sede</h2>
+  <div class="eleg" id="eleg"><button type="button" data-s="sepulveda" aria-pressed="true">Av. Principal 100<small>Centro</small></button><button type="button" data-s="puno" aria-pressed="false">Calle Comercio 250<small>Centro</small></button><button type="button" data-s="aguirre" aria-pressed="false">Jr. Los Olivos 320<small>Centro</small></button><button type="button" data-s="dolores" aria-pressed="false">Av. Central 145<small>Zona Sur</small></button><button type="button" data-s="uchumayo" aria-pressed="false">Carretera Sur km 4<small>Zona Norte</small></button><button type="button" data-s="evitamiento" aria-pressed="false">Vía Industrial km 4.5<small>Zona Norte</small></button></div>
+  <div class="ficha" id="ficha"><div><img class="fs" src="img/g_tienda.jpg" alt="Local de Rodante en Av. Principal 100" width="816" height="373"><div class="d"><h3>Av. Principal 100</h3><dl>
+      <div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.600 7-12a7 7 0 1 0-14 0c0 5.400 7 12 7 12Z"></path><circle cx="12" cy="10" r="2.500"></circle></svg></dt><dd>Centro, Arequipa</dd></div>
+      <div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.500 2"></path></svg></dt><dd>Lun a sáb: 8 a. m. – 7 p. m.<br>Domingo: cerrado</dd></div>
+      <div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6.500a4.500 4.500 0 0 1 6-3l-3 3 .5 2 2 .5 3-3a4.500 4.500 0 0 1-6 5.500L8.500 20a2.100 2.100 0 0 1-3-3l8.500-8.500Z" transform="translate(-1.500 0)"></path></svg></dt><dd>Llantas y aros para autos, camionetas y camión. Enllante y balanceo.</dd></div>
+      <div><dt><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"></path></svg></dt><dd><a href="#">999 000 111</a><br><a href="#">(054) 000000</a></dd></div></dl>
+      <div class="bs"><a class="btn" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.24 8.24 0 0 1 0 16.47Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path></svg>Escribir</a><a class="btn linea" target="_blank" rel="noopener" href="#">Cómo llegar</a></div></div></div>
+      <img class="mapa" alt="Mapa de la sede" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDEwMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWlkIHNsaWNlIj48cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjMWQxZDIwIi8+PHBhdGggZD0iTTE1MCAwIEwyNzAgMTAwMCIgc3Ryb2tlPSIjZmZmZmZmMjIiIHN0cm9rZS13aWR0aD0iMTQiLz48cGF0aCBkPSJNNTIwIDAgTDY0MCAxMDAwIiBzdHJva2U9IiNmZmZmZmYyMiIgc3Ryb2tlLXdpZHRoPSIyNiIvPjxwYXRoIGQ9Ik05MDAgMCBMMTAyMCAxMDAwIiBzdHJva2U9IiNmZmZmZmYyMiIgc3Ryb2tlLXdpZHRoPSIxMCIvPjxwYXRoIGQ9Ik0xMjUwIDAgTDEzNzAgMTAwMCIgc3Ryb2tlPSIjZmZmZmZmMjIiIHN0cm9rZS13aWR0aD0iMTgiLz48cGF0aCBkPSJNMCAyMjAgTDE2MDAgMTMwIiBzdHJva2U9IiNmZmZmZmYyMiIgc3Ryb2tlLXdpZHRoPSIxMiIvPjxwYXRoIGQ9Ik0wIDU2MCBMMTYwMCA0NzAiIHN0cm9rZT0iI2ZmZmZmZjIyIiBzdHJva2Utd2lkdGg9IjI0Ii8+PHBhdGggZD0iTTAgODYwIEwxNjAwIDc3MCIgc3Ryb2tlPSIjZmZmZmZmMjIiIHN0cm9rZS13aWR0aD0iMTAiLz48Y2lyY2xlIGN4PSI4MDAiIGN5PSI0NzAiIHI9IjM0IiBmaWxsPSIjZTAxYjIyIi8+PGNpcmNsZSBjeD0iODAwIiBjeT0iNDcwIiByPSIxMiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg=="></div>
+</div></section>
+
+<section class="cierre" id="cotizar"><div class="caja">
+  <h2>Cotiza en un mensaje</h2>
+  <p class="s">Marca qué necesitas y se abre WhatsApp con el texto listo.</p>
+  <form id="form">
+    <fieldset><legend>¿Para qué es?</legend><div class="chips" id="chips"><label><input type="radio" name="tipo" value="llantas para mi auto" checked="checked"><span>Auto</span></label><label><input type="radio" name="tipo" value="llantas para mi camioneta"><span>Camioneta</span></label><label><input type="radio" name="tipo" value="llantas para camión"><span>Camión</span></label><label><input type="radio" name="tipo" value="llantas para maquinaria"><span>Maquinaria</span></label><label><input type="radio" name="tipo" value="aros"><span>Aros</span></label><label><input type="radio" name="tipo" value="un servicio de taller"><span>Taller</span></label></div></fieldset>
+    <label class="lab" for="dato">Medida o modelo (opcional)</label>
+    <div class="fin">
+      <input class="campo" id="dato" autocomplete="off" maxlength="80" placeholder="Ej.: 265/65 R17 o Hilux 2020">
+      <a class="btn negro" id="enviar" href="#" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.24 8.24 0 0 1 0 16.47Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path></svg>Enviar por WhatsApp</a>
+    </div>
+  </form>
+</div></section>
+</main>
+
+<footer class="pie"><div class="caja" id="pie"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NTUgOTIiPjx0ZXh0IHg9IjAiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSI3OCIgZmlsbD0iI2UwMWIyMiIgbGV0dGVyLXNwYWNpbmc9IjIiPlJPREFOVEU8L3RleHQ+PHJlY3QgeD0iNDIwIiB5PSIyMiIgd2lkdGg9IjEzMCIgaGVpZ2h0PSI1MCIgcng9IjI1IiBmaWxsPSIjZTAxYjIyIi8+PHRleHQgeD0iNDg1IiB5PSI1NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiNmZmYiPkxMQU5UQVM8L3RleHQ+PC9zdmc+" alt="Rodante" width="555" height="92"><div class="cols">
+    <div><p><strong>Rodante Llantas S.A.C.</strong></p><p>RUC 20000000001</p><p>Av. Principal 100, Centro, Arequipa</p></div>
+    <div><p>WhatsApp: <a href="#" target="_blank" rel="noopener">999 000 111</a></p><p>Teléfono: <a href="#">(054) 000000</a></p></div>
+    <p class="redes"><a href="#" target="_blank" rel="noopener">Facebook</a><a href="#" target="_blank" rel="noopener">TikTok</a></p></div>
+    <p class="demo">Template de ejemplo · todos los datos son ficticios.</p></div></footer>
+<a class="flota" id="flota" aria-label="Escribir por WhatsApp" href="#" target="_blank" rel="noopener" style="transform: translate(0px, 0px);"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23a8.24 8.24 0 0 1 0 16.47Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23a7.5 7.5 0 0 1-1.38-1.72c-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42l-.48-.01c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"></path></svg></a>
+
+
+
+
+</div>
+
+
+</body>
+</html>
