@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BMJ | Páginas web, landing pages y apps a medida en Arequipa</title>
-<meta name="description" content="Diseñamos páginas web, landing pages y apps a medida para negocios de Arequipa y todo el Perú. Mira nuestro portafolio y pide una demo gratis en 24 horas por WhatsApp.">
+<meta name="description" content="Diseñamos páginas web, landing pages y sistemas internos a medida (portales, ERP, control de flota) para negocios de Arequipa y todo el Perú. Pide una demo gratis en 24 horas.">
 <link rel="canonical" href="https://www.bmj.com.pe/">
 <meta name="theme-color" content="#0a0a0a">
 <meta property="og:type" content="website">
@@ -68,7 +68,7 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;font-
 @media(max-width:560px){.top .so{display:none}.top{grid-template-columns:1fr 1fr}}
 </style>
 <nav class="nav" aria-label="Principal">
-  <a href="#inicio" data-go="inicio">Inicio</a><a href="#trabajos" data-go="trabajos">Trabajos</a><a href="#nosotros" data-go="nosotros" class="hx">Nosotros</a><a href="#servicios" data-go="servicios" class="hx">Servicios</a><a href="#contacto" data-go="contacto">Contacto</a>
+  <a href="#inicio" data-go="inicio">Inicio</a><a href="#trabajos" data-go="trabajos">Trabajos</a><a href="#sistemas" data-go="sistemas">Sistemas</a><a href="#nosotros" data-go="nosotros" class="hx">Nosotros</a><a href="#servicios" data-go="servicios" class="hx">Servicios</a><a href="#contacto" data-go="contacto">Contacto</a>
 </nav>
 <a class="wa" id="wab" href="#" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8.6-.1 1.9-.8 2.2-1.6s.3-1.4.2-1.6-.3-.2-.6-.4z"/></svg><span>WhatsApp</span></a>
 <style>
@@ -90,7 +90,7 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 <div class="top-wrap">  <div class="top" id="top">
     <a href="#inicio" data-go="inicio" aria-label="Inicio" style="display:block"><svg viewBox="0 0 1480 440" aria-label="BMJ"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg></a>
     <div class="so"><a id="wat" href="#">WA</a><a href="#trabajos" data-go="trabajos">WEBS</a></div>
-    <div class="tm" id="tm">Arequipa</div>
+    <div class="tm" id="tm"></div>
   </div></div>
 <main>
 <div class="view" data-v="inicio">
@@ -103,6 +103,7 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 .hl{position:absolute;left:max(2.5vw,16px);top:50%;transform:translateY(-50%);z-index:10}
 .hl svg{width:clamp(150px,17vw,250px);fill:#fff;display:block}
 .hl p{margin:14px 0 0;font:400 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#cfc9bf}
+.hl p.pd{margin-top:8px;color:var(--gold)}
 .hr{position:absolute;right:max(2.5vw,16px);top:50%;transform:translateY(-50%);z-index:10;max-width:250px;font-size:clamp(17px,1.4vw,21px);line-height:1.2;letter-spacing:-.02em;font-weight:500;margin:0}
 .hr span{display:block;margin-top:14px;font-size:14px;color:var(--gold);letter-spacing:0}
 .hl,.hr{opacity:0;animation:fade 1s .3s forwards}
@@ -111,7 +112,7 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 </style>
 <header class="hero" id="hero">
   <div class="stage" id="stage"><div class="plane" id="plane"></div></div>
-  <div class="hl"><h1 style="margin:0"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">BMJ</span><svg viewBox="0 0 1480 440" aria-hidden="true"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg></h1><p>LANDING PAGES · WEBS · APPS</p></div>
+  <div class="hl"><h1 style="margin:0"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">BMJ</span><svg viewBox="0 0 1480 440" aria-hidden="true"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg></h1><p>LANDING PAGES · WEBS · APPS</p><p class="pd">DISEÑO DE PRODUCTO DIGITAL</p></div>
   <p class="hr">Webs y apps a medida para negocios que quieren vender más.<span>Demo gratis en 24 h</span></p>
   <div class="cap" id="cap"><b id="capt"></b><span id="capk"></span></div>
   <p class="hint">Gira la rueda o desliza para ver más webs</p>
@@ -160,6 +161,189 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
   </div>
   <div id="work"></div>
   <p class="note">Templates con datos de ejemplo: ningún nombre, teléfono ni dirección corresponde a un cliente real.</p>
+</div></section>
+</div>
+<div class="view" data-v="sistemas">
+<style>
+.syh{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;margin-bottom:18px}
+.syh p{margin:0;color:var(--mut);max-width:48ch;justify-self:end;font-size:17px}
+.sytag{display:inline-block;font:400 11px "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--gold);margin-bottom:14px}
+.sym{display:flex;gap:28px;flex-wrap:wrap;margin:26px 0 56px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+.sym b{display:block;color:var(--ink);font-size:15px;font-weight:600;margin-bottom:2px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+.case:nth-of-type(even) .cs{order:2}
+.cs .n{font:400 12px "JetBrains Mono",monospace;color:var(--gold);letter-spacing:.15em}
+.cs h3{margin:8px 0 6px;font-size:clamp(26px,3vw,38px);line-height:1.05;letter-spacing:-.02em}
+.cs .sub{margin:0 0 22px;color:var(--mut)}
+.pss{display:grid;gap:14px}
+.pss div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;font-size:15px;line-height:1.55}
+.pss span{font:500 11px "JetBrains Mono",monospace;letter-spacing:.12em;color:var(--mut);padding-top:3px;text-transform:uppercase}
+.pss p{margin:0;color:#d8d3ca}
+.chipz{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.chipz i{font-style:normal;font-size:12px;padding:5px 10px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);color:var(--mut)}
+/* mock frame */
+.mk{border-radius:14px;overflow:hidden;background:#f4f5f7;color:#1d2433;box-shadow:0 30px 80px #000a,0 0 0 1px #ffffff14;font:12px/1.4 "Inter Tight",system-ui,sans-serif;user-select:none}
+.mk .bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#e6e8ec}
+.mk .bar i{width:9px;height:9px;border-radius:50%;background:#c9ccd3}
+.mk .bar em{margin-left:10px;font-style:normal;font-size:11px;color:#7a8190;background:#fff;border-radius:6px;padding:2px 10px}
+.mk .hd{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#16324f;color:#fff;font-weight:600}
+.mk .hd small{font-weight:400;opacity:.7}
+.mk .bd{padding:14px}
+.mk .k{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+.mk .k div{background:#fff;border-radius:8px;padding:8px 10px;box-shadow:0 1px 2px #0001}
+.mk .k b{display:block;font-size:17px}
+.mk .k span{color:#7a8190;font-size:10px}
+.mk .k .g{background:#0f7b55;color:#fff}.mk .k .g span{color:#cfeee2}
+.erp{display:grid;grid-template-columns:118px 1fr;min-height:250px}
+.erp nav{background:#0f2238;color:#b8c4d6;padding:10px 8px;font-size:10.5px}
+.erp nav b{display:block;color:#5fd3a5;font-size:9px;letter-spacing:.12em;margin:10px 4px 4px}
+.erp nav span{display:block;padding:4px 6px;border-radius:5px}
+.erp nav .on{background:#ffffff1a;color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tiles div{background:#fff;border-radius:8px;padding:9px;box-shadow:0 1px 2px #0001}
+.tiles div b{display:block;font-size:11.5px}.tiles div span{color:#7a8190;font-size:10px}
+.cal{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;font-size:10px}
+.cal th{background:#eef1f5;color:#6b7280;font-weight:500;padding:4px 2px}
+.cal td{border-top:1px solid #eef1f5;height:20px;text-align:center;padding:0 2px}
+.cal td:first-child{text-align:left;padding-left:8px;font-weight:600;width:62px}
+.cal .c{display:inline-block;min-width:18px;border-radius:4px;font-size:9px;font-weight:700;padding:1px 2px}
+.c.r{background:#16324f;color:#fff}.c.a{background:#dbe9ff;color:#1d4ed8}.c.b{background:#ffe7c2;color:#b45309}.c.m{background:#ffe1e1;color:#b91c1c}.c.f{background:#e5e7eb;color:#4b5563}
+.leg{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px;font-size:9.5px;color:#6b7280}
+.leg .c{display:inline-block;min-width:18px;border-radius:4px;font-size:9px;font-weight:700;padding:1px 3px;text-align:center}
+.trz{background:#0b2545;color:#9cc3ff;position:relative;height:290px;overflow:hidden}
+.trz svg{position:absolute;inset:0;width:100%;height:100%}
+.trz .tb{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;width:26px}
+.trz .tb span{flex:none;width:26px!important;height:26px;border-radius:6px;background:#ffffff14;display:grid;place-items:center;font-size:12px;color:#cfe1ff}
+.trz .tb .on{background:#3b82f6;color:#fff}
+.trz .st{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:6px 12px;background:#06182e;font:10px "JetBrains Mono",monospace;color:#7fa7dd}
+.trz .ex{position:absolute;right:10px;top:10px;background:#3b82f6;color:#fff;border-radius:6px;padding:5px 9px;font-size:10.5px;font-weight:600}
+.kx{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;font-size:11px}
+.kx th{background:#eef1f5;color:#6b7280;font-weight:500;text-align:left;padding:6px 8px}
+.kx td{border-top:1px solid #eef1f5;padding:6px 8px}
+.kx .grp td{background:#f8fafc;font-size:9.5px;letter-spacing:.1em;color:#6b7280;font-weight:600}
+.pill{display:inline-block;border-radius:999px;padding:1px 7px;font-size:9.5px;font-weight:600}
+.pill.ok{background:#dcfce7;color:#15803d}.pill.lo{background:#fef3c7;color:#b45309}.pill.no{background:#fee2e2;color:#b91c1c}
+.mk .btns{display:flex;gap:6px;justify-content:flex-end;margin-bottom:8px}
+.mk .btns span{border-radius:7px;padding:5px 9px;font-weight:600;font-size:10.5px;background:#fff;box-shadow:0 1px 2px #0002}
+.mk .btns .p{background:#0f7b55;color:#fff}
+.syend{margin-top:56px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.syend p{margin:0;color:var(--mut);max-width:56ch}
+@media(max-width:900px){.syh,.case{grid-template-columns:minmax(0,1fr)}.syh p{justify-self:start}.case:nth-of-type(even) .cs{order:0}.pss div{grid-template-columns:minmax(0,1fr);gap:2px}.mk .k{grid-template-columns:repeat(2,1fr)}.erp{grid-template-columns:1fr}.erp nav{display:none}}
+</style>
+<section class="band"><div class="wrap">
+  <div class="syh rv">
+    <div><span class="sytag">DISEÑO DE PRODUCTO DIGITAL</span><h2>Sistemas internos que reemplazan el Excel, el papel y el WhatsApp.</h2></div>
+    <p>Además de webs, diseñamos y construimos el software con el que una empresa opera todos los días. Cada caso parte de un problema real de uso, no de una lista de funciones.</p>
+  </div>
+  <div class="sym rv">
+    <div><b>Investigación en campo</b>Con quien usa el sistema</div>
+    <div><b>Flujos y pantallas</b>Antes de escribir código</div>
+    <div><b>Producto funcionando</b>Con usuarios y roles reales</div>
+    <div><b>Iteración</b>Versiones según el uso diario</div>
+  </div>
+
+  <article class="case rv">
+    <div class="cs">
+      <span class="n">CASO 01 · ERP / PORTAL DE GESTIÓN</span>
+      <h3>Toda la empresa en un solo portal</h3>
+      <p class="sub">Empresa de transporte de carga pesada · 30+ módulos</p>
+      <div class="pss">
+        <div><span>Problema</span><p>Cada área llevaba su propio Excel, los documentos vivían en Drive y los pedidos llegaban por WhatsApp. Gerencia no tenía una vista del día y los vencimientos se pasaban.</p></div>
+        <div><span>Solución</span><p>Un portal con menú por área (administración, flota, liquidaciones, RRHH, SSOMA) y un "Mi espacio" donde cada trabajador ve sus boletas, su CTS y pide vacaciones sin llamar a nadie.</p></div>
+        <div><span>Lógica</span><p>Una sola base de datos como fuente de verdad: unidades, personas y rutas se registran una vez y todos los módulos las reutilizan. Los roles deciden qué ve cada usuario y la portada muestra solo lo pendiente de hoy.</p></div>
+      </div>
+      <div class="chipz"><i>Arquitectura de información</i><i>Roles y permisos</i><i>Autoservicio del trabajador</i><i>Alertas</i></div>
+    </div>
+    <div class="mk" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><em>sistema.empresa.com</em></div>
+      <div class="erp"><nav><span class="on">⌂ Inicio</span><b>MI ESPACIO</b><span>Mis boletas</span><span>Vacaciones</span><b>FLOTA</b><span>Programación</span><span>Seguimiento</span><span>Estatus de flota</span><b>RRHH</b><span>Personal</span><span>Planilla</span><b>SSOMA</b><span>EPP · Kardex</span></nav>
+        <div class="bd"><div style="background:linear-gradient(120deg,#0f2238,#16324f);color:#fff;border-radius:10px;padding:12px 14px;margin-bottom:10px"><small style="opacity:.6;font-size:9px;letter-spacing:.12em">PORTAL DE GESTIÓN</small><div style="font-size:16px;font-weight:600">Hola, Carla 👋</div><small style="opacity:.75">Este es tu centro de operaciones.</small></div>
+          <div class="k"><div class="g"><b>0</b><span>vencimientos en 7 días</span></div><div><b>3</b><span>solicitudes por aprobar</span></div><div><b>18/24</b><span>asistencia hoy</span></div><div><b>63%</b><span>jornada en curso</span></div></div>
+          <div class="tiles"><div><b>Mis boletas</b><span>Tus boletas de pago</span></div><div><b>Mi CTS</b><span>Depósitos</span></div><div><b>Vacaciones</b><span>Saldo: 12 días</span></div></div>
+        </div></div></div>
+  </article>
+
+  <article class="case rv">
+    <div class="cs">
+      <span class="n">CASO 02 · OPERACIONES</span>
+      <h3>Seguimiento de unidades por excepción</h3>
+      <p class="sub">Calendario de flota y disponibilidad</p>
+      <div class="pss">
+        <div><span>Problema</span><p>Alguien llenaba a mano, día por día y camión por camión, dónde estaba cada unidad. Era doble trabajo, porque los mismos viajes ya se registraban al liquidarlos, y los números nunca cuadraban.</p></div>
+        <div><span>Solución</span><p>Un calendario que ya no se llena todos los días: solo se marcan las excepciones (taller o fuera de servicio). Vueltas, días en ruta y rendimiento se calculan solos.</p></div>
+        <div><span>Lógica</span><p>Los viajes liquidados alimentan el tablero y las excepciones descuentan disponibilidad. Cada ruta tiene un código de color y con clic derecho se deja una nota. Todo se exporta a Excel.</p></div>
+      </div>
+      <div class="chipz"><i>Diseño por excepción</i><i>Datos derivados</i><i>Codificación visual</i><i>Menos carga operativa</i></div>
+    </div>
+    <div class="mk" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><em>sistema.empresa.com/flota/seguimiento</em></div>
+      <div class="hd">Seguimiento de unidades <small>Marzo</small></div>
+      <div class="bd">
+        <div class="leg"><span class="c r">R1</span>Ruta 1 <span class="c a">R2</span>Ruta 2 <span class="c b">R3</span>Ruta 3 <span class="c m">TA</span>Taller <span class="c f">FS</span>Fuera de servicio</div>
+        <table class="cal"><tr><th>Unidad</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
+          <tr><td>ABC-101</td><td><span class="c r">R1</span></td><td></td><td><span class="c r">R1</span></td><td></td><td></td><td><span class="c a">R2</span></td><td></td><td></td><td><span class="c r">R1</span></td><td></td></tr>
+          <tr><td>ABC-102</td><td></td><td><span class="c b">R3</span></td><td></td><td><span class="c m">TA</span></td><td><span class="c m">TA</span></td><td></td><td><span class="c b">R3</span></td><td></td><td></td><td></td></tr>
+          <tr><td>ABC-103</td><td><span class="c a">R2</span></td><td></td><td></td><td><span class="c a">R2</span></td><td></td><td></td><td><span class="c a">R2</span></td><td></td><td></td><td><span class="c a">R2</span></td></tr>
+          <tr><td>ABC-104</td><td><span class="c f">FS</span></td><td><span class="c f">FS</span></td><td><span class="c f">FS</span></td><td></td><td><span class="c r">R1</span></td><td></td><td></td><td><span class="c r">R1</span></td><td></td><td></td></tr>
+          <tr><td>ABC-105</td><td></td><td><span class="c r">R1</span></td><td></td><td></td><td><span class="c b">R3</span></td><td></td><td></td><td><span class="c b">R3</span></td><td></td><td><span class="c r">R1</span></td></tr>
+        </table>
+        <div class="k" style="margin:10px 0 0"><div><b>41</b><span>vueltas del mes</span></div><div><b style="color:#b91c1c">5</b><span>días en taller</span></div><div><b>92%</b><span>disponibilidad</span></div><div><b>12</b><span>unidades</span></div></div>
+      </div></div>
+  </article>
+
+  <article class="case rv">
+    <div class="cs">
+      <span class="n">CASO 03 · HERRAMIENTA TÉCNICA</span>
+      <h3>Trazo, un editor de planos en el navegador</h3>
+      <p class="sub">Diseño del patio de maniobras de una base operativa</p>
+      <div class="pss">
+        <div><span>Problema</span><p>Para ordenar el patio (estacionamiento, giros de tractocamiones y señalética) hacía falta AutoCAD y un dibujante. Cada cambio era una ronda de correos y esperas.</p></div>
+        <div><span>Solución</span><p>Un editor CAD liviano que corre en el navegador, a escala real y calibrado con las coordenadas GPS del terreno. Lo usa quien conoce la operación, no solo un dibujante.</p></div>
+        <div><span>Lógica</span><p>Biblioteca de símbolos (tracto con su radio de giro, señales) que se arrastran al plano; las medidas son reales y el resultado se exporta en DXF para abrirlo en AutoCAD.</p></div>
+      </div>
+      <div class="chipz"><i>Herramienta para expertos</i><i>Escala real</i><i>Exportación DXF</i><i>Sin instalar nada</i></div>
+    </div>
+    <div class="mk" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><em>trazo · plano-base.dxf</em></div>
+      <div class="trz">
+        <svg viewBox="0 0 600 290" preserveAspectRatio="xMidYMid meet"><defs><pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff10"/></pattern></defs><rect width="600" height="290" fill="url(#gr)"/>
+          <path d="M80 40 L540 52 L520 250 L95 238 Z" fill="none" stroke="#9cc3ff" stroke-width="1.6"/>
+          <g stroke="#9cc3ff" stroke-width="1" fill="#9cc3ff22"><rect x="120" y="70" width="70" height="22" rx="3"/><rect x="120" y="102" width="70" height="22" rx="3"/><rect x="120" y="134" width="70" height="22" rx="3"/><rect x="120" y="166" width="70" height="22" rx="3"/></g>
+          <circle cx="360" cy="150" r="70" fill="none" stroke="#fbbf24" stroke-dasharray="5 5"/><rect x="335" y="140" width="50" height="20" rx="3" fill="#fbbf2433" stroke="#fbbf24"/>
+          <text x="368" y="76" fill="#fbbf24" font-size="11" font-family="monospace">R 12.5 m</text>
+          <g fill="#f87171"><polygon points="470,90 482,110 458,110"/><circle cx="470" cy="190" r="10"/></g>
+          <path d="M80 262 L520 274" stroke="#7fa7dd" stroke-width=".8"/><text x="270" y="284" fill="#7fa7dd" font-size="10" font-family="monospace">99.31 m</text>
+        </svg>
+        <div class="tb"><span class="on">↖</span><span>▭</span><span>◯</span><span>⚠</span><span>📏</span></div>
+        <div class="ex">Exportar DXF</div>
+        <div class="st"><span>Escala 1:500 · capa: SEÑALÉTICA</span><span>16°20'S 71°35'W</span></div>
+      </div></div>
+  </article>
+
+  <article class="case rv">
+    <div class="cs">
+      <span class="n">CASO 04 · SEGURIDAD Y SALUD (SSOMA)</span>
+      <h3>Kardex de EPP: del formato en papel a un historial</h3>
+      <p class="sub">Stock, compras y entregas de equipos de protección</p>
+      <div class="pss">
+        <div><span>Problema</span><p>Las entregas de casco, guantes o zapatos se firmaban en papel. Nadie sabía cuánto stock quedaba por talla ni qué había recibido cada trabajador, y una auditoría era una búsqueda de hojas.</p></div>
+        <div><span>Solución</span><p>Un kardex donde las compras suman y las entregas restan. Cada entrega queda en el legajo del trabajador y se exporta en el formato oficial de la empresa.</p></div>
+        <div><span>Lógica</span><p>El saldo nunca se escribe a mano: sale de los movimientos. Los artículos se agrupan por tipo de protección y se marcan solos en "stock bajo" o "sin stock" para comprar a tiempo.</p></div>
+      </div>
+      <div class="chipz"><i>Registro por movimientos</i><i>Trazabilidad</i><i>Estados automáticos</i><i>Formato oficial</i></div>
+    </div>
+    <div class="mk" aria-hidden="true"><div class="bar"><i></i><i></i><i></i><em>sistema.empresa.com/ssoma/epp</em></div>
+      <div class="hd">EPP · Kardex y entregas <small>Stock actual</small></div>
+      <div class="bd"><div class="btns"><span>+ Registrar compra</span><span class="p">+ Entregar EPP</span></div>
+        <table class="kx"><tr><th>Artículo</th><th>Tallas</th><th>Stock</th><th></th></tr>
+          <tr class="grp"><td colspan="4">PROTECCIÓN CABEZA</td></tr>
+          <tr><td>Casco de seguridad</td><td>—</td><td>14</td><td><span class="pill ok">OK</span></td></tr>
+          <tr class="grp"><td colspan="4">PROTECCIÓN OJOS</td></tr>
+          <tr><td>Lentes claros</td><td>—</td><td>2</td><td><span class="pill lo">Stock bajo</span></td></tr>
+          <tr class="grp"><td colspan="4">PROTECCIÓN PIES</td></tr>
+          <tr><td>Zapato punta de acero</td><td>40 · 41 · 42</td><td>9</td><td><span class="pill ok">OK</span></td></tr>
+          <tr><td>Botas de jebe</td><td>—</td><td>0</td><td><span class="pill no">Sin stock</span></td></tr>
+        </table></div></div>
+  </article>
+
+  <div class="syend rv"><p>Las pantallas de esta sección están recreadas con datos de ejemplo para proteger la información de nuestros clientes.</p><a class="btn" href="#contacto" data-go="contacto">Quiero un sistema así →</a></div>
 </div></section>
 </div>
 <div class="view" data-v="nosotros">
@@ -283,7 +467,7 @@ footer{padding:40px max(5vw,16px) 32px;border-top:1px solid var(--line)}
 <footer id="foot">
   <div class="ft">
     <svg viewBox="0 0 1480 440" aria-label="BMJ"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg>
-    <nav><a href="#trabajos" data-go="trabajos">Trabajos</a><a href="#nosotros" data-go="nosotros">Nosotros</a><a href="#servicios" data-go="servicios">Servicios</a><a href="#contacto" data-go="contacto">Contacto</a></nav>
+    <nav><a href="#trabajos" data-go="trabajos">Trabajos</a><a href="#sistemas" data-go="sistemas">Sistemas</a><a href="#nosotros" data-go="nosotros">Nosotros</a><a href="#servicios" data-go="servicios">Servicios</a><a href="#contacto" data-go="contacto">Contacto</a></nav>
     <span>© 2026 BMJ · Arequipa, Perú · <a href="/privacidad.html" style="text-decoration:none">Privacidad</a> · <a href="#" data-cookies style="text-decoration:none">Cookies</a></span>
   </div>
 </footer>
@@ -351,7 +535,7 @@ const PROJECTS = [                        // img = captura; pc/mov = archivo de 
 const SERVICES = [
   {t:'Landing pages',d:'Una página enfocada en vender un producto o servicio, con botón directo a WhatsApp.',i:['Lista en 3 días','Dominio y hosting','Textos persuasivos']},
   {t:'Webs completas',d:'Tu negocio con varias secciones: servicios, catálogo, nosotros, blog y contacto.',i:['Diseño a medida','SEO básico','Panel para editar']},
-  {t:'Apps a medida',d:'Sistemas internos para ordenar tu operación: inventarios, flotas, reportes y control.',i:['Multiusuario','Exportación a Excel','Acceso desde el celular']},
+  {t:'Sistemas y producto digital',d:'Diseñamos y construimos el software interno de tu empresa: portales, ERP, flotas, inventarios y control. Primero el flujo de uso, después el código.',i:['Investigación con usuarios','Prototipo de pantallas','Roles, reportes y Excel']},
   {t:'Automatización con IA',d:'Asistentes y flujos que leen documentos, responden clientes o generan reportes solos.',i:['Lectura de formatos','Chatbots','Reportes automáticos']},
 ];
 const STEPS = [
@@ -497,8 +681,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!
 addEventListener('hashchange',()=>go(location.hash.slice(1)||'inicio'));
 document.getElementById('wab').href=wa('Hola BMJ, quiero información sobre una web para mi negocio.');
 const tm=document.getElementById('tm');
-const clock=()=>{try{tm.textContent='Arequipa, '+new Intl.DateTimeFormat('es-PE',{timeZone:'America/Lima',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}catch(e){}};
-clock();setInterval(clock,20000);
+
 document.getElementById('wat').href=wa('');
 
 // ===== Visor de webs =====
