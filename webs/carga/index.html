@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruta Andina Cargo | Transporte de carga pesada en Arequipa</title>
+<meta name="description" content="Transporte de carga pesada, plataformas y furgones desde Arequipa (Carretera Industrial) a Lima y todo el Perú. Cotiza directo por WhatsApp al 999 000 333.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ruta Andina Cargo · Transporte de carga pesada en Arequipa">
+<meta property="og:description" content="Plataformas y furgones en rutas Arequipa – Lima y todo el Perú. Cotiza por WhatsApp.">
+<meta property="og:image" content="fotos/tracto-rojo.jpg">
+<meta property="og:locale" content="es_PE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0b0c'/%3E%3Cpath d='M10 22c14-9 30-9 44-2-14-4-30-4-44 2z' fill='%23ffd400'/%3E%3Ctext x='32' y='50' text-anchor='middle' font-family='Arial' font-weight='900' font-style='italic' font-size='24' fill='%23fff'%3ET%26T%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="fotos/tracto-rojo.jpg">
+<style>
+:root{
+  --negro:#0b0b0c; --negro-2:#141416; --blanco:#fff; --gris:#5b5d63; --gris-claro:#eef0f2;
+  --acento:#ffd400; --acento-osc:#e6bf00;
+  --hh:64px; --radio:10px; --gutter:16px; --max:1200px;
+}
+@media (min-width:900px){ :root{ --hh:76px; --gutter:32px; } }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh);-webkit-text-size-adjust:100%}
+body{font-family:Lato,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:400;color:var(--negro);background:var(--blanco);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select{font:inherit}
+.envoltura{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.titulo{font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:-.01em}
+.eyebrow{display:inline-block;font-weight:900;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--acento)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:var(--radio);border:0;cursor:pointer;
+  font-weight:900;font-size:16px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:transform .15s, background .2s, box-shadow .2s}
+.btn:active{transform:scale(.98)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-acento{background:var(--acento);color:var(--negro)}
+.btn-acento:hover{background:var(--acento-osc)}
+.btn-negro{background:var(--negro);color:var(--blanco)}
+.btn-negro:hover{background:#26272b}
+.btn-borde{background:transparent;color:var(--negro);box-shadow:inset 0 0 0 2px var(--negro)}
+.btn-borde:hover{background:var(--negro);color:var(--blanco)}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+
+/* Cabecera */
+.cabecera{position:fixed;inset:0 0 auto 0;height:var(--hh);z-index:50;transition:background .3s, box-shadow .3s}
+.cabecera::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.55),transparent);pointer-events:none;transition:opacity .3s}
+.cabecera.solida{background:var(--negro);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.cabecera.solida::before{opacity:0}
+.cabecera .envoltura{position:relative;height:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.marca{display:flex;align-items:center;text-decoration:none}
+.marca svg{height:38px;width:auto}
+.marca{opacity:0;transform:translateY(-6px);transition:opacity .3s, transform .3s}
+.cabecera.solida .marca{opacity:1;transform:none}
+@media (min-width:900px){.marca svg{height:46px}}
+.cab-acciones{display:flex;align-items:center;gap:10px}
+.icono-btn{width:48px;height:48px;border-radius:var(--radio);display:grid;place-items:center;border:0;cursor:pointer;text-decoration:none}
+.icono-btn svg{width:24px;height:24px}
+.icono-wa{color:var(--blanco);box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.icono-wa:hover{background:rgba(255,255,255,.12)}
+.hamburguesa{background:var(--acento);color:var(--negro)}
+.hamburguesa span{display:block;width:22px;height:3px;background:currentColor;border-radius:2px;position:relative}
+.hamburguesa span::before,.hamburguesa span::after{content:"";position:absolute;left:0;width:22px;height:3px;background:currentColor;border-radius:2px;transition:transform .25s}
+.hamburguesa span::before{top:-7px}.hamburguesa span::after{top:7px}
+.menu-abierto .hamburguesa span{background:transparent}
+.menu-abierto .hamburguesa span::before{transform:translateY(7px) rotate(45deg)}
+.menu-abierto .hamburguesa span::after{transform:translateY(-7px) rotate(-45deg)}
+.nav-escritorio{display:none}
+@media (min-width:1100px){
+  .nav-escritorio{display:flex;gap:28px;margin-left:auto;margin-right:18px}
+  .nav-escritorio a{color:var(--blanco);text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
+  .nav-escritorio a:hover{color:var(--acento);opacity:1}
+  .hamburguesa{display:none}
+}
+
+/* Menú */
+.menu{position:fixed;inset:0;z-index:40;background:var(--negro);color:var(--blanco);padding:calc(var(--hh) + 24px) var(--gutter) 32px;
+  display:flex;flex-direction:column;gap:28px;opacity:0;visibility:hidden;transition:opacity .25s, visibility .25s;overflow-y:auto}
+.menu-abierto .menu{opacity:1;visibility:visible}
+.menu nav{display:flex;flex-direction:column}
+.menu nav a{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);
+  text-decoration:none;font-weight:900;font-size:clamp(24px,7vw,40px);text-transform:uppercase;letter-spacing:-.01em}
+.menu nav a::after{content:"→";color:var(--acento);font-size:.8em}
+.menu nav a:hover{color:var(--acento)}
+.menu .btn{width:100%;max-width:420px}
+.menu-dato{color:rgba(255,255,255,.65);font-size:15px}
+.menu-abierto{overflow:hidden}
+
+/* Portada */
+.portada{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--blanco);
+  padding:calc(var(--hh) + 32px) var(--gutter) 72px;isolation:isolate;overflow:hidden;background:var(--negro)}
+.portada .fondo{position:absolute;inset:0;z-index:-2;background:url(fotos/tracto-rojo.jpg) 64% center/cover no-repeat;transform:scale(1.04)}
+@media (min-width:900px){
+  .portada{align-items:flex-end;padding-bottom:48px}
+  .portada .fondo{background-position:center 40%;bottom:20%;transform:none}
+  .bajar{display:none}
+  body .portada::after{background:linear-gradient(180deg,rgba(11,11,12,.5) 0%,rgba(11,11,12,0) 20%,rgba(11,11,12,0) 42%,rgba(11,11,12,.8) 66%,var(--negro) 79%)}
+}
+@media (max-width:899px){
+  .portada{align-items:flex-end;padding-bottom:64px}
+  .portada .fondo{background-size:auto 66%;background-position:72% 0;transform:none;top:var(--hh)}
+  body .portada::after{background:linear-gradient(180deg,var(--negro) 0%,rgba(11,11,12,0) 18%,rgba(11,11,12,0) 46%,rgba(11,11,12,.9) 61%,var(--negro) 67%)}
+  .bajar{display:none}
+}
+.portada::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(ellipse at 50% 45%,rgba(11,11,12,.55) 0%,rgba(11,11,12,.2) 70%),linear-gradient(180deg,rgba(11,11,12,.45) 0%,rgba(11,11,12,.05) 30%,rgba(11,11,12,.25) 65%,rgba(11,11,12,.92) 100%)}
+.portada-contenido{max-width:900px;display:flex;flex-direction:column;align-items:center}
+.portada-contenido{width:100%}
+.portada h1{width:100%;display:flex;flex-direction:column;align-items:center;margin-bottom:28px;font-weight:400;line-height:1.25}
+.portada-logo{display:block;width:min(600px,100%);filter:drop-shadow(0 4px 18px rgba(0,0,0,.6))}
+.portada-logo svg{display:block;width:100%;height:auto}
+.portada-frase{margin-top:6px;font-weight:700;font-size:clamp(23px,6.2vw,34px);color:var(--acento);text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.portada-rubro{margin-top:8px;font-size:clamp(16px,4.2vw,19px);color:rgba(255,255,255,.88);text-shadow:0 1px 10px rgba(0,0,0,.8)}
+.portada .btn{width:100%;max-width:360px;min-height:60px;font-size:17px}
+.portada-rutas{margin-top:22px;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.bajar{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:28px;height:44px;border:2px solid rgba(255,255,255,.6);border-radius:14px}
+.bajar::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--acento);animation:rueda 1.8s infinite}
+@keyframes rueda{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+@media (max-height:640px){.bajar{display:none}}
+
+/* Carrusel de servicios */
+.carrusel{position:relative;height:calc(100vh - var(--hh));height:calc(100svh - var(--hh));min-height:600px;max-height:980px;background:var(--negro);color:var(--blanco);overflow:hidden;touch-action:pan-y}
+.diapo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .7s ease, visibility .7s}
+.diapo.activa{opacity:1;visibility:visible}
+.diapo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 7s ease-out}
+.diapo.activa img{transform:scale(1)}
+.diapo::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(11,11,12,.55) 0%,rgba(11,11,12,.1) 30%,rgba(11,11,12,.55) 58%,rgba(11,11,12,.96) 100%)}
+@media (min-width:900px){.diapo::after{background:linear-gradient(90deg,rgba(11,11,12,.15) 0%,rgba(11,11,12,.35) 40%,rgba(11,11,12,.88) 100%),linear-gradient(180deg,transparent 60%,rgba(11,11,12,.9) 100%)}}
+.diapo-texto{position:absolute;z-index:2;right:var(--gutter);left:var(--gutter);bottom:calc(var(--tabs-h) + 28px);text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+@media (min-width:900px){.diapo-texto{left:auto;width:min(760px,58vw);right:max(var(--gutter),calc((100vw - var(--max))/2 + var(--gutter)));bottom:calc(var(--tabs-h) + 56px)}}
+.diapo-num{font-weight:900;font-size:13px;letter-spacing:.2em;color:var(--acento);margin-bottom:10px}
+.diapo-titulo{font-size:clamp(26px,7vw,44px);line-height:1.05}
+.diapo-bajada{margin:8px 0 18px;max-width:440px;font-size:clamp(16px,4.2vw,19px);color:rgba(255,255,255,.9)}
+.diapo-texto .btn{min-width:200px}
+.carrusel{--tabs-h:100px}
+@media (min-width:900px){.carrusel{--tabs-h:132px}}
+.pestanas{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:0 var(--gutter) 14px}
+.pestanas-in{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+@media (min-width:900px){.pestanas{padding-bottom:28px}.pestanas-in{gap:14px;padding:0 var(--gutter)}}
+.pestana{position:relative;background:none;border:0;color:var(--blanco);cursor:pointer;text-align:left;padding:0;display:flex;flex-direction:column;gap:7px;min-width:0}
+.pestana-foto{position:relative;width:100%;aspect-ratio:16/10;border-radius:8px;overflow:hidden;background:#222;outline:2px solid transparent;transition:outline-color .2s}
+.pestana-foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(.6) brightness(.6);transition:filter .3s}
+.pestana.activa .pestana-foto{outline-color:var(--acento)}
+.pestana.activa .pestana-foto img,.pestana:hover .pestana-foto img{filter:none}
+.pestana-txt{font-weight:900;font-size:10.5px;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.75}
+.pestana.activa .pestana-txt{opacity:1;color:var(--acento)}
+@media (min-width:900px){.pestana-foto{aspect-ratio:auto;height:84px}.pestana-txt{font-size:13px;letter-spacing:.08em}}
+.barra{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--acento);z-index:2}
+.pestana.activa .barra{animation:llenar var(--dur,6s) linear forwards}
+.carrusel.pausa .pestana.activa .barra{animation-play-state:paused}
+@keyframes llenar{to{width:100%}}
+
+/* Rutas (tarjetas sobre foto) */
+.rutas{position:relative;color:var(--blanco);padding:88px 0;isolation:isolate;overflow:hidden;background:var(--negro)}
+.rutas .fondo{position:absolute;inset:0;z-index:-2;background:url(fotos/rutas.jpg) center/cover no-repeat}
+.rutas::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,12,.78),rgba(11,11,12,.5) 45%,rgba(11,11,12,.82))}
+.seccion-cab{margin-bottom:40px;max-width:720px}
+@media (min-width:900px){.seccion-cab{max-width:940px}}
+.seccion-cab h2{font-size:clamp(28px,7.4vw,48px);margin-top:10px}
+.seccion-cab p{margin-top:14px;font-size:18px;color:inherit;opacity:.85}
+.tarjetas-rutas{display:grid;gap:14px}
+@media (min-width:760px){.tarjetas-rutas{grid-template-columns:repeat(3,1fr);gap:20px}}
+.tarjeta-ruta{background:var(--blanco);color:var(--negro);border-radius:var(--radio);border-left:6px solid var(--acento);padding:24px 22px;display:flex;flex-direction:column;gap:6px;text-decoration:none;
+  transition:transform .2s, box-shadow .2s;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.tarjeta-ruta:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.tarjeta-ruta .ruta-et{font-weight:900;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
+.tarjeta-ruta strong{font-weight:900;font-size:30px;text-transform:uppercase;line-height:1}
+.tarjeta-ruta span.txt{color:var(--gris);font-size:16px}
+.tarjeta-ruta .ir{margin-top:10px;font-weight:900;font-size:14px;letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.tarjeta-ruta .ir::after{content:"→";color:var(--negro);background:var(--acento);width:26px;height:26px;border-radius:6px;display:grid;place-items:center}
+
+/* Por qué elegirnos */
+.porque{padding:88px 0;background:var(--blanco)}
+.porque .eyebrow{color:var(--negro);background:var(--acento);padding:5px 10px;border-radius:6px}
+.razones{display:grid;gap:0;border-top:2px solid var(--negro)}
+@media (min-width:760px){.razones{grid-template-columns:repeat(2,1fr);column-gap:48px}}
+@media (min-width:1100px){.razones{grid-template-columns:repeat(4,1fr);column-gap:32px}}
+.razon{padding:26px 0;border-bottom:1px solid #d9dce0;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
+@media (min-width:1100px){.razon{grid-template-columns:1fr;border-bottom:0}}
+.razon-ico{width:52px;height:52px;border-radius:var(--radio);background:var(--negro);color:var(--acento);display:grid;place-items:center}
+.razon-ico svg{width:26px;height:26px}
+.razon h3{font-weight:900;font-size:21px;text-transform:uppercase;line-height:1.1;margin-bottom:6px}
+.razon p{color:var(--gris);font-size:16px}
+.compromiso{margin-top:36px;font-size:15px;color:var(--gris)}
+.compromiso b{color:var(--negro)}
+
+/* Unidades (servicio extra informativo) */
+.unidades{position:relative;color:var(--blanco);padding:88px 0;isolation:isolate;overflow:hidden;background:var(--negro)}
+.unidades .fondo{position:absolute;inset:0;z-index:-2;background:url(fotos/unidades.jpg) center/cover no-repeat}
+.unidades::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,12,.88),rgba(11,11,12,.6) 50%,rgba(11,11,12,.9))}
+@media (min-width:900px){.unidades::after{background:linear-gradient(90deg,rgba(11,11,12,.92) 30%,rgba(11,11,12,.55))}}
+.unidades-grid{display:grid;gap:12px;margin-bottom:32px}
+@media (min-width:760px){.unidades-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media (min-width:1100px){.unidades-grid{grid-template-columns:repeat(4,1fr)}}
+.unidad{background:rgba(11,11,12,.55);border:1px solid rgba(255,255,255,.16);border-left:4px solid var(--acento);border-radius:var(--radio);padding:16px 18px;display:flex;gap:14px;align-items:center;backdrop-filter:blur(4px)}
+.unidad svg{width:40px;height:40px;color:var(--acento);flex:none}
+@media (min-width:1100px){.unidad{flex-direction:column;align-items:flex-start;padding:22px}}
+.unidad b{display:block;font-weight:900;text-transform:uppercase;font-size:17px;line-height:1.15}
+.unidad small{color:rgba(255,255,255,.7);font-size:14px}
+.unidades .btn{width:100%;max-width:380px}
+.nota-chica{margin-top:14px;font-size:14px;color:rgba(255,255,255,.6)}
+
+/* Ubicación */
+.ubicacion{padding:88px 0;background:var(--gris-claro)}
+.ubicacion .eyebrow{color:var(--negro);background:var(--acento);padding:5px 10px;border-radius:6px}
+.ubi-grid{display:grid;gap:20px}
+@media (min-width:900px){.ubi-grid{grid-template-columns:1.35fr 1fr;gap:28px;align-items:stretch}}
+.mapa{border-radius:var(--radio);overflow:hidden;background:#d6d9dd;min-height:320px;position:relative}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ubi-ficha{background:var(--blanco);border-radius:var(--radio);padding:26px 22px;display:flex;flex-direction:column;gap:18px;box-shadow:0 1px 0 #d9dce0}
+.dato{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start}
+.dato svg{width:22px;height:22px;margin-top:2px}
+.dato .et{display:block;font-weight:900;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.dato .val{font-size:17px}
+.dato a.val{font-weight:700;text-decoration:none}
+.ubi-botones{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.ubi-botones .btn{padding:0 12px;font-size:15px}
+
+/* Cierre */
+.cierre{background:var(--acento);color:var(--negro);padding:72px 0}
+.cierre-grid{display:grid;gap:28px}
+@media (min-width:900px){.cierre-grid{grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}}
+.cierre h2{font-size:clamp(28px,7.4vw,48px)}
+.cierre p{margin-top:12px;font-size:18px}
+.formulario{display:grid;gap:12px}
+@media (min-width:600px){.formulario{grid-template-columns:1fr 1fr}.formulario .btn{grid-column:1/-1}}
+.campo label{display:block;font-weight:900;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.campo select,.campo input{width:100%;min-height:56px;border-radius:var(--radio);border:2px solid var(--negro);background:var(--blanco);color:var(--negro);padding:0 14px;font-size:17px;appearance:none;-webkit-appearance:none}
+.campo select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%230b0b0c' stroke-width='2.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+.formulario .btn{width:100%;min-height:60px}
+
+/* Pie */
+.pie{background:var(--negro);color:rgba(255,255,255,.75);padding:56px 0 calc(40px + env(safe-area-inset-bottom));font-size:15px}
+.pie-grid{display:grid;gap:28px}
+@media (min-width:760px){.pie-grid{grid-template-columns:1.2fr 1fr 1fr}}
+.pie svg.logo{height:48px;width:auto;margin-bottom:14px}
+.pie h3{color:var(--blanco);font-weight:900;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.pie a{color:var(--blanco);text-decoration:none}
+.pie a:hover{color:var(--acento)}
+.pie ul{list-style:none;display:grid;gap:6px}
+.pie-legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:rgba(255,255,255,.5)}
+
+/* WhatsApp flotante */
+.flotante{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:45;width:60px;height:60px;border-radius:50%;
+  background:var(--acento);color:var(--negro);display:grid;place-items:center;box-shadow:0 0 0 3px var(--negro),0 10px 26px rgba(0,0,0,.4);
+  transition:opacity .25s, transform .25s, visibility 0s}
+.flotante svg{width:30px;height:30px}
+.flotante.oculto{opacity:0;transform:scale(.6);pointer-events:none;visibility:hidden;transition:opacity .25s, transform .25s, visibility 0s linear .25s}
+.menu-abierto .flotante{opacity:0;pointer-events:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .diapo img,.diapo.activa img{transform:none;transition:none}
+  .bajar::after{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="cabecera" id="cabecera">
+  <div class="envoltura">
+    <a class="marca" href="#inicio" aria-label="Inicio" data-logo></a>
+    <nav class="nav-escritorio" aria-label="Principal" data-nav></nav>
+    <div class="cab-acciones">
+      <a class="icono-btn icono-wa" data-wa="cabecera" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"></a>
+      <button class="icono-btn hamburguesa" id="btnMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú" data-nav></nav>
+  <a class="btn btn-acento" data-wa="menu" target="_blank" rel="noopener"></a>
+  <p class="menu-dato" data-menu-dato></p>
+</div>
+
+<main>
+  <section class="portada" id="inicio">
+    <div class="fondo" role="img" aria-label="Tracto rojo de Ruta Andina Cargo al atardecer"></div>
+    <div class="portada-contenido">
+      <h1>
+        <span class="portada-logo" data-logo></span>
+        <span class="portada-frase" data-frase></span>
+        <span class="portada-rubro" data-portada-rubro></span>
+      </h1>
+      <a class="btn btn-acento" data-wa="portada" target="_blank" rel="noopener"></a>
+      <div class="portada-rutas" data-portada-rutas></div>
+    </div>
+    <a class="bajar" href="#servicios" aria-label="Ver servicios"></a>
+  </section>
+
+  <section class="carrusel" id="servicios" aria-roledescription="carrusel" aria-label="Servicios">
+    <div data-diapos></div>
+    <div class="pestanas"><div class="pestanas-in" role="tablist" data-pestanas></div></div>
+  </section>
+
+  <section class="rutas" id="rutas">
+    <div class="fondo" role="img" aria-label="Cordillera con neblina en el sur del Perú"></div>
+    <div class="envoltura">
+      <div class="seccion-cab">
+        <span class="eyebrow">Rutas</span>
+        <h2 class="titulo">Dónde movemos tu carga</h2>
+        <p data-rutas-txt></p>
+      </div>
+      <div class="tarjetas-rutas" data-rutas></div>
+    </div>
+  </section>
+
+  <section class="porque" id="nosotros">
+    <div class="envoltura">
+      <div class="seccion-cab">
+        <span class="eyebrow">Por qué elegirnos</span>
+        <h2 class="titulo">Claro desde el primer mensaje</h2>
+      </div>
+      <div class="razones" data-razones></div>
+      <p class="compromiso" data-compromiso></p>
+    </div>
+  </section>
+
+  <section class="unidades" id="unidades">
+    <div class="fondo" role="img" aria-label="Tracto estacionado en patio de carga de noche"></div>
+    <div class="envoltura">
+      <div class="seccion-cab">
+        <span class="eyebrow">Trabaja con nosotros</span>
+        <h2 class="titulo" data-extra-titulo></h2>
+        <p data-extra-txt></p>
+      </div>
+      <div class="unidades-grid" data-extra></div>
+      <a class="btn btn-acento" data-wa="unidades" target="_blank" rel="noopener"></a>
+      <p class="nota-chica" data-extra-nota></p>
+    </div>
+  </section>
+
+  <section class="ubicacion" id="ubicacion">
+    <div class="envoltura">
+      <div class="seccion-cab">
+        <span class="eyebrow">Ubicación</span>
+        <h2 class="titulo">Nuestra base en Arequipa</h2>
+      </div>
+      <div class="ubi-grid">
+        <div class="mapa" data-mapa></div>
+        <div class="ubi-ficha" data-ficha></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cierre" id="cotizar">
+    <div class="envoltura cierre-grid">
+      <div>
+        <h2 class="titulo">¿Qué necesitas mover?</h2>
+        <p>Elige el tipo de carga y te respondemos por WhatsApp.</p>
+      </div>
+      <form class="formulario" id="formCotizar" novalidate>
+        <div class="campo">
+          <label for="fTipo">Tipo de carga</label>
+          <select id="fTipo" data-tipos></select>
+        </div>
+        <div class="campo">
+          <label for="fRuta">Ruta (opcional)</label>
+          <input id="fRuta" type="text" placeholder="Ej.: Lima → Arequipa" autocomplete="off" maxlength="80">
+        </div>
+        <button class="btn btn-negro" type="submit" data-wa-icono>Enviar por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="pie" data-pie></footer>
+
+<a class="flotante" id="flotante" data-wa="flotante" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"></a>
+
+<script>
+/* ===================================================================
+   DATOS DEL NEGOCIO — todo lo que se muestra sale de aquí.
+   null = dato que falta confirmar con el dueño (no se muestra).
+   =================================================================== */
+const NEGOCIO = {
+  nombre: "Ruta Andina Cargo",
+  nombreFacebook: "Ruta Andina Cargo",
+  razonSocial: null,            // [FALTA: razón social] — el camión azul dice "(dato de ejemplo)": confirmar
+  ruc: null,                    // [FALTA: RUC]
+  frase: "Tus aliados de confianza",   // frase de la portada
+  rubro: "Transporte de carga pesada y logística",
+  whatsapp: "51999000333",
+  telefonoVisible: "999 000 333",
+  correo: null,                 // [FALTA: correo]
+  horario: null,                // [FALTA: horario de atención]
+  ciudad: "Arequipa",
+  region: "Arequipa",
+  distrito: null,               // [FALTA: distrito exacto]
+  direccion: "Carretera Industrial",
+  referencia: "Zona industrial, a 5 min del centro",
+  lat: -16.398900,
+  lng: -71.536900,
+  facebook: "https://www.facebook.com/",
+  rutasLinea: "Arequipa – Lima – Todo el Perú",
+  compromiso: ["seguridad", "responsabilidad", "puntualidad", "compromiso"],
+  marcas: [],                   // [FALTA: marcas, si aplica]
+
+  // pos = encuadre de la foto en celular (qué parte se ve)
+  categorias: [
+    { tab: "Furgón", titulo: "Carga en furgón", nombre: "carga en furgón", foto: "fotos/tracto-azul.jpg", pos: "28% center",
+      alt: "Tracto azul de Ruta Andina Cargo con furgón de lona en carretera",
+      bajada: "Carga general protegida en rutas Lima – Arequipa y todo el Perú." },
+    { tab: "Pesada", titulo: "Carga pesada", nombre: "carga pesada", foto: "fotos/carga-pesada.jpg",
+      alt: "Plataforma cama baja con carga pesada",
+      bajada: "Tractos y plataformas para carga de gran peso, con salida desde Arequipa." },
+    { tab: "Equipos", titulo: "Traslado de equipos", nombre: "el traslado de equipos o maquinaria", foto: "fotos/equipos.jpg", pos: "60% center",
+      alt: "Tracto con maquinaria amarilla sobre plataforma",
+      bajada: "Movemos maquinaria y equipos en plataformas de 13 metros." },
+    { tab: "Plataforma", titulo: "Plataformas", nombre: "un servicio con plataforma", foto: "fotos/plataformas.jpg", pos: "68% center",
+      alt: "Tracto con plataforma en patio de carga",
+      bajada: "Plataformas de 13 a 14,5 m, con media baranda o plataforma libre." }
+  ],
+
+  rutas: [
+    { etiqueta: "Base", nombre: "Arequipa", txt: "Salidas y coordinación desde nuestra base en la Carretera Industrial.", msg: "con salida desde Arequipa" },
+    { etiqueta: "Ruta frecuente", nombre: "Lima ⇄ Arequipa", txt: "Carga entre Lima y Arequipa, en plataforma o furgón.", msg: "entre Lima y Arequipa" },
+    { etiqueta: "Nacional", nombre: "Todo el Perú", txt: "Cuéntanos origen y destino y coordinamos la ruta.", msg: "a otra ciudad del Perú" }
+  ],
+
+  razones: [
+    { ico: "chat", titulo: "Cotizas por WhatsApp", txt: "Escribe qué carga tienes, origen y destino. Te respondemos por el mismo chat." },
+    { ico: "regla", titulo: "Plataformas de 13 a 14,5 m", txt: "Unidades para equipos y carga larga, con media baranda o plataforma libre." },
+    { ico: "ruta", titulo: "Lima ⇄ Arequipa", txt: "Ruta habitual entre las dos ciudades y destinos en todo el país." },
+    { ico: "pin", titulo: "Base en Arequipa", txt: "Local en la Carretera Industrial, con acceso directo a la vía." }
+  ],
+
+  extra: {
+    titulo: "¿Tienes una plataforma o tracto?",
+    txt: "Buscamos unidades de transporte para trabajar con nosotros en la ruta Lima – Arequipa.",
+    nota: "Escríbenos con el tipo de unidad, medida y placa del tracto.",
+    items: [
+      { ico: "plataforma", titulo: "Plataformas de 13 m", txt: "Para traslado de equipos" },
+      { ico: "plataforma", titulo: "Plataformas de 13,5 a 14,5 m", txt: "Media baranda o plataforma" },
+      { ico: "tracto", titulo: "Tractos", txt: "Con plataforma propia" },
+      { ico: "ruta", titulo: "Lima → Arequipa", txt: "Ruta principal" }
+    ]
+  },
+
+  tiposCarga: ["Carga pesada", "Maquinaria o equipos", "Carga en plataforma", "Carga en furgón", "Otro tipo de carga"]
+};
+
+/* ===================== Íconos (SVG en línea) ===================== */
+const ICO = {
+  wa: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.43 9.43 0 0 1-4.8-1.32l-.35-.2-3.57.93.95-3.48-.22-.36a9.42 9.42 0 0 1-1.45-5.03c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.9.99 6.68 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.45-9.44 9.45zm8.04-17.49A11.3 11.3 0 0 0 12.05.67C5.78.67.68 5.77.68 12.04c0 2 .52 3.96 1.52 5.68L.58 23.62l6.03-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.9-3.33-8.04z"/></svg>',
+  chat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg>',
+  regla: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="8" width="20" height="8" rx="1.5"/><path d="M6 8v3M10 8v4M14 8v3M18 8v4"/></svg>',
+  ruta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="6" r="2.5"/><path d="M7.5 18H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7.5"/></svg>',
+  pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+  reloj: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  tel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>',
+  plataforma: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 30h28v-4H3zM31 30h6l4-6h4v6"/><path d="M35 24v-6h-4v12"/><circle cx="9" cy="35" r="3"/><circle cx="17" cy="35" r="3"/><circle cx="39" cy="35" r="3"/></svg>',
+  tracto: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 32V20h14l6-8h10l4 10v10z"/><path d="M28 14v8h12"/><circle cx="14" cy="35" r="3.5"/><circle cx="34" cy="35" r="3.5"/></svg>'
+};
+
+function logoSVG(id){
+  return '<svg viewBox="0 0 320 92" role="img" aria-label="'+esc(NEGOCIO.nombre)+'"><title>'+esc(NEGOCIO.nombre)+'</title>'+
+    '<path d="M28 34C88 6 236 4 296 28 230 14 100 16 28 34Z" fill="#ffd400"/>'+
+    '<text x="160" y="68" text-anchor="middle" font-family="Lato,Arial,sans-serif" font-weight="900" font-style="italic" font-size="44" fill="#fff" letter-spacing=".5">RUTA ANDINA</text>'+
+    '<path d="M70 80C120 90 208 90 252 78 206 84 120 85 70 80Z" fill="#fff" opacity=".9"/></svg>';
+}
+
+/* ===================== Utilidades ===================== */
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function sinHTML(s){return s.replace(/<br>|&shy;/g," ").replace(/\s+/g," ").trim()}
+function wa(msg){return "https://wa.me/"+NEGOCIO.whatsapp+"?text="+encodeURIComponent(msg)}
+const $ = (s,c=document)=>c.querySelector(s);
+const $$ = (s,c=document)=>[...c.querySelectorAll(s)];
+const N = NEGOCIO;
+
+const MENSAJES = {
+  cabecera: "Hola, vi su página y quiero información sobre su servicio de transporte.",
+  menu:     "Hola, vi su página y quiero cotizar un transporte de carga.",
+  portada:  "Hola, vi su página y quiero cotizar un transporte de carga.",
+  unidades: "Hola, vi su página. Tengo una unidad (plataforma o tracto) y quiero trabajar con ustedes.",
+  ubicacion:"Hola, vi su página y quiero coordinar una visita a su local en la Carretera Industrial.",
+  flotante: "Hola, vi su página y quiero cotizar un transporte."
+};
+const TEXTOS_BTN = { menu:"Cotizar por WhatsApp", portada:"Cotizar por WhatsApp", unidades:"Ofrecer mi unidad" };
+
+/* ===================== Armado de la página ===================== */
+$$("[data-logo]").forEach(el=>el.innerHTML=logoSVG());
+$("[data-frase]").textContent = N.frase;
+$("[data-portada-rubro]").textContent = "Transporte de carga pesada en "+N.ciudad;
+$("[data-portada-rutas]").textContent = N.rutasLinea;
+
+const SECCIONES = [["#servicios","Servicios"],["#rutas","Rutas"],["#nosotros","Por qué nosotros"],["#unidades","Trabaja con nosotros"],["#ubicacion","Ubicación"],["#cotizar","Cotizar"]];
+$$("[data-nav]").forEach(nav=>nav.innerHTML = SECCIONES.map(([h,t])=>'<a href="'+h+'">'+t+'</a>').join(""));
+$("[data-menu-dato]").innerHTML = "WhatsApp "+esc(N.telefonoVisible)+" · "+esc(N.rutasLinea);
+
+$$("[data-wa]").forEach(a=>{
+  const k=a.dataset.wa; a.href=wa(MENSAJES[k]);
+  a.innerHTML = ICO.wa + (TEXTOS_BTN[k] ? "<span>"+TEXTOS_BTN[k]+"</span>" : "");
+});
+$("[data-wa-icono]").insertAdjacentHTML("afterbegin", ICO.wa);
+
+/* Carrusel */
+const total = N.categorias.length;
+$("[data-diapos]").innerHTML = N.categorias.map((c,i)=>
+  '<article class="diapo'+(i===0?' activa':'')+'" role="tabpanel" id="diapo'+i+'" aria-label="'+esc(sinHTML(c.titulo))+'"'+(i?' aria-hidden="true"':'')+'>'+
+    '<img src="'+c.foto+'" alt="'+esc(c.alt)+'" '+(i?'loading="lazy"':'')+' width="1400" height="933" style="object-position:'+(c.pos||'center')+'">'+
+    '<div class="diapo-texto">'+
+      '<span class="diapo-num">'+String(i+1).padStart(2,"0")+' / '+String(total).padStart(2,"0")+'</span>'+
+      '<h2 class="titulo diapo-titulo">'+c.titulo+'</h2>'+
+      '<p class="diapo-bajada">'+esc(c.bajada)+'</p>'+
+      '<a class="btn btn-acento" href="'+wa("Hola, vi su página y quiero cotizar "+c.nombre+".")+'" target="_blank" rel="noopener"'+(i?' tabindex="-1"':'')+'>'+ICO.wa+'<span>Cotizar</span></a>'+
+    '</div></article>').join("");
+$("[data-pestanas]").innerHTML = N.categorias.map((c,i)=>
+  '<button class="pestana'+(i===0?' activa':'')+'" role="tab" aria-controls="diapo'+i+'" aria-selected="'+(i===0)+'" data-i="'+i+'">'+
+    '<span class="pestana-foto"><img src="'+c.foto+'" alt="" loading="lazy"><span class="barra"></span></span>'+
+    '<span class="pestana-txt">'+esc(c.tab)+'</span></button>').join("");
+
+/* Rutas */
+$("[data-rutas-txt]").textContent = "Coordinamos tu carga en las rutas del sur y del resto del país.";
+$("[data-rutas]").innerHTML = N.rutas.map(r=>
+  '<a class="tarjeta-ruta" href="'+wa("Hola, vi su página y quiero cotizar un transporte "+r.msg+".")+'" target="_blank" rel="noopener">'+
+    '<span class="ruta-et">'+esc(r.etiqueta)+'</span><strong>'+esc(r.nombre)+'</strong><span class="txt">'+esc(r.txt)+'</span><span class="ir">Cotizar esta ruta</span></a>').join("");
+
+/* Razones */
+$("[data-razones]").innerHTML = N.razones.map(r=>
+  '<div class="razon"><div class="razon-ico">'+ICO[r.ico]+'</div><div><h3>'+esc(r.titulo)+'</h3><p>'+esc(r.txt)+'</p></div></div>').join("");
+$("[data-compromiso]").innerHTML = "Nuestro compromiso: <b>"+N.compromiso.join(", ").replace(/, ([^,]*)$/," y $1")+"</b> en cada viaje.";
+
+/* Servicio extra */
+$("[data-extra-titulo]").textContent = N.extra.titulo;
+$("[data-extra-txt]").textContent = N.extra.txt;
+$("[data-extra-nota]").textContent = N.extra.nota;
+$("[data-extra]").innerHTML = N.extra.items.map(u=>
+  '<div class="unidad">'+ICO[u.ico]+'<div><b>'+esc(u.titulo)+'</b><small>'+esc(u.txt)+'</small></div></div>').join("");
+
+/* Ubicación */
+const coords = N.lat+","+N.lng;
+$("[data-mapa]").innerHTML = '<iframe title="Mapa de ubicación de '+esc(N.nombre)+'" src="https://www.google.com/maps?q='+coords+'&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>';
+const lugar = [N.direccion, N.distrito, N.ciudad].filter(Boolean).join(", ");
+let ficha = '<div class="dato">'+ICO.pin+'<div><span class="et">Dirección</span><span class="val">'+esc(lugar)+'</span>'+(N.referencia?'<br><span class="val" style="color:var(--gris);font-size:15px">'+esc(N.referencia)+'</span>':'')+'</div></div>';
+ficha += '<div class="dato">'+ICO.reloj+'<div><span class="et">Horario</span><span class="val">'+(N.horario?esc(N.horario):"Coordina tu atención por WhatsApp")+'</span></div></div>';
+ficha += '<div class="dato">'+ICO.wa+'<div><span class="et">WhatsApp</span><a class="val" href="'+wa(MENSAJES.ubicacion)+'" target="_blank" rel="noopener">'+esc(N.telefonoVisible)+'</a></div></div>';
+ficha += '<div class="dato">'+ICO.tel+'<div><span class="et">Llamar</span><a class="val" href="tel:+'+N.whatsapp+'">'+esc(N.telefonoVisible)+'</a></div></div>';
+if (N.correo) ficha += '<div class="dato">'+ICO.chat+'<div><span class="et">Correo</span><a class="val" href="mailto:'+esc(N.correo)+'">'+esc(N.correo)+'</a></div></div>';
+ficha += '<div class="ubi-botones"><a class="btn btn-acento" href="'+wa(MENSAJES.ubicacion)+'" target="_blank" rel="noopener">'+ICO.wa+'<span>Escribir</span></a>'+
+         '<a class="btn btn-borde" href="https://www.google.com/maps/dir/?api=1&destination='+coords+'" target="_blank" rel="noopener">Cómo llegar</a></div>';
+$("[data-ficha]").innerHTML = ficha;
+
+/* Formulario de cierre */
+$("[data-tipos]").innerHTML = N.tiposCarga.map(t=>'<option>'+esc(t)+'</option>').join("");
+$("#formCotizar").addEventListener("submit", e=>{
+  e.preventDefault();
+  const tipo = $("#fTipo").value, ruta = $("#fRuta").value.trim();
+  let msg = "Hola, vi su página y quiero cotizar: "+tipo.toLowerCase()+".";
+  if (ruta) msg += " Ruta: "+ruta+".";
+  window.open(wa(msg), "_blank", "noopener");
+});
+
+/* Pie */
+const legal = [N.razonSocial, N.ruc ? "RUC "+N.ruc : null].filter(Boolean).join(" · ");
+$("[data-pie]").innerHTML =
+  '<div class="envoltura"><div class="pie-grid">'+
+    '<div>'+logoSVG().replace("<svg ",'<svg class="logo" ')+'<p>'+esc(N.rubro)+'.<br>'+esc(N.rutasLinea)+'.</p></div>'+
+    '<div><h3>Contacto</h3><ul>'+
+      '<li><a href="'+wa(MENSAJES.portada)+'" target="_blank" rel="noopener">WhatsApp '+esc(N.telefonoVisible)+'</a></li>'+
+      (N.correo?'<li><a href="mailto:'+esc(N.correo)+'">'+esc(N.correo)+'</a></li>':'')+
+      '<li><a href="'+N.facebook+'" target="_blank" rel="noopener">Facebook</a></li></ul></div>'+
+    '<div><h3>Ubicación</h3><ul><li>'+esc(lugar)+'</li><li>Perú</li></ul></div>'+
+  '</div><div class="pie-legal">© '+new Date().getFullYear()+' '+esc(legal || N.nombreFacebook)+'</div></div>';
+
+/* Datos estructurados (JSON-LD) */
+const ld = {
+  "@context":"https://schema.org", "@type":"LocalBusiness",
+  "name": N.nombre, "alternateName": N.nombreFacebook,
+  "description": N.rubro+" en "+N.ciudad+". Rutas "+N.rutasLinea+".",
+  "url": location.href.split("#")[0], "image": new URL("fotos/tracto-rojo.jpg", location.href).href,
+  "telephone": "+"+N.whatsapp,
+  "address": {"@type":"PostalAddress","streetAddress":N.direccion,"addressLocality":N.distrito||N.ciudad,"addressRegion":N.region,"addressCountry":"PE"},
+  "geo": {"@type":"GeoCoordinates","latitude":N.lat,"longitude":N.lng},
+  "hasMap": "https://www.google.com/maps?q="+coords,
+  "areaServed": ["Arequipa","Lima","Perú"],
+  "sameAs": [N.facebook],
+  "makesOffer": N.categorias.map(c=>({"@type":"Offer","itemOffered":{"@type":"Service","name":sinHTML(c.titulo)}}))
+};
+if (N.razonSocial) ld.legalName = N.razonSocial;
+if (N.ruc) ld.taxID = N.ruc;
+if (N.correo) ld.email = N.correo;
+if (N.horario) ld.openingHours = N.horario;
+if (N.marcas.length) ld.brand = N.marcas.map(m=>({"@type":"Brand","name":m}));
+const s = document.createElement("script"); s.type="application/ld+json"; s.textContent=JSON.stringify(ld); document.head.appendChild(s);
+
+/* ===================== Comportamiento ===================== */
+/* Cabecera sólida al bajar */
+const cab = $("#cabecera");
+const alBajar = ()=>cab.classList.toggle("solida", scrollY > 40);
+addEventListener("scroll", alBajar, {passive:true}); alBajar();
+
+/* Menú */
+const btnMenu = $("#btnMenu"), menu = $("#menu");
+function abrirMenu(abrir){
+  document.body.classList.toggle("menu-abierto", abrir);
+  btnMenu.setAttribute("aria-expanded", abrir); btnMenu.setAttribute("aria-label", abrir ? "Cerrar menú" : "Abrir menú");
+  menu.setAttribute("aria-hidden", !abrir);
+  cab.classList.toggle("solida", abrir || scrollY > 40);
+}
+btnMenu.addEventListener("click", ()=>abrirMenu(!document.body.classList.contains("menu-abierto")));
+$$("a", menu).forEach(a=>a.addEventListener("click", ()=>abrirMenu(false)));
+addEventListener("keydown", e=>{ if(e.key==="Escape") abrirMenu(false); });
+
+/* Carrusel: avanza solo, pestañas y deslizar */
+const car = $("#servicios"), diapos = $$(".diapo", car), pestanas = $$(".pestana", car);
+const DUR = 6000; let actual = 0, timer = null, visible = false;
+car.style.setProperty("--dur", DUR+"ms");
+function ir(i){
+  actual = (i + total) % total;
+  diapos.forEach((d,k)=>{ const on=k===actual; d.classList.toggle("activa",on); d.setAttribute("aria-hidden",!on); $(".btn",d).tabIndex = on?0:-1; });
+  pestanas.forEach((p,k)=>{ const on=k===actual; p.classList.remove("activa"); void p.offsetWidth; p.classList.toggle("activa",on); p.setAttribute("aria-selected",on); });
+  programar();
+}
+function programar(){ clearTimeout(timer); if(visible && !car.classList.contains("pausa")) timer=setTimeout(()=>ir(actual+1), DUR); }
+pestanas.forEach(p=>p.addEventListener("click", ()=>ir(+p.dataset.i)));
+let x0=null, y0=null;
+car.addEventListener("touchstart", e=>{ x0=e.touches[0].clientX; y0=e.touches[0].clientY; }, {passive:true});
+car.addEventListener("touchend", e=>{
+  if(x0===null) return; const dx=e.changedTouches[0].clientX-x0, dy=e.changedTouches[0].clientY-y0;
+  if(Math.abs(dx)>45 && Math.abs(dx)>Math.abs(dy)) ir(actual + (dx<0?1:-1)); x0=null;
+}, {passive:true});
+car.addEventListener("keydown", e=>{ if(e.key==="ArrowRight") ir(actual+1); if(e.key==="ArrowLeft") ir(actual-1); });
+car.addEventListener("mouseenter", ()=>{ car.classList.add("pausa"); clearTimeout(timer); });
+car.addEventListener("mouseleave", ()=>{ car.classList.remove("pausa"); ir(actual); });
+new IntersectionObserver(([en])=>{ visible = en.isIntersecting; if(visible) ir(actual); else clearTimeout(timer); }, {threshold:.35}).observe(car);
+document.addEventListener("visibilitychange", ()=>{ if(document.hidden) clearTimeout(timer); else programar(); });
+
+/* Botón flotante: se oculta si tapa otro botón o enlace */
+const flot = $("#flotante");
+const tocables = ()=>$$("a,button,input,select,iframe").filter(el=>el!==flot && !flot.contains(el) && !menu.contains(el) && !cab.contains(el));
+let pendiente=false;
+function revisarFlotante(){
+  pendiente=false;
+  const f = flot.getBoundingClientRect(), m = 8;
+  const choca = tocables().some(el=>{
+    const r = el.getBoundingClientRect();
+    if(!r.width || !r.height || getComputedStyle(el).visibility==="hidden") return false;
+    const d = el.closest(".diapo"); if(d && !d.classList.contains("activa")) return false;
+    return !(r.right < f.left-m || r.left > f.right+m || r.bottom < f.top-m || r.top > f.bottom+m);
+  });
+  const enPortada = $("#inicio").getBoundingClientRect().bottom > innerHeight*0.5;
+  flot.classList.toggle("oculto", choca || enPortada);
+}
+const pedir = ()=>{ if(!pendiente){ pendiente=true; requestAnimationFrame(revisarFlotante); } };
+addEventListener("scroll", pedir, {passive:true}); addEventListener("resize", pedir);
+setInterval(pedir, 700); revisarFlotante();
+</script>
+</body>
+</html>
