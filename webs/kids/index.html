@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pequeño Andes · Ropa para niños</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f4ef;--ink:#15161a;--mut:#6b6a66;--line:#e3e0d8;--acc:#e0786a;--soft:#ecebe6}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:18px max(4vw,16px)}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo i{width:26px;height:26px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px}
+.links{display:flex;gap:26px;font-size:14px;font-weight:500;color:#3a3a38}
+.links a{text-decoration:none;color:inherit}
+.bagbtn{display:flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;font-size:14px;font-weight:600}
+.bagbtn b{min-width:22px;height:22px;border-radius:11px;background:#fff;color:var(--ink);display:grid;place-items:center;font-size:12px;transition:transform .3s}
+.bagbtn b.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.5)}}
+@media(max-width:760px){.links{display:none}}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;padding:96px 16px 0;position:relative}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#4a6b5d;font-weight:600}
+.eyebrow::after{content:"";display:block;width:40px;height:1px;background:#bdb9ae;margin:12px auto 0}
+.hero h1{font-size:clamp(40px,7vw,84px);line-height:1;letter-spacing:-.04em;font-weight:800;margin-top:14px;text-align:center}
+.sub{color:#4d4c48;font-size:clamp(15px,1.6vw,19px);margin-top:12px;text-align:center}
+
+.stage{position:relative;width:min(1200px,100%);height:clamp(300px,46vw,520px);margin-top:12px;touch-action:pan-y;user-select:none}
+.word{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font-size:clamp(140px,26vw,360px);font-weight:800;letter-spacing:-.06em;color:#e6e4de;line-height:1;pointer-events:none;white-space:nowrap}
+.floor{position:absolute;left:10%;right:10%;bottom:6%;height:70px;border-radius:50%;background:radial-gradient(closest-side,#00000012,transparent);pointer-events:none}
+.g{position:absolute;left:50%;top:50%;width:clamp(150px,24vw,300px);aspect-ratio:1;transition:transform .8s cubic-bezier(.22,.8,.2,1),opacity .8s,filter .8s;will-change:transform}
+.g button{width:100%;height:100%;display:block;border-radius:24px}
+.g img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;pointer-events:none;animation:bob 5s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes bob{50%{translate:0 -10px}}
+.g.on button:hover img{scale:1.04;transition:scale .3s}
+.tip{position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);font-size:12px;font-weight:600;background:#fff;border:1px solid var(--line);padding:6px 12px;border-radius:999px;white-space:nowrap;opacity:0;transition:opacity .4s}
+.g.on .tip{opacity:1}
+
+.arrows{position:absolute;inset:auto 0 46% 0;display:flex;justify-content:space-between;padding:0 max(2vw,8px);pointer-events:none}
+.arrows button{pointer-events:auto;width:46px;height:46px;border-radius:50%;background:#fff;border:1px solid var(--line);font-size:18px;box-shadow:0 6px 20px #0000000d}
+.dots{display:flex;gap:10px;justify-content:center;margin-top:8px}
+.dots button{width:8px;height:8px;border-radius:4px;background:#cfccc3;transition:width .4s,background .4s}
+.dots button[aria-current=true]{width:24px;background:var(--ink)}
+
+.bar{width:min(1200px,100%);display:grid;grid-template-columns:auto auto 1fr auto;gap:22px;align-items:center;padding:26px max(2vw,8px) 30px;margin-top:auto}
+.idx{font-size:34px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.col{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:600;padding-right:22px;border-right:1px solid var(--line)}
+.desc{font-size:14px;color:#3f3e3b;max-width:42ch}
+.price{text-align:right}.price small{display:block;font-size:10px;letter-spacing:.16em;color:var(--mut);font-weight:600}
+.price b{font-size:30px;letter-spacing:-.02em}
+.fade{animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+@media(max-width:700px){.hero{min-height:auto}.bar{margin-top:16px}.stage{height:78vw;margin-top:24px}.g{width:44vw}.word{font-size:40vw}.bar{grid-template-columns:auto 1fr auto;gap:12px}.col{display:none}.desc{font-size:13px}.idx{font-size:26px}.price b{font-size:24px}.arrows{display:none}}
+
+/* sections */
+.sec{padding:80px max(4vw,16px);max-width:1240px;margin:0 auto}
+.sec h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;line-height:1.05}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.card{background:#fff;border-radius:22px;padding:14px;text-align:left;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px #0000000f}
+.card .ph{aspect-ratio:1;border-radius:16px;background:var(--bg);display:grid;place-items:center;overflow:hidden}
+.card img{width:86%;mix-blend-mode:multiply}
+.card h3{font-size:15px;margin-top:12px}.card p{font-size:14px;color:var(--mut)}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.perks div{background:var(--soft);border-radius:22px;padding:24px}
+.perks b{display:block;font-size:18px;margin-bottom:6px}.perks span{color:var(--mut);font-size:15px}
+@media(max-width:760px){.perks{grid-template-columns:1fr}}
+footer{padding:36px max(4vw,16px);border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mut)}
+
+/* dialog + drawer */
+.ov{position:fixed;inset:0;z-index:50;background:#15161a66;backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:16px}
+.ov.open{display:flex;animation:ovin .25s}
+@keyframes ovin{from{opacity:0}}
+.dlg{background:#fff;border-radius:28px;width:min(860px,100%);max-height:calc(100svh - 32px);overflow:auto;display:grid;grid-template-columns:1fr 1fr;animation:dlgin .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlgin{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.dlg .ph{background:var(--bg);display:grid;place-items:center;padding:30px;position:relative}
+.dlg .ph img{width:100%;mix-blend-mode:multiply;transition:filter .3s}
+.dlg .body{padding:30px;display:flex;flex-direction:column;gap:16px}
+.dlg h3{font-size:28px;letter-spacing:-.03em;line-height:1.1}
+.lab{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:8px}
+.sw{display:flex;gap:10px}
+.sw button{width:32px;height:32px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002;position:relative}
+.sw button[aria-pressed=true]::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--ink)}
+.sz{display:flex;flex-wrap:wrap;gap:8px}
+.sz button{height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);font-size:13px;font-weight:600}
+.sz button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto}
+.row .p{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.add{height:52px;padding:0 26px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700}
+.add:hover{background:#000}
+.x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:#fff;font-size:20px;box-shadow:0 4px 14px #0000001a;z-index:2}
+@media(max-width:720px){.dlg{grid-template-columns:1fr}.dlg .ph{padding:18px}.dlg .ph img{width:70%}}
+
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:#fff;z-index:60;transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;display:flex;flex-direction:column}
+.drawer.open{transform:none;box-shadow:-20px 0 60px #0000001a}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:22px;border-bottom:1px solid var(--line)}
+.dh b{font-size:20px}
+.items{flex:1;overflow:auto;padding:10px 22px}
+.it{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.it .ph{width:64px;height:64px;border-radius:14px;background:var(--bg);display:grid;place-items:center}
+.it img{width:86%;mix-blend-mode:multiply}
+.it small{color:var(--mut);display:block}
+.it .rm{font-size:12px;color:var(--mut);text-decoration:underline}
+.empty{color:var(--mut);padding:30px 0;text-align:center}
+.df{padding:22px;border-top:1px solid var(--line);display:grid;gap:12px}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:18px}
+.wa{height:52px;border-radius:999px;background:#25d366;color:#08331a;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.note{font-size:12px;color:var(--mut);text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:600;z-index:70;transition:transform .4s}
+.toast.on{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="logo"><i>pa</i>pequeño andes</div>
+  <div class="links"><a href="#novedades">Novedades</a><a href="#tejidos">Tejidos</a><a href="#beneficios">Envíos</a><a href="#beneficios">Tallas</a></div>
+  <button class="bagbtn" id="bagbtn" aria-label="Abrir bolsa">Bolsa <b id="bagn">0</b></button>
+</nav>
+
+<header class="hero">
+  <p class="eyebrow">Mini armario · 7 prendas</p>
+  <h1>Pequeño Explorador</h1>
+  <p class="sub">Ropa suave para grandes aventuras.</p>
+  <div class="stage" id="stage">
+    <div class="word" aria-hidden="true">MINI</div>
+    <div class="floor"></div>
+    <div id="gs"></div>
+    <div class="arrows"><button id="prev" aria-label="Anterior">←</button><button id="next" aria-label="Siguiente">→</button></div>
+  </div>
+  <div class="dots" id="dots" role="tablist" aria-label="Prendas"></div>
+  <div class="bar" id="bar" aria-live="polite"></div>
+</header>
+
+<section class="sec" id="novedades">
+  <h2>Lo más pedido esta temporada</h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="sec" id="beneficios">
+  <h2>Comprar es simple</h2>
+  <div class="perks">
+    <div><b>Envíos a todo el Perú</b><span>Entrega en 24 a 72 horas según tu ciudad.</span></div>
+    <div><b>Cambios de talla gratis</b><span>Si no le queda, la cambias dentro de 15 días.</span></div>
+    <div><b>Algodón suave</b><span>Telas pensadas para la piel delicada de los más pequeños.</span></div>
+  </div>
+</section>
+
+<footer><span>© 2026 Pequeño Andes · Tienda de ejemplo</span><span>Template con datos ficticios · Diseño BMJ</span></footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="dt">
+  <div class="dlg" style="position:relative">
+    <button class="x" id="dx" aria-label="Cerrar">×</button>
+    <div class="ph"><img id="dimg" alt=""></div>
+    <div class="body">
+      <div><p class="lab" id="dcol"></p><h3 id="dt"></h3><p id="dd" style="color:#4d4c48;margin-top:8px"></p></div>
+      <div><p class="lab">Color: <span id="dcn" style="color:var(--ink)"></span></p><div class="sw" id="dsw"></div></div>
+      <div><p class="lab">Talla</p><div class="sz" id="dsz"></div></div>
+      <div class="row"><span class="p" id="dp"></span><button class="add" id="dadd">Añadir a la bolsa</button></div>
+    </div>
+  </div>
+</div>
+
+<aside class="drawer" id="drawer" aria-label="Bolsa">
+  <div class="dh"><b>Tu bolsa</b><button class="x" style="position:static;box-shadow:none" id="bx" aria-label="Cerrar bolsa">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="df"><div class="tot"><span>Total</span><span id="tot">S/ 0</span></div>
+    <a class="wa" id="wa" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+    <p class="note">Tienda de ejemplo: el número de WhatsApp es ficticio.</p></div>
+</aside>
+<div class="toast" id="toast">Añadido a tu bolsa</div>
+
+<script>
+{
+const WA='51999000777';
+const P=[
+ {n:'Jardinero Margarita',c:'Colección Denim',d:'Denim suave con bolsillos de corazón y margaritas bordadas.',p:69,img:'img/p1.webp',cols:[['Denim claro','#8fb3d9',''],['Denim oscuro','#3d5f8f','brightness(.72) saturate(1.2)']]},
+ {n:'Enterizo Lazo',c:'Colección Enterizos',d:'Muselina de algodón con volados en los tirantes y lazo al frente.',p:59,img:'img/p2.webp',cols:[['Rosa','#f2b8c0',''],['Lila','#c9b5e6','hue-rotate(40deg)']]},
+ {n:'Cárdigan Corazones',c:'Colección Tejidos',d:'Tejido crema con corazones en relieve y botones de madera.',p:79,img:'img/p3.webp',cols:[['Crema','#f1e8d8','']]},
+ {n:'Cárdigan Salvia',c:'Colección Tejidos',d:'Punto suave color salvia, ideal para las tardes frías.',p:75,img:'img/p4.webp',cols:[['Salvia','#a9c4a6',''],['Celeste','#a9c7dc','hue-rotate(80deg)']]},
+ {n:'Polo Explorador',c:'Colección Polos',d:'Algodón peinado con ilustración de montañas y un autito.',p:39,img:'img/p5.webp',cols:[['Crema y verde','#e9e4cf','']]},
+ {n:'Conjunto Domingo',c:'Colección Denim',d:'Short jardinero celeste con camisa blanca de cuello bebé.',p:85,img:'img/p6.webp',cols:[['Celeste','#a8c8e8','']]},
+ {n:'Casaca Puffer',c:'Colección Abrigos',d:'Acolchada, liviana y con capucha para el invierno.',p:99,img:'img/p7.webp',cols:[['Mostaza','#d9a43c',''],['Terracota','#c8693f','hue-rotate(-18deg) saturate(1.1)']]},
+];
+const SZ=['0-3 m','3-6 m','6-12 m','1-2 años','2-3 años','4 años'];
+const $=s=>document.querySelector(s),gs=$('#gs');
+let cur=1,timer=null,bag=[];
+gs.innerHTML=P.map((p,i)=>`<div class="g" data-i="${i}" style="--d:${-i*0.7}s"><button aria-label="Ver ${p.n}"><img src="${p.img}" alt="${p.n}"></button><span class="tip">Ver detalle</span></div>`).join('');
+$('#dots').innerHTML=P.map((p,i)=>`<button role="tab" aria-label="${p.n}" data-i="${i}"></button>`).join('');
+const G=[...gs.children],D=[...$('#dots').children];
+const layout=()=>{const w=$('#stage').clientWidth,step=w<700?w*.24:Math.min(230,w*.2);
+  G.forEach((g,i)=>{let o=i-cur;const n=P.length;if(o>n/2)o-=n;if(o<-n/2)o+=n;const a=Math.abs(o);
+    const s=o===0?1.08:Math.max(.5,.82-a*.1);
+    g.style.transform=`translate(-50%,-50%) translateX(${o*step}px) translateY(${a*10}px) scale(${s}) rotate(${o*3}deg)`;
+    g.style.opacity=a>3?0:o===0?1:Math.max(.25,.85-a*.22);g.style.filter=a?`blur(${a*0.8}px)`:'none';g.style.zIndex=10-a;g.classList.toggle('on',o===0);
+    g.querySelector('button').tabIndex=a>1?-1:0});
+  D.forEach((d,i)=>d.setAttribute('aria-current',i===cur));
+  const p=P[cur];$('#bar').innerHTML=`<span class="idx fade">${String(cur+1).padStart(2,'0')}</span><span class="col fade">${p.c}</span><span class="desc fade">${p.d}</span><span class="price fade"><small>DESDE</small><b>S/ ${p.p}</b></span>`};
+const go=i=>{cur=(i+P.length)%P.length;layout()};
+const auto=()=>{clearInterval(timer);timer=setInterval(()=>go(cur+1),4200)};
+$('#prev').onclick=()=>{go(cur-1);auto()};$('#next').onclick=()=>{go(cur+1);auto()};
+D.forEach(d=>d.onclick=()=>{go(+d.dataset.i);auto()});
+G.forEach(g=>g.querySelector('button').onclick=()=>{const i=+g.dataset.i;if(i===cur)openD(i);else{go(i);auto()}});
+$('#stage').addEventListener('mouseenter',()=>clearInterval(timer));$('#stage').addEventListener('mouseleave',auto);
+let sx=null;$('#stage').addEventListener('pointerdown',e=>sx=e.clientX);
+addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>50){go(cur+(dx<0?1:-1));auto()}});
+addEventListener('keydown',e=>{if($('#ov').classList.contains('open')){if(e.key==='Escape')closeD();return}if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+addEventListener('resize',layout);
+
+let sel={i:0,c:0,s:2};
+function openD(i){sel={i,c:0,s:2};const p=P[i];$('#dimg').src=p.img;$('#dt').textContent=p.n;$('#dcol').textContent=p.c;$('#dd').textContent=p.d;$('#dp').textContent='S/ '+p.p;
+  paintD();$('#ov').classList.add('open');clearInterval(timer);$('#dx').focus()}
+function paintD(){const p=P[sel.i];$('#dcn').textContent=p.cols[sel.c][0];$('#dimg').style.filter=p.cols[sel.c][2];
+  $('#dsw').innerHTML=p.cols.map((c,k)=>`<button style="background:${c[1]}" aria-label="${c[0]}" aria-pressed="${k===sel.c}" data-k="${k}"></button>`).join('');
+  $('#dsz').innerHTML=SZ.map((s,k)=>`<button aria-pressed="${k===sel.s}" data-k="${k}">${s}</button>`).join('')}
+$('#dsw').onclick=e=>{const b=e.target.closest('button');if(b){sel.c=+b.dataset.k;paintD()}};
+$('#dsz').onclick=e=>{const b=e.target.closest('button');if(b){sel.s=+b.dataset.k;paintD()}};
+function closeD(){$('#ov').classList.remove('open');auto()}
+$('#dx').onclick=closeD;$('#ov').onclick=e=>{if(e.target.id==='ov')closeD()};
+$('#dadd').onclick=()=>{const p=P[sel.i];bag.push({i:sel.i,c:p.cols[sel.c][0],s:SZ[sel.s]});paintBag();closeD();
+  const b=$('#bagn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');
+  const t=$('#toast');t.textContent=`${p.n} (${SZ[sel.s]}) añadido a tu bolsa`;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)};
+function paintBag(){$('#bagn').textContent=bag.length;
+  $('#items').innerHTML=bag.length?bag.map((b,k)=>{const p=P[b.i];return `<div class="it"><div class="ph"><img src="${p.img}" alt=""></div><div><b>${p.n}</b><small>${b.c} · ${b.s}</small><button class="rm" data-k="${k}">Quitar</button></div><b>S/ ${p.p}</b></div>`}).join(''):'<p class="empty">Tu bolsa está vacía.</p>';
+  const tot=bag.reduce((s,b)=>s+P[b.i].p,0);$('#tot').textContent='S/ '+tot;
+  const msg='Hola, quiero pedir:\n'+bag.map(b=>`- ${P[b.i].n} (${b.c}, ${b.s}) S/ ${P[b.i].p}`).join('\n')+`\nTotal: S/ ${tot}`;
+  $('#wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`}
+$('#items').onclick=e=>{const b=e.target.closest('.rm');if(b){bag.splice(+b.dataset.k,1);paintBag()}};
+$('#bagbtn').onclick=()=>$('#drawer').classList.add('open');$('#bx').onclick=()=>$('#drawer').classList.remove('open');
+
+$('#grid').innerHTML=[0,2,4,6].map(i=>{const p=P[i];return `<button class="card" data-i="${i}"><div class="ph"><img src="${p.img}" alt="${p.n}"></div><h3>${p.n}</h3><p>S/ ${p.p}</p></button>`}).join('');
+$('#grid').onclick=e=>{const c=e.target.closest('.card');if(c)openD(+c.dataset.i)};
+paintBag();layout();auto();
+}
+</script>
+</body>
+</html>
