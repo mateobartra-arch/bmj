@@ -135,6 +135,7 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 .card .th{aspect-ratio:10/7;border-radius:14px;overflow:hidden;position:relative;background:var(--bg2)}
 .card .th svg{width:100%;height:100%;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
 .card:hover .th svg,.card:focus-visible .th svg{transform:scale(1.04)}
+.card .th img{transform:scale(1.12);transform-origin:50% 0;transition:transform 1s cubic-bezier(.2,.7,.2,1)}.card:hover .th img,.card:focus-visible .th img{transform:scale(1.16)}
 .card .th em{position:absolute;left:14px;top:14px;font:500 12px "Inter Tight";font-style:normal;padding:6px 10px;border-radius:999px;background:#0a0a0ab3;backdrop-filter:blur(8px);color:#fff}
 .card .mt{display:flex;justify-content:space-between;gap:12px;padding:14px 2px 0;font-size:17px}
 .card .mt b{font-weight:600}.card .mt span{color:var(--mut);white-space:nowrap}
@@ -514,7 +515,7 @@ rail.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
 .sr:hover li::before{color:var(--gold2)}
 @media(max-width:760px){.svh,.sr{grid-template-columns:minmax(0,1fr)}.svh p{justify-self:start}.sr{gap:10px;padding:24px 4px}}
 </style>
-<section class="band" style="background:var(--bg2)"><div class="wrap">
+<section class="band"><div class="wrap">
   <div class="svh rv"><h2>Lo que hacemos</h2><p>Del primer boceto a la web publicada. Diseño, código, dominio y soporte en un solo lugar, sin plantillas genéricas.</p></div>
   <div class="sv" id="sv"></div>
 </div></section>
@@ -847,10 +848,19 @@ const tm=document.getElementById('tm');
 const vw=document.getElementById('vw'),vs=document.getElementById('vs');let vi=-1,vmode='pc',vfr=null;
 const withPc=()=>PROJECTS.map((p,i)=>i).filter(i=>PROJECTS[i].pc);
 const fit=()=>{if(!vfr||vmode!=='pc')return;const box=vfr.parentElement,p=PROJECTS[vi],k=box.clientWidth/p.pcw;vfr.style.width=p.pcw+'px';vfr.style.height=(box.clientHeight/k)+'px';vfr.style.transform=`scale(${k})`};
+const guardDemo=f=>{const src=f.src;f.addEventListener('load',()=>{let w,d;try{w=f.contentWindow;d=w.document;void d.body}catch(err){f.src=src;return}
+  if(!w||w.__bmjG)return;w.__bmjG=1;
+  const toast=()=>{let t=d.getElementById('__bmjT');if(!t){t=d.createElement('div');t.id='__bmjT';t.textContent='Vista de demostración';t.style.cssText='position:fixed;left:50%;bottom:24px;transform:translate(-50%,10px);z-index:2147483647;font:500 13px/1 system-ui,sans-serif;color:#fff;background:#111c;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:11px 16px;border-radius:999px;opacity:0;transition:.3s;pointer-events:none';d.body.appendChild(t)}
+    requestAnimationFrame(()=>{t.style.opacity=1;t.style.transform='translate(-50%,0)'});clearTimeout(t._h);t._h=setTimeout(()=>{t.style.opacity=0;t.style.transform='translate(-50%,10px)'},1600)};
+  w.open=()=>{toast();return null};
+  d.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;const h=a.getAttribute('href')||'';if(h.charAt(0)==='#'&&a.target!=='_blank')return;
+    let u=null;try{u=new URL(a.href,w.location.href)}catch(err){}
+    if(!u||u.origin!==w.location.origin||/^(tel|mailto|sms|whatsapp|intent):/i.test(h)||a.target==='_blank'){e.preventDefault();e.stopImmediatePropagation();toast()}},true);
+  w.addEventListener('submit',e=>{if(!e.defaultPrevented){e.preventDefault();toast()}})})};
 const showV=()=>{const p=PROJECTS[vi];vs.querySelectorAll('.vpc,.vmov').forEach(x=>x.remove());
   if(vmode==='mov'&&!p.mov)vmode='pc';
   document.getElementById('vdp').setAttribute('aria-pressed',vmode==='pc');document.getElementById('vdm').setAttribute('aria-pressed',vmode==='mov');document.getElementById('vdm').disabled=!p.mov;
-  const w=document.createElement('div');w.className=vmode==='pc'?'vpc':'vmov';vfr=document.createElement('iframe');vfr.title=p.t;vfr.src=vmode==='pc'?p.pc:p.mov;w.appendChild(vfr);vs.appendChild(w);fit()};
+  const w=document.createElement('div');w.className=vmode==='pc'?'vpc':'vmov';vfr=document.createElement('iframe');vfr.title=p.t;vfr.src=vmode==='pc'?p.pc:p.mov;guardDemo(vfr);w.appendChild(vfr);vs.appendChild(w);fit()};
 const openV=i=>{vi=i;const p=PROJECTS[i];window.bmjTrack&&bmjTrack('view_template',{template:p.t});document.getElementById('vt').textContent=p.t;document.getElementById('vk').textContent=p.k;
   document.getElementById('vwa').href=wa('Hola BMJ, vi el template "'+p.t+'" en su portafolio y quiero una web así para mi negocio.');
   if(!vw.classList.contains('open')){vw.classList.add('open');document.body.style.overflow='hidden'}showV();document.getElementById('vx').focus()};
