@@ -101,10 +101,10 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 .plane{position:absolute;left:50%;top:var(--pt,20%);width:clamp(240px,var(--pw,24vw),460px);transform-style:preserve-3d;transform:translateX(-50%)}
 .slide{all:unset;cursor:pointer;position:absolute;left:0;top:0;width:100%;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#151515;box-shadow:0 -6px 24px #0007;will-change:transform,filter,opacity;transform-origin:50% 0%}
 .slide svg,.slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-.hl{position:absolute;left:max(2.5vw,16px);top:50%;transform:translateY(-50%);z-index:10}
+.hl{position:absolute;left:max(2.5vw,16px);top:40%;transform:translateY(-50%);z-index:10}
 .hl svg{width:clamp(150px,17vw,250px);fill:#fff;display:block}
 .hl p{margin:14px 0 0;font:400 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#cfc9bf}
-.hr{position:absolute;right:max(2.5vw,16px);top:50%;transform:translateY(-50%);z-index:10;max-width:250px;font-size:clamp(17px,1.4vw,21px);line-height:1.2;letter-spacing:-.02em;font-weight:500;margin:0}
+.hr{position:absolute;right:max(2.5vw,16px);top:40%;transform:translateY(-50%);z-index:10;max-width:250px;font-size:clamp(17px,1.4vw,21px);line-height:1.2;letter-spacing:-.02em;font-weight:500;margin:0}
 .hr a{display:block;width:fit-content;margin-top:16px;font-size:15px;color:var(--gold);letter-spacing:0;text-decoration:none;border-bottom:1px solid #d9a35b55;padding-bottom:2px;transition:border-color .3s}.hr a:hover{border-color:var(--gold)}
 .hl,.hr{opacity:0;animation:fade 1s .3s forwards}
 @keyframes fade{to{opacity:1}}
@@ -606,8 +606,8 @@ const loop=t=>{const dt=Math.min(.05,(t-lt)/1000);lt=t;
     if(Math.abs(q)<best){best=Math.abs(q);bi=+el.dataset.i}
     lift[k]+=((k===hov?1:0)-lift[k])*Math.min(1,dt*10);const L=lift[k];
     const Y=q*h*G.y-L*h*.22,Z=q*h*G.z+L*60;
-    const fall=Math.max(0,q-.6),side=(k%2?1:-1),fu=Math.min(1,fall/3.4),arc=Math.sin(Math.PI*fu)*(1-fu*.35),X=side*arc*h*1.15,sc=Math.max(.06,1-fall*.27),spin=side*(Math.sin(Math.PI*fu*1.2)*22+fu*fu*70);
-    el.style.transform=`translate3d(${X.toFixed(1)}px,${(Y+fall*fall*h*.06).toFixed(1)}px,${(Z-fall*150).toFixed(1)}px) rotateX(${(G.r*(1-L*.6)+fall*14).toFixed(1)}deg) rotateY(${(-side*arc*18).toFixed(1)}deg) rotateZ(${spin.toFixed(1)}deg) scale(${sc.toFixed(3)})`;
+    const fall=Math.max(0,q-.6),fu=Math.min(1,fall/3.4),th=fu*Math.PI*2.4,rad=Math.sin(Math.PI*Math.min(1,fu*1.25))*(1-fu*.55)*h*1.2,X=Math.sin(th)*rad,DZ=(Math.cos(th)-1)*rad*.9,sc=Math.max(.06,1-fall*.27),spin=fu*fu*160+Math.sin(th)*10;
+    el.style.transform=`translate3d(${X.toFixed(1)}px,${(Y+fall*fall*h*.06).toFixed(1)}px,${(Z-fall*150+DZ).toFixed(1)}px) rotateX(${(G.r*(1-L*.6)+fall*14).toFixed(1)}deg) rotateY(${(-Math.sin(th)*24*(1-fu)).toFixed(1)}deg) rotateZ(${spin.toFixed(1)}deg) scale(${sc.toFixed(3)})`;
     el.style.transformOrigin='50% 50%';
     const bl=q>0?Math.pow(Math.max(0,q-.9),1.5)*4.5:Math.max(0,-q-.8)*1.1;
     el.style.filter=`blur(${Math.min(18,bl*(1-L)).toFixed(1)}px) brightness(${(1-Math.min(.5,Math.max(0,-q-1.5)*.1)+L*.06).toFixed(2)})`;
@@ -636,8 +636,17 @@ const draw=now=>{requestAnimationFrame(draw);const dt=Math.min(.05,(now-lt)/1000
   const f=Math.min(W,H*1.6)*.62,ox=W*(.5+mx*.02),oy=H*(mob()?.66:.62)+my*8;
   cx.globalCompositeOperation='source-over';cx.fillStyle='rgba(3,5,7,.32)';cx.fillRect(0,0,W,H);
   // halo del horizonte
-  const hc=proj(0,-1.15,0,f,ox,oy);
-  if(hc){const g=cx.createRadialGradient(hc[0],hc[1],0,hc[0],hc[1],f*.55);g.addColorStop(0,'rgba(0,0,0,.95)');g.addColorStop(.12,'rgba(0,0,0,.9)');g.addColorStop(.2,`rgba(40,200,230,${(.16+pulse*.35).toFixed(3)})`);g.addColorStop(.45,'rgba(20,120,160,.05)');g.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=g;cx.fillRect(0,0,W,H)}
+  const hc=proj(0,-1.6,0,f,ox,oy),SQ=.36+my*.04;
+  if(hc){const R0=f*.5;cx.save();cx.translate(hc[0],hc[1]);cx.scale(1,SQ);
+    let g=cx.createRadialGradient(0,0,0,0,0,R0*1.25);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.16,'rgba(0,0,0,0)');g.addColorStop(.2,`rgba(60,215,240,${(.22+pulse*.4).toFixed(3)})`);g.addColorStop(.3,`rgba(30,150,190,${(.09+pulse*.15).toFixed(3)})`);g.addColorStop(.6,'rgba(15,80,110,.035)');g.addColorStop(1,'rgba(0,0,0,0)');
+    cx.fillStyle=g;cx.beginPath();cx.arc(0,0,R0*1.25,0,Math.PI*2);cx.fill();cx.restore();
+    // horizonte: elipse oscura
+    cx.save();cx.translate(hc[0],hc[1]);cx.scale(1,SQ*1.08);const g2=cx.createRadialGradient(0,0,0,0,0,R0*.21);g2.addColorStop(0,'rgba(0,0,0,1)');g2.addColorStop(.82,'rgba(0,0,0,.98)');g2.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=g2;cx.beginPath();cx.arc(0,0,R0*.21,0,Math.PI*2);cx.fill();
+    // anillo de fotones (borde brillante, más intenso al frente)
+    cx.lineWidth=2.2/SQ;cx.strokeStyle=`rgba(140,240,255,${(.35+pulse*.5).toFixed(3)})`;cx.shadowColor='rgba(80,220,255,.9)';cx.shadowBlur=18;cx.beginPath();cx.ellipse(0,0,R0*.205,R0*.205,0,Math.PI*.05,Math.PI*.95);cx.stroke();
+    cx.strokeStyle=`rgba(140,240,255,${(.12+pulse*.3).toFixed(3)})`;cx.beginPath();cx.ellipse(0,0,R0*.205,R0*.205,0,Math.PI*1.05,Math.PI*1.95);cx.stroke();cx.restore();
+    // lente gravitacional: arco detrás, visto por encima del horizonte
+    cx.save();cx.translate(hc[0],hc[1]-R0*.05);cx.scale(1,.55);cx.lineWidth=1.6;cx.strokeStyle=`rgba(120,230,255,${(.14+pulse*.3).toFixed(3)})`;cx.shadowColor='rgba(80,220,255,.8)';cx.shadowBlur=14;cx.beginPath();cx.arc(0,0,R0*.23,Math.PI*1.08,Math.PI*1.92);cx.stroke();cx.restore()}
   cx.globalCompositeOperation='lighter';
   for(const o of P){
     const w=.22/(Math.pow(o.r,1.25)+.18);o.a+=w*dt*o.s*SP;o.r-=(.05/(o.r+.25))*dt*o.s*1.4*(SP+pulse*14*Math.max(0,1-o.r/4));
@@ -647,7 +656,7 @@ const draw=now=>{requestAnimationFrame(draw);const dt=Math.min(.05,(now-lt)/1000
     const y=-1.15/(o.r+.3)+wave*Math.min(1,Math.pow(o.r/2.6,1.4))+.36;
     const p=proj(x,y,z,f,ox,oy);if(!p)continue;
     const near=Math.max(0,1-o.r/1.4),depth=Math.min(1,4.8/p[3]);
-    const al=(.16+.6*depth)*(o.r>RMAX*.9?(RMAX-o.r)/(RMAX*.1):1)*(.55+.45*Math.sin(t*2+o.ph));
+    const al=Math.min(1,Math.max(0,(o.r-.45)/.5))*(.16+.6*depth)*(o.r>RMAX*.9?(RMAX-o.r)/(RMAX*.1):1)*(.55+.45*Math.sin(t*2+o.ph));
     const sz=Math.min(o.h<.03?3.4:2.2,Math.max(.7,p[2]*.011*(o.h<.03?2.2:1)));
     const l=58+near*30+pulse*18;cx.fillStyle=`hsla(${188+o.h*14-near*8},95%,${l}%,${Math.max(0,al).toFixed(3)})`;
     cx.fillRect(p[0]-sz/2,p[1]-sz/2,sz,sz)}
