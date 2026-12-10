@@ -95,7 +95,8 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 <main>
 <div class="view" data-v="inicio">
 <style>
-.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;background:radial-gradient(60% 50% at 50% 45%,#1a1510 0%,#0a0a0a 70%)}
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;background:#030507}
+#bh{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .stage{position:absolute;inset:0;perspective:1000px;perspective-origin:50% 5%;overflow:hidden}
 .plane{position:absolute;left:50%;top:var(--pt,20%);width:clamp(240px,var(--pw,24vw),460px);transform-style:preserve-3d;transform:translateX(-50%)}
 .slide{all:unset;cursor:pointer;position:absolute;left:0;top:0;width:100%;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#151515;box-shadow:0 -6px 24px #0007;will-change:transform,filter,opacity;transform-origin:50% 0%}
@@ -103,20 +104,18 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 .hl{position:absolute;left:max(2.5vw,16px);top:50%;transform:translateY(-50%);z-index:10}
 .hl svg{width:clamp(150px,17vw,250px);fill:#fff;display:block}
 .hl p{margin:14px 0 0;font:400 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#cfc9bf}
-.hl p.pd{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:7px 12px;border-radius:999px;color:var(--gold);font-weight:500;letter-spacing:.2em;box-shadow:inset 0 0 0 1px #d9a35b66;background:#d9a35b14}
-.hl p.pd::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
 .hr{position:absolute;right:max(2.5vw,16px);top:50%;transform:translateY(-50%);z-index:10;max-width:250px;font-size:clamp(17px,1.4vw,21px);line-height:1.2;letter-spacing:-.02em;font-weight:500;margin:0}
-.hr span{display:block;margin-top:14px;font-size:14px;color:var(--gold);letter-spacing:0}
+.hr a{display:block;width:fit-content;margin-top:16px;font-size:15px;color:var(--gold);letter-spacing:0;text-decoration:none;border-bottom:1px solid #d9a35b55;padding-bottom:2px;transition:border-color .3s}.hr a:hover{border-color:var(--gold)}
 .hl,.hr{opacity:0;animation:fade 1s .3s forwards}
 @keyframes fade{to{opacity:1}}
-@media(max-width:860px){.plane{width:60vw;top:36%}.top>svg{visibility:hidden}.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(#0a0a0a 55%,transparent);z-index:5;pointer-events:none}.hl{z-index:10}.top{z-index:11}.hl{top:78px;transform:none}.hl svg{width:150px}.hr{top:auto;bottom:86px;transform:none;left:max(2.5vw,16px);max-width:none;font-size:18px;text-shadow:0 2px 20px #000}.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,#0a0a0a);z-index:5;pointer-events:none}}
+@media(max-width:860px){.plane{width:60vw;top:36%}.top>svg{visibility:hidden}.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(#0a0a0a 55%,transparent);z-index:5;pointer-events:none}.hl{z-index:10}.top{z-index:11}.hl{top:78px;transform:none}.hl svg{width:150px}.hr{top:auto;bottom:86px;transform:none;left:max(2.5vw,16px);max-width:none;font-size:18px;text-shadow:0 2px 20px #000}.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,#030507d9);z-index:5;pointer-events:none}}
 </style>
 <header class="hero" id="hero">
+  <canvas id="bh" aria-hidden="true"></canvas>
   <div class="stage" id="stage"><div class="plane" id="plane"></div></div>
-  <div class="hl"><h1 style="margin:0"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">BMJ</span><svg viewBox="0 0 1480 440" aria-hidden="true"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg></h1><p>LANDING PAGES · WEBS · APPS</p><p class="pd">DISEÑO DE PRODUCTO DIGITAL</p></div>
-  <p class="hr">Webs, apps y sistemas a medida para negocios que quieren crecer.<span>Demo gratis en 24 h</span></p>
+  <div class="hl"><h1 style="margin:0"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">BMJ</span><svg viewBox="0 0 1480 440" aria-hidden="true"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg></h1><p>LANDING PAGES · WEBS · APPS</p></div>
+  <p class="hr">Webs, apps, sistemas y automatizaciones con IA.<a href="#contacto" data-go="contacto">¿Quieres una demo? →</a></p>
   <div class="cap" id="cap"><b id="capt"></b><span id="capk"></span></div>
-  <p class="hint">Gira la rueda o desliza para ver más webs</p>
 </header>
 </div>
 <div class="view" data-v="trabajos">
@@ -161,7 +160,6 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
     </div>
   </div>
   <div id="work"></div>
-  <p class="note">Templates con datos de ejemplo: ningún nombre, teléfono ni dirección corresponde a un cliente real.</p>
 </div></section>
 </div>
 <div class="view" data-v="sistemas">
@@ -181,21 +179,35 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 .xp{position:relative;height:640vh}
 .xs{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:1700px;perspective-origin:50% 30%}
 .xs::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 45% at 62% 55%,#d9a35b1c,transparent 70%);pointer-events:none}
-.xk{position:absolute;left:max(5vw,20px);top:clamp(70px,11vh,110px);font:500 11px "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--mut);z-index:3}
-.xk b{color:var(--gold);font-weight:500}
-.xfr{position:absolute;left:50%;top:54%;width:min(60vw,calc((100vh - 250px)*2.07));aspect-ratio:1568/756;transform-style:preserve-3d;will-change:transform;border-radius:14px;background:#e9ecef;box-shadow:0 60px 140px #000c,0 0 0 1px #ffffff22;overflow:hidden;z-index:2}
+.xk{position:absolute;left:max(5vw,20px);top:clamp(64px,10vh,100px);z-index:3;max-width:min(46vw,620px)}
+.xk span{font:500 11px "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--mut)}
+.xk span b{color:var(--gold);font-weight:500}
+.xk h3{margin:10px 0 8px;font-size:clamp(24px,2.6vw,38px);line-height:1.05;letter-spacing:-.03em}
+.xk p{margin:0;color:#cfc9bf;font-size:15.5px}.xk p b{color:var(--gold);font-weight:600}
+.xfr{position:absolute;left:50%;top:57%;width:min(60vw,calc((100vh - 250px)*2.07));aspect-ratio:1568/756;transform-style:preserve-3d;will-change:transform;border-radius:14px;background:#e9ecef;box-shadow:0 60px 140px #000c,0 0 0 1px #ffffff22;overflow:hidden;z-index:2}
 .xfr .xb{height:3.6%;min-height:18px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#dfe2e6}
 .xfr .xb i{width:9px;height:9px;border-radius:50%;background:#c3c7ce}
 .xfr .xb em{margin-left:10px;font:normal 11px "Inter Tight",sans-serif;color:#7a8190;background:#fff;border-radius:6px;padding:2px 12px}
 .xfr .xi{position:relative;height:96.4%}
-.xfr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.7,.2,1);transform:scale(1.04)}
-.xfr img.on{opacity:1;transform:none}
+.xfr .xi{overflow:hidden}
+.lay{position:absolute;inset:0;opacity:0;transition:opacity .5s,transform 1.4s cubic-bezier(.65,0,.25,1);--s:1}
+.lay.on{opacity:1}
+.lay img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
 .xc{position:absolute;left:max(5vw,20px);bottom:clamp(90px,14vh,140px);width:min(30vw,420px);z-index:3}
 .xc .n{font:500 clamp(54px,7vw,96px)/1 "Inter Tight",sans-serif;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px #ffffff55}
 .xc h3{margin:6px 0 10px;font-size:clamp(28px,3.2vw,46px);line-height:1;letter-spacing:-.03em}
 .xc p{margin:0;color:#cfc9bf;font-size:17px;line-height:1.45}
 .xc>div{transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
 .xc>div.out{opacity:0;transform:translateY(14px)}
+.hsw{position:absolute;inset:0;opacity:0;transition:opacity .4s;pointer-events:none}.hsw.on{opacity:1}
+.hs{position:absolute;transform:translate(-50%,-50%) scale(calc(1/var(--s)))}
+.hs i{display:block;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #d9a35b55,0 0 18px var(--gold);animation:pul 1.8s infinite}
+@keyframes pul{50%{box-shadow:0 0 0 9px #d9a35b22,0 0 18px var(--gold)}}
+.hs span{position:absolute;left:30px;top:50%;transform:translateY(-50%);white-space:nowrap;font:600 12.5px "Inter Tight",sans-serif;color:#fff;background:#111111ee;padding:6px 11px;border-radius:999px;box-shadow:0 0 0 1px #d9a35b88,0 10px 24px #0007}
+.hs span::before{content:"";position:absolute;right:100%;top:50%;width:16px;height:1.5px;background:var(--gold)}
+.hs.l span{left:auto;right:30px}.hs.l span::before{right:auto;left:100%}
+.hsw.on .hs{animation:pop .5s cubic-bezier(.2,.7,.2,1) both}.hsw.on .hs:nth-child(2){animation-delay:.12s}.hsw.on .hs:nth-child(3){animation-delay:.24s}.hsw.on .hs:nth-child(4){animation-delay:.36s}
+@keyframes pop{from{opacity:0;transform:translate(-50%,-50%) scale(calc(.6/var(--s)))}}
 .xt{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;background:#141312e6;backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px #d9a35b55,0 20px 40px #0008;font-size:14px;white-space:nowrap;opacity:0;transform:translateY(10px) scale(.96);transition:opacity .4s,transform .5s cubic-bezier(.2,.7,.2,1);pointer-events:none}
 .xt::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
 .xt.on{opacity:1;transform:none}
@@ -214,9 +226,10 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
  .xc{left:20px;right:20px;width:auto;bottom:clamp(80px,15vh,120px)}
  .xc .n{font-size:44px}.xc h3{font-size:28px}.xc p{font-size:15px}
  .xt{display:none}
- .xk{top:72px}
- .xrail{left:12px;right:12px;top:104px;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}
- .xfr{top:44%}
+ .xk{top:66px;max-width:none;right:20px}.xk h3{font-size:22px}.xk p{font-size:13.5px}
+ .hs span{display:none}.hs i{width:10px;height:10px}
+ .xrail{left:12px;right:12px;top:214px;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}
+ .xfr{top:49%}
  .xrail button{flex:none}
 }
 </style>
@@ -232,35 +245,38 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 <section class="xp" id="xp" aria-label="Recorrido por el ERP">
   <div class="xs">
     <div class="xbar" id="xbar"></div>
-    <div class="xk"><b>CASO</b> · ERP A MEDIDA · TRANSPORTE DE CARGA PESADA</div>
+    <div class="xk"><span><b>CASO 01</b> · PRODUCTO DIGITAL</span><h3>Sistema ERP para empresa de transporte</h3><p><b>Objetivo:</b> mejorar el flujo de comunicación y de datos entre todas las áreas, con acceso propio para cada colaborador.</p></div>
     <div class="xfr" id="xfr"><div class="xb"><i></i><i></i><i></i><em>sistema.empresa.com</em></div><div class="xi" id="xi"></div></div>
     <div class="xc" id="xc"><div><div class="n" id="xn">01</div><h3 id="xh"></h3><p id="xd"></p></div></div>
-    <div class="xt" id="xt1"></div><div class="xt" id="xt2"></div>
+    
     <div class="xrail" id="xrail"></div>
   </div>
 </section>
 
 <section class="sxe"><div class="wrap rv">
-  <div><h3>6 de más de <span>30 módulos</span>.<br>Un solo sistema.</h3><small>Capturas reales del sistema, con nombres, placas y montos reemplazados por datos de ejemplo.</small></div>
+  <div><h3>6 de más de <span>30 módulos</span>.<br>Un solo sistema.</h3></div>
   <a class="btn" href="#contacto" data-go="contacto">Quiero un sistema así →</a>
 </div></section>
 <script>
 (()=>{
 const S=[
- {i:'1-inicio',t:'Inicio',h:'Lo de hoy, primero',d:'Cada persona entra y ve solo sus pendientes.',a:'Roles por usuario',b:'Autoservicio del trabajador'},
- {i:'2-liquidaciones',t:'Finanzas',h:'Utilidad por viaje',d:'Ingresos, costos y margen, calculados solos.',a:'Cero Excel',b:'Avisa qué dato falta'},
- {i:'3-cobranzas',t:'Facturas',h:'Por cobrar, al día',d:'Facturas, factoring y detracciones en una vista.',a:'Estado en un clic',b:'Exporta a Excel'},
- {i:'4-flota',t:'Flota',h:'Toda la flota a la vista',d:'Checklist diario, llantas, pagos y fallas.',a:'Tractos y carretas',b:'Fallas en tiempo real'},
- {i:'5-programacion',t:'Operación',h:'La salida genera el viaje',d:'Se programa una vez y nace el viaje y su guía.',a:'Nada se escribe dos veces',b:'Se adapta a cada cliente'},
- {i:'6-epp',t:'Seguridad',h:'Kardex de EPP',d:'Compras suman, entregas restan. Stock por talla.',a:'Saldo automático',b:'Formato oficial'}];
-const xp=document.getElementById('xp'),fr=document.getElementById('xfr'),xi=document.getElementById('xi'),xc=document.querySelector('#xc>div'),rail=document.getElementById('xrail'),bar=document.getElementById('xbar'),t1=document.getElementById('xt1'),t2=document.getElementById('xt2');
-xi.innerHTML=S.map((s,k)=>`<img src="assets/erp/${s.i}.webp" alt="Pantalla ${s.t} del ERP" ${k?'loading="lazy"':''}>`).join('');
+ {i:'1-inicio',t:'Inicio',h:'Un acceso para cada colaborador',d:'Cada persona entra con su usuario y ve solo lo suyo: pendientes, boletas, vacaciones.',f:[0,0,56,62],hs:[[7,31,'Menú por área'],[27,18,'Acceso propio'],[21,45,'Pendientes del día'],[35,45,'Por aprobar']]},
+ {i:'2-liquidaciones',t:'Finanzas',h:'Utilidad por viaje',d:'Ingresos, costos y margen de cada viaje, calculados solos al liquidar.',f:[15,8,70,64],hs:[[66,21,'Utilidad y margen'],[40,34,'Filtros'],[24,50,'Viaje liquidado'],[48,66,'Dato faltante']]},
+ {i:'3-cobranzas',t:'Facturas',h:'Por cobrar, al día',d:'Qué factura se debe, cuál está en factoring y cuánto es detracción.',f:[20,9,62,52],hs:[[25,21,'Por cobrar'],[38,31,'Factoring'],[40,45,'Saldo por cliente'],[77,33,'Excel','l']]},
+ {i:'4-flota',t:'Flota',h:'Toda la flota a la vista',d:'Checklist diario, llantas, pagos y fallas de cada unidad en una pantalla.',f:[0,8,60,62],hs:[[20,18,'Checklist diario'],[36,18,'Pagos · llantas'],[20,30,'Estado de la flota'],[12,60,'Ficha por unidad']]},
+ {i:'5-programacion',t:'Operación',h:'La salida genera el viaje',d:'Se programa una vez y de ahí nacen el viaje, la guía y la liquidación.',f:[11,10,68,68],hs:[[35,35,'Ruta y cliente'],[56,58,'Conductor y unidad'],[77,74,'Genera el viaje','l']]},
+ {i:'6-epp',t:'Seguridad',h:'Kardex de EPP',d:'Compras suman y entregas restan. El stock por talla nunca se escribe a mano.',f:[18,5,64,62],hs:[[73,13,'Compra / entrega','l'],[31,26,'Por trabajador'],[22,36,'Tipo de protección'],[76,40,'Alertas de stock','l']]}];
+const xp=document.getElementById('xp'),fr=document.getElementById('xfr'),xi=document.getElementById('xi'),xc=document.querySelector('#xc>div'),rail=document.getElementById('xrail'),bar=document.getElementById('xbar');
+xi.innerHTML=S.map((s,k)=>`<div class="lay"><img src="assets/erp/${s.i}.webp" alt="Pantalla ${s.t} del ERP" ${k?'loading="lazy"':''}><div class="hsw">${s.hs.map(h=>`<div class="hs ${h[3]||''}" style="left:${h[0]}%;top:${h[1]}%"><i></i><span>${h[2]}</span></div>`).join('')}</div></div>`).join('');
 rail.innerHTML=S.map((s,k)=>`<button data-k="${k}">${s.t}</button>`).join('');
-const imgs=[...xi.children],btns=[...rail.children];let cur=-1;imgs[0].classList.add('on');
+const imgs=[...xi.querySelectorAll('.lay')],hsw=[...xi.querySelectorAll('.hsw')],btns=[...rail.children];let cur=-1;imgs[0].classList.add('on');
 const INTRO=.13,mob=()=>innerWidth<=900;
-const set=k=>{if(k===cur)return;cur=k;const s=S[k];imgs.forEach((im,j)=>im.classList.toggle('on',j===k));btns.forEach((b,j)=>b.classList.toggle('on',j===k));
-  xc.classList.add('out');t1.classList.remove('on');t2.classList.remove('on');
-  setTimeout(()=>{document.getElementById('xn').textContent=String(k+1).padStart(2,'0');document.getElementById('xh').textContent=s.h;document.getElementById('xd').textContent=s.d;t1.textContent=s.a;t2.textContent=s.b;xc.classList.remove('out');setTimeout(()=>{t1.classList.add('on');setTimeout(()=>t2.classList.add('on'),140)},180)},220)};
+const set=k=>{if(k===cur)return;cur=k;const s=S[k];imgs.forEach((im,j)=>{im.classList.toggle('on',j===k);if(j!==k){im.style.transform='';im.style.setProperty('--s',1)}});hsw.forEach(w=>w.classList.remove('on'));
+  const L=imgs[k];L.style.transform='';L.style.setProperty('--s',1);
+  setTimeout(()=>{if(cur!==k)return;const [x,y,w,h]=s.f,sc=Math.min(100/w,100/h),cx=Math.min(100-50/sc,Math.max(50/sc,x+w/2)),cy=Math.min(100-50/sc,Math.max(50/sc,y+h/2));L.style.setProperty('--s',sc);L.style.transformOrigin=cx+'% '+cy+'%';L.style.transform=`translate(${50-cx}%,${50-cy}%) scale(${sc})`;setTimeout(()=>{if(cur===k)hsw[k].classList.add('on')},1100)},650);
+  btns.forEach((b,j)=>b.classList.toggle('on',j===k));
+  xc.classList.add('out');
+  setTimeout(()=>{document.getElementById('xn').textContent=String(k+1).padStart(2,'0');document.getElementById('xh').textContent=s.h;document.getElementById('xd').textContent=s.d;xc.classList.remove('out');0},220)};
 const ease=x=>1-Math.pow(1-x,3);
 const upd=()=>{if(!xp.offsetParent)return;const r=xp.getBoundingClientRect(),L=r.height-innerHeight,p=Math.min(1,Math.max(0,-r.top/L));
   bar.style.width=(p*100)+'%';
@@ -269,8 +285,7 @@ const upd=()=>{if(!xp.offsetParent)return;const r=xp.getBoundingClientRect(),L=r
   fr.style.transform=`translate(-50%,-50%) translate(${tx}vw,${ty}vh) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc})`;
   xc.parentElement.style.opacity=a;
   const k=Math.min(S.length-1,Math.floor(Math.max(0,p-INTRO)/(1-INTRO)*S.length));
-  if(a>.6)set(k);
-  const fb=fr.getBoundingClientRect();t1.style.left=(fb.left+fb.width*.58)+'px';t1.style.top=(fb.top-22)+'px';t2.style.left=(fb.left-60)+'px';t2.style.top=(fb.top+fb.height*.62)+'px';};
+  if(a>.6)set(k);};
 addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);
 rail.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.k,r=xp.getBoundingClientRect(),L=r.height-innerHeight,y=scrollY+r.top+L*(INTRO+(k+.5)/S.length*(1-INTRO));scrollTo({top:y,behavior:'smooth'})});
 addEventListener('hashchange',()=>setTimeout(upd,50));setTimeout(upd,60);
@@ -590,7 +605,9 @@ const loop=t=>{const dt=Math.min(.05,(t-lt)/1000);lt=t;
     if(Math.abs(q)<best){best=Math.abs(q);bi=+el.dataset.i}
     lift[k]+=((k===hov?1:0)-lift[k])*Math.min(1,dt*10);const L=lift[k];
     const Y=q*h*G.y-L*h*.22,Z=q*h*G.z+L*60;
-    el.style.transform=`translate3d(0,${Y.toFixed(1)}px,${Z.toFixed(1)}px) rotateX(${(G.r*(1-L*.6)).toFixed(1)}deg)`;
+    const fall=Math.max(0,q-.7),sc=Math.max(.08,1-fall*.3),spin=fall*fall*9*(k%2?1:-1);
+    el.style.transform=`translate3d(0,${(Y+fall*fall*h*.08).toFixed(1)}px,${(Z-fall*140).toFixed(1)}px) rotateX(${(G.r*(1-L*.6)+fall*14).toFixed(1)}deg) rotateZ(${spin.toFixed(1)}deg) scale(${sc.toFixed(3)})`;
+    el.style.transformOrigin='50% 50%';
     const bl=q>0?Math.pow(Math.max(0,q-.9),1.5)*4.5:Math.max(0,-q-.8)*1.1;
     el.style.filter=`blur(${Math.min(18,bl*(1-L)).toFixed(1)}px) brightness(${(1-Math.min(.5,Math.max(0,-q-1.5)*.1)+L*.06).toFixed(2)})`;
     el.style.opacity=Math.max(0,Math.min(1,(4.2-q)/1.2,(q+tot/gap*.45-.2)/1.5)).toFixed(2)});
@@ -600,6 +617,42 @@ const loop=t=>{const dt=Math.min(.05,(t-lt)/1000);lt=t;
 if(reduce)auto=0;
 requestAnimationFrame(loop);
 
+
+// ===== Agujero negro de partículas =====
+(()=>{const cv=document.getElementById('bh');if(!cv)return;const cx=cv.getContext('2d');
+let W=0,H=0,DPR=1,P=[],run=true;const mob=()=>innerWidth<=860;
+const N=()=>mob()?2600:7000,RMAX=7.5;
+const spawn=(o,far)=>{const a=Math.random()*Math.PI*2,r=far?RMAX*(.75+Math.random()*.25):.3+Math.pow(Math.random(),.85)*RMAX;o.a=a;o.r=r;o.s=.4+Math.random()*1.3;o.ph=Math.random()*6.28;o.h=Math.random();return o};
+const size=()=>{DPR=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);const n=N();while(P.length<n)P.push(spawn({}));P.length=n};
+size();addEventListener('resize',size);
+const cam={y:2.3,z:-6.2,pitch:.42};const cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch);
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5);my=(e.clientY/innerHeight-.5)},{passive:true});
+const proj=(x,y,z,f,ox,oy)=>{let Y=y-cam.y,Z=z-cam.z;const y2=Y*cp+Z*sp,z2=Z*cp-Y*sp;if(z2<.3)return null;const k=f/z2;return [ox+x*k,oy-y2*k,k,z2]};
+let t=0,lt=performance.now();
+const io=new IntersectionObserver(es=>{run=es[0].isIntersecting},{threshold:0});io.observe(cv);
+const draw=now=>{requestAnimationFrame(draw);const dt=Math.min(.05,(now-lt)/1000);lt=now;if(!run||document.hidden)return;if(cv.clientWidth!==W||cv.clientHeight!==H)size();if(!W)return;t+=dt;
+  const f=Math.min(W,H*1.6)*.62,ox=W*(.5+mx*.02),oy=H*(mob()?.66:.62)+my*8;
+  cx.globalCompositeOperation='source-over';cx.fillStyle='rgba(3,5,7,.32)';cx.fillRect(0,0,W,H);
+  // halo del horizonte
+  const hc=proj(0,-1.15,0,f,ox,oy);
+  if(hc){const g=cx.createRadialGradient(hc[0],hc[1],0,hc[0],hc[1],f*.55);g.addColorStop(0,'rgba(0,0,0,.95)');g.addColorStop(.12,'rgba(0,0,0,.9)');g.addColorStop(.2,'rgba(40,200,230,.16)');g.addColorStop(.45,'rgba(20,120,160,.05)');g.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=g;cx.fillRect(0,0,W,H)}
+  cx.globalCompositeOperation='lighter';
+  for(const o of P){
+    const w=.22/(Math.pow(o.r,1.25)+.18);o.a+=w*dt*o.s;o.r-=(.05/(o.r+.25))*dt*o.s*1.4;
+    if(o.r<.22){spawn(o,true);continue}
+    const x=Math.cos(o.a)*o.r,z=Math.sin(o.a)*o.r;
+    const wave=Math.sin(x*.8+t*.55)*.32+Math.cos(z*.9-t*.4+x*.3)*.26+Math.sin((x+z)*1.7+t*.9)*.06;
+    const y=-1.15/(o.r+.3)+wave*Math.min(1,Math.pow(o.r/2.6,1.4))+.36;
+    const p=proj(x,y,z,f,ox,oy);if(!p)continue;
+    const near=Math.max(0,1-o.r/1.4),depth=Math.min(1,4.8/p[3]);
+    const al=(.16+.6*depth)*(o.r>RMAX*.9?(RMAX-o.r)/(RMAX*.1):1)*(.55+.45*Math.sin(t*2+o.ph));
+    const sz=Math.min(o.h<.03?3.4:2.2,Math.max(.7,p[2]*.011*(o.h<.03?2.2:1)));
+    const l=58+near*30;cx.fillStyle=`hsla(${188+o.h*14-near*8},95%,${l}%,${Math.max(0,al).toFixed(3)})`;
+    cx.fillRect(p[0]-sz/2,p[1]-sz/2,sz,sz)}
+};
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){P.forEach(o=>o.s=.02)}
+requestAnimationFrame(draw);
+})();
 // ===== Vistas: el menú cambia de sección =====
 const views=[...document.querySelectorAll('.view')],foot=document.getElementById('foot');
 const go=v=>{if(!views.some(x=>x.dataset.v===v))v='inicio';
@@ -623,7 +676,7 @@ const showV=()=>{const p=PROJECTS[vi];vs.querySelectorAll('.vpc,.vmov').forEach(
   if(vmode==='mov'&&!p.mov)vmode='pc';
   document.getElementById('vdp').setAttribute('aria-pressed',vmode==='pc');document.getElementById('vdm').setAttribute('aria-pressed',vmode==='mov');document.getElementById('vdm').disabled=!p.mov;
   const w=document.createElement('div');w.className=vmode==='pc'?'vpc':'vmov';vfr=document.createElement('iframe');vfr.title=p.t;vfr.src=vmode==='pc'?p.pc:p.mov;w.appendChild(vfr);vs.appendChild(w);fit()};
-const openV=i=>{vi=i;const p=PROJECTS[i];window.bmjTrack&&bmjTrack('view_template',{template:p.t});document.getElementById('vt').textContent=p.t;document.getElementById('vk').textContent=p.k+' · Template con datos de ejemplo';
+const openV=i=>{vi=i;const p=PROJECTS[i];window.bmjTrack&&bmjTrack('view_template',{template:p.t});document.getElementById('vt').textContent=p.t;document.getElementById('vk').textContent=p.k;
   document.getElementById('vwa').href=wa('Hola BMJ, vi el template "'+p.t+'" en su portafolio y quiero una web así para mi negocio.');
   if(!vw.classList.contains('open')){vw.classList.add('open');document.body.style.overflow='hidden'}showV();document.getElementById('vx').focus()};
 const closeV=()=>{vw.classList.remove('open');vs.querySelectorAll('.vpc,.vmov').forEach(x=>x.remove());vfr=null;document.body.style.overflow=document.body.classList.contains('home')?'':''};
