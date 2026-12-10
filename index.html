@@ -88,7 +88,7 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 </style>
 <div class="top-wrap">  <div class="top" id="top">
     <a href="#inicio" data-go="inicio" aria-label="Inicio" style="display:block"><svg viewBox="0 0 1480 440" aria-label="BMJ"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg></a>
-    <div class="so"><a id="wat" href="#">WA</a><a href="#trabajos" data-go="trabajos">WEBS</a></div>
+    <div class="so"><a href="#trabajos" data-go="trabajos">WEBS</a></div>
     <div class="tm" id="tm"></div>
   </div></div>
 <main>
@@ -98,8 +98,10 @@ body:not(.home) .top{background:linear-gradient(#0a0a0a 60%,#0a0a0a00)}
 #bh{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .stage{position:absolute;inset:0;perspective:1000px;perspective-origin:50% 5%;overflow:hidden}
 .plane{position:absolute;left:50%;top:var(--pt,20%);width:clamp(240px,var(--pw,24vw),460px);transform-style:preserve-3d;transform:translateX(-50%)}
-.slide{all:unset;cursor:pointer;position:absolute;left:0;top:0;width:100%;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#151515;box-shadow:0 -6px 24px #0007;will-change:transform,filter,opacity;transform-origin:50% 0%}
-.slide svg,.slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.slide{all:unset;cursor:pointer;position:absolute;left:0;top:0;width:100%;aspect-ratio:4/3;border-radius:16px;overflow:hidden;will-change:transform,filter,opacity;transform-origin:50% 0%}
+.slide{padding:7px;box-sizing:border-box;border-radius:16px;background:linear-gradient(150deg,#ffffff24,#ffffff08 38%,#ffffff03 62%,#ffffff14);box-shadow:inset 0 0 0 1px #ffffff1f,inset 0 1px 0 #ffffff47,0 24px 60px -10px #000c}
+.slide::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(118deg,transparent 28%,#ffffff12 42%,transparent 56%);mix-blend-mode:screen}
+.slide svg,.slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:10px;-webkit-mask:linear-gradient(90deg,#0000,#000 4%,#000 96%,#0000),linear-gradient(#0000,#000 4%,#000 84%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 4%,#000 96%,#0000),linear-gradient(#0000,#000 4%,#000 84%,#0000);mask-composite:intersect}
 .hl{position:absolute;left:max(2.5vw,16px);top:40%;transform:translateY(-50%);z-index:10}
 .hl svg{width:clamp(150px,17vw,250px);fill:#fff;display:block}
 .hl p{margin:14px 0 0;font:400 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#cfc9bf}
@@ -839,7 +841,7 @@ addEventListener('hashchange',()=>go(location.hash.slice(1)||'inicio'));
 document.getElementById('wab')&&(document.getElementById('wab').href=wa('Hola BMJ, quiero información sobre una web para mi negocio.'));
 const tm=document.getElementById('tm');
 
-document.getElementById('wat').href=wa('');
+
 
 // ===== Visor de webs =====
 const vw=document.getElementById('vw'),vs=document.getElementById('vs');let vi=-1,vmode='pc',vfr=null;
