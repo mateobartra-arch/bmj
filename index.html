@@ -70,7 +70,6 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;font-
 <nav class="nav" aria-label="Principal">
   <a href="#inicio" data-go="inicio">Inicio</a><a href="#trabajos" data-go="trabajos">Trabajos</a><a href="#sistemas" data-go="sistemas">Sistemas</a><a href="#nosotros" data-go="nosotros" class="hx">Nosotros</a><a href="#servicios" data-go="servicios" class="hx">Servicios</a><a href="#contacto" data-go="contacto">Contacto</a>
 </nav>
-<a class="wa" id="wab" href="#" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8.6-.1 1.9-.8 2.2-1.6s.3-1.4.2-1.6-.3-.2-.6-.4z"/></svg><span>WhatsApp</span></a>
 <style>
 .view{display:none}.view.act{display:block;animation:fade .45s}
 body.home{overflow:hidden}
@@ -542,10 +541,9 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
   <div class="ct rv">
     <div>
       <h2>Hablemos de tu marca y tu negocio.</h2>
-      <p class="mut" style="font-size:17px;max-width:44ch;margin:18px 0 0">Cuéntanos qué hace tu empresa y qué quieres lograr. Te respondemos con una propuesta clara: marca, web, sistema o todo junto. En Arequipa también te visitamos.</p>
+      <p class="mut" style="font-size:17px;max-width:44ch;margin:18px 0 0">Cuéntanos qué hace tu empresa y qué quieres lograr. Te respondemos con una propuesta clara: marca, web, sistema o todo junto.</p>
       <div class="ways">
         <div><span>WhatsApp</span><a id="wal" href="#">+51 917 850 516</a></div>
-        <div><span>Ubicación</span>Arequipa, Perú</div>
       </div>
     </div>
     <form id="f" novalidate>
@@ -838,7 +836,7 @@ const go=v=>{if(!views.some(x=>x.dataset.v===v))v='inicio';
   onScroll()};
 document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();const v=a.dataset.go;go(v);try{if(location.hash!=='#'+v)location.hash=v}catch(err){}});
 addEventListener('hashchange',()=>go(location.hash.slice(1)||'inicio'));
-document.getElementById('wab').href=wa('Hola BMJ, quiero información sobre una web para mi negocio.');
+document.getElementById('wab')&&(document.getElementById('wab').href=wa('Hola BMJ, quiero información sobre una web para mi negocio.'));
 const tm=document.getElementById('tm');
 
 document.getElementById('wat').href=wa('');
