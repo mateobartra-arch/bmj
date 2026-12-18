@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>General Motor's E.I.R.L. · Mecánica pesada y general en Arequipa · 24 horas</title>
+<meta name="description" content="Taller de mecánica general y pesada en Arequipa. Tractos americanos, europeos y chinos (Freightliner, Volvo, Scania, Sinotruk y más), diagnóstico, mantenimiento y auxilio mecánico 24 horas. Escríbenos por WhatsApp.">
+<meta name="theme-color" content="#0e0f11">
+<meta property="og:title" content="General Motor's E.I.R.L. · Mecánica pesada 24 horas en Arequipa">
+<meta property="og:description" content="Diagnóstico, reparación de motores diésel y auxilio mecánico en ruta. Atención 24 horas.">
+<meta property="og:image" content="img/flota-tres.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{
+  --red:#e11d23; --red-2:#b5121a; --ink:#0e0f11; --ink-2:#16181b; --ink-3:#1f2226;
+  --steel:#c9ced6; --mute:#8b929c; --line:rgba(255,255,255,.1); --paper:#f4f5f7;
+  --wa:#25d366; --r:10px; --pad:clamp(18px,5vw,60px);
+  --cond:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;
+  --sans:"Barlow",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:#fff;font-family:var(--sans);line-height:1.6;font-size:16px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--cond);font-weight:600;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.tag::before{content:"";width:22px;height:3px;background:var(--red)}
+h1,h2,h3{font-family:var(--cond);font-weight:700;text-transform:uppercase;line-height:1;letter-spacing:.01em}
+h2{font-size:clamp(34px,5.4vw,58px);margin:12px 0 14px}
+h2 span,h1 span{color:var(--red)}
+.lead{color:var(--steel);font-size:clamp(15px,1.6vw,18px);max-width:60ch}
+section{padding:clamp(64px,9vw,110px) 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:6px;font-family:var(--cond);font-weight:700;font-size:18px;letter-spacing:.06em;text-transform:uppercase;transition:transform .15s,background .2s,border-color .2s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:var(--wa);color:#06290f}
+.btn-wa:hover{background:#2fe373}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#f2333a}
+.btn-line{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:#fff}
+.ico{width:20px;height:20px;flex:none}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:40;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.08);transition:box-shadow .3s}
+header.solid{box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand img{height:56px;width:auto}
+.menu{display:flex;gap:26px;align-items:center}
+.menu a{font-family:var(--cond);font-weight:600;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:#30343a}
+.menu a:hover{color:var(--red)}
+.menu .btn{padding:10px 16px;font-size:16px}
+.h24{display:flex;align-items:center;gap:8px;color:#30343a;font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.08em}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.call-m{display:none}
+@media(max-width:900px){.menu a:not(.btn){display:none}.menu .h24{display:none}}
+@media(max-width:520px){.brand img{height:48px}.menu .btn{padding:10px 12px;font-size:15px}.menu .btn .t{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 56px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/hero.webp) center 40%/cover no-repeat;transform:scale(1.04)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,15,17,.94) 0%,rgba(14,15,17,.75) 45%,rgba(14,15,17,.25) 100%),linear-gradient(0deg,var(--ink) 0%,rgba(14,15,17,0) 40%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(225,29,35,.14);border:1px solid rgba(225,29,35,.5);color:#ffb3b5;padding:7px 14px;border-radius:999px;font-family:var(--cond);font-weight:600;letter-spacing:.12em;font-size:14px;text-transform:uppercase}
+.hero h1{font-size:clamp(46px,8vw,96px);margin:18px 0 18px;max-width:15ch}
+.hero .lead{color:#dfe3e8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:52px;max-width:880px}
+.stats div{background:rgba(14,15,17,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:16px 18px}
+.stats b{display:block;font-family:var(--cond);font-size:30px;line-height:1;color:#fff}
+.stats small{color:var(--mute);font-size:13px}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}.hero-bg{background-position:68% 40%}}
+
+/* marquee */
+.strip{background:var(--red);overflow:hidden;white-space:nowrap;padding:14px 0}
+.strip .track{display:inline-flex;gap:42px;animation:mq 30s linear infinite;font-family:var(--cond);font-weight:700;font-size:20px;letter-spacing:.1em;text-transform:uppercase}
+.strip span::after{content:"◆";margin-left:42px;opacity:.55;font-size:12px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.card{background:var(--ink-2);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;position:relative;overflow:hidden;transition:border-color .2s,transform .2s}
+.card:hover{border-color:rgba(225,29,35,.55);transform:translateY(-3px)}
+.card::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--red),transparent)}
+.card svg{width:38px;height:38px;color:var(--red);margin-bottom:16px}
+.card h3{font-size:24px;margin-bottom:8px}
+.card p{color:var(--steel);font-size:15px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+
+
+/* marcas */
+.brands{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bcols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.bcol{background:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:24px 22px}
+.bcol h3{font-size:22px;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.bcol h3 i{font-style:normal;font-size:12px;letter-spacing:.14em;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-family:var(--sans);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-family:var(--cond);font-weight:700;font-size:19px;letter-spacing:.05em;text-transform:uppercase;padding:8px 14px;border-radius:6px;background:var(--ink-3);border:1px solid var(--line);color:#fff}
+.chips span:hover{border-color:var(--red);color:var(--red)}
+.bnote{margin-top:22px;color:var(--steel);font-size:15px}
+@media(max-width:900px){.bcols{grid-template-columns:1fr}}
+
+/* especialidad */
+.spec{background:var(--paper);color:#15171a}
+.spec .lead{color:#4a5059}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.split .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.split .pics img{border-radius:var(--r);width:100%;height:100%;object-fit:cover}
+.split .pics .tall{grid-row:span 2}
+.checks{list-style:none;margin:24px 0 30px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.checks li::before{content:"";flex:none;width:22px;height:22px;margin-top:1px;border-radius:5px;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+
+/* auxilio */
+.aux{position:relative;overflow:hidden}
+.aux-box{position:relative;border-radius:16px;overflow:hidden;padding:clamp(36px,6vw,72px);background:linear-gradient(100deg,rgba(14,15,17,.97) 0%,rgba(14,15,17,.85) 50%,rgba(14,15,17,.35) 100%),url(img/ruta-almacen.webp) right center/cover no-repeat;border:1px solid var(--line)}
+.aux-box h2{max-width:14ch}
+.big-phone{display:inline-block;font-family:var(--cond);font-weight:800;font-size:clamp(40px,7vw,72px);color:#fff;letter-spacing:.02em;margin:8px 0 6px}
+.big-phone:hover{color:var(--red)}
+
+/* galería */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:190px;gap:12px;margin-top:40px}
+.gal figure{position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink-3)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(0deg,rgba(0,0,0,.8),transparent);font-family:var(--cond);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+.g1{grid-column:span 3;grid-row:span 2}.g2{grid-column:span 3}.g3{grid-column:span 3}.g4{grid-column:span 2}.g5{grid-column:span 2}.g6{grid-column:span 2}
+@media(max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.g1{grid-column:span 2;grid-row:span 2}.g2,.g3,.g4,.g5,.g6{grid-column:span 1}.g6{grid-column:span 2}}
+
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;counter-reset:s}
+.step{border-top:3px solid var(--ink-3);padding-top:18px;counter-increment:s}
+.step::before{content:"0" counter(s);font-family:var(--cond);font-weight:800;font-size:44px;color:var(--red);line-height:1}
+.step h3{font-size:22px;margin:8px 0 6px}
+.step p{color:var(--steel);font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+
+/* final */
+.final{text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(225,29,35,.25),transparent 60%),var(--ink-2);border-top:1px solid var(--line)}
+.final img.logo-w{width:min(340px,80%);margin:0 auto 26px;background:#fff;border-radius:14px;padding:16px 22px}
+.final .lead{margin:0 auto}
+.final .cta{justify-content:center}
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;margin-top:30px;color:var(--steel);font-size:15px}
+.info span{display:flex;align-items:center;gap:8px}
+.info svg{width:18px;height:18px;color:var(--red)}
+footer{padding:26px 0 96px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer a{color:var(--steel)}
+
+/* flotante */
+.fab{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:10px;background:var(--wa);color:#06290f;padding:14px 18px;border-radius:999px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.fab svg{width:26px;height:26px}
+@media(max-width:560px){.fab .t{display:none}.fab{padding:15px}}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.strip .track{animation:none}.dot{animation:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.42-9.44 9.42zm8.03-17.45A11.3 11.3 0 0 0 12.05.72C5.8.72.7 5.81.7 12.07c0 2 .52 3.95 1.52 5.67L.6 23.6l6-1.58a11.3 11.3 0 0 0 5.43 1.39h.01c6.26 0 11.35-5.1 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02z"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+</svg>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="General Motor's E.I.R.L. inicio"><img src="img/logo.png" alt="General Motor's E.I.R.L. · Soluciones integrales México-Perú" width="600" height="289"></a>
+    <nav class="menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#marcas">Marcas</a>
+      <a href="#auxilio">Auxilio 24 h</a>
+      <a href="#trabajos">Trabajos</a>
+      <span class="h24"><i class="dot"></i>ABIERTO 24 H</span>
+      <a class="btn btn-wa wa" href="#"><svg class="ico"><use href="#wa"/></svg><span class="t">WhatsApp</span></a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" role="img" aria-label="Tracto Freightliner en la ciudad"></div>
+  <div class="wrap">
+    <span class="badge"><i class="dot"></i> Atención 24 horas · Arequipa</span>
+    <h1>Tu camión <span>no para</span>. Nosotros tampoco.</h1>
+    <p class="lead">Mecánica general y pesada para tractos, camiones y flotas de todas las marcas: americanas, europeas y chinas. Diagnóstico, reparación de motores diésel y auxilio mecánico en ruta, de día o de noche.</p>
+    <div class="cta">
+      <a class="btn btn-wa wa" data-msg="Hola, necesito un mecánico para mi unidad." href="#"><svg class="ico"><use href="#wa"/></svg>Escríbenos ahora</a>
+      <a class="btn btn-line" href="tel:+51935414195"><svg class="ico"><use href="#phone"/></svg>Llamar 935 414 195</a>
+    </div>
+    <div class="stats">
+      <div><b>24/7</b><small>Atención y auxilio</small></div>
+      <div><b>+20</b><small>Marcas de tracto</small></div>
+      <div><b>En ruta</b><small>Vamos a tu unidad</small></div>
+      <div><b>MX · PE</b><small>Soluciones integrales</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track">
+  <span>Mecánica general</span><span>Freightliner</span><span>Volvo</span><span>Scania</span><span>International</span><span>Mercedes-Benz</span><span>Sinotruk Howo</span><span>Shacman</span><span>Kenworth</span><span>Auxilio mecánico 24 h</span>
+  <span>Mecánica general</span><span>Freightliner</span><span>Volvo</span><span>Scania</span><span>International</span><span>Mercedes-Benz</span><span>Sinotruk Howo</span><span>Shacman</span><span>Kenworth</span><span>Auxilio mecánico 24 h</span>
+</div></div>
+
+<section id="servicios">
+  <div class="wrap">
+    <span class="tag rv">Servicios</span>
+    <h2 class="rv">Todo lo que tu unidad <span>necesita</span></h2>
+    <p class="lead rv">Trabajamos con camiones, tractos, buses y vehículos livianos. Si tiene motor, lo revisamos.</p>
+    <div class="grid">
+      <article class="card rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
+        <h3>Mecánica general</h3>
+        <p>Reparaciones de todo tipo para camiones, buses, camionetas y autos.</p>
+      </article>
+      <article class="card rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="13" height="10" rx="1.5"/><path d="M8 8V5h5v3M17 11h2l2 2v3h-4M4 12H2m2 4H2M9 18v2m4-2v2"/></svg>
+        <h3>Motores diésel</h3>
+        <p>Diagnóstico, afinamiento, reparación y overhaul de motores pesados.</p>
+      </article>
+      <article class="card rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M7 13l3-3 2 2 4-4M8 21h8m-4-4v4"/></svg>
+        <h3>Diagnóstico por scanner</h3>
+        <p>Lectura de códigos y fallas electrónicas para encontrar el problema rápido.</p>
+      </article>
+      <article class="card rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.9 4.9l2.8 2.8m8.6 8.6 2.8 2.8M2 12h4m12 0h4M4.9 19.1l2.8-2.8m8.6-8.6 2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg>
+        <h3>Auxilio mecánico 24 h</h3>
+        <p>Si te quedas en la ruta, vamos hasta tu unidad a cualquier hora.</p>
+      </article>
+      <article class="card rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <h3>Mantenimiento preventivo</h3>
+        <p>Cambio de aceite, filtros y revisiones programadas para tu flota.</p>
+      </article>
+      <article class="card rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+        <h3>Frenos y suspensión</h3>
+        <p>Frenos de aire, zapatas, rodajes, muelles y amortiguadores.</p>
+      </article>
+      <article class="card rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <h3>Sistema eléctrico</h3>
+        <p>Arranque, alternador, cableado y luces de cabina y carreta.</p>
+      </article>
+      <article class="card rv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7C9 7 6 10 6 14a6 6 0 0 0 12 0c0-4-3-7-6-11.3z"/></svg>
+        <h3>Enfriamiento</h3>
+        <p>Radiador, intercooler, bomba de agua y mangueras para que no recaliente.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="brands" id="marcas">
+  <div class="wrap">
+    <span class="tag rv">Marcas</span>
+    <h2 class="rv">Atendemos <span>todas las marcas</span> de tracto</h2>
+    <p class="lead rv">Americanos, europeos o chinos: conocemos sus motores, sus sistemas y sus fallas típicas.</p>
+    <div class="bcols">
+      <div class="bcol rv"><h3>Americanas <i>USA</i></h3><div class="chips"><span>Freightliner</span><span>International</span><span>Kenworth</span><span>Peterbilt</span><span>Mack</span><span>Western Star</span></div></div>
+      <div class="bcol rv"><h3>Europeas <i>EU</i></h3><div class="chips"><span>Volvo</span><span>Scania</span><span>Mercedes-Benz</span><span>Iveco</span><span>MAN</span><span>DAF</span><span>Renault</span></div></div>
+      <div class="bcol rv"><h3>Chinas <i>CN</i></h3><div class="chips"><span>Sinotruk Howo</span><span>Shacman</span><span>FAW</span><span>JAC</span><span>Foton</span><span>Dongfeng</span><span>Sany</span></div></div>
+    </div>
+    <p class="bnote rv">Motores Detroit, Cummins, Volvo, Scania, Mercedes, Weichai y más. ¿No ves tu marca? <a class="wa" data-msg="Hola, ¿atienden tractos de la marca ...?" href="#" style="color:var(--red);font-weight:600">Pregúntanos</a>.</p>
+  </div>
+</section>
+
+<section class="spec" id="especialidad">
+  <div class="wrap split">
+    <div class="pics rv">
+      <img class="tall" src="img/cascadia-dd15.webp" alt="Freightliner Cascadia con motor Detroit DD15" loading="lazy" width="479" height="640">
+      <img src="img/motor-dd15.webp" alt="Motor diésel Detroit" loading="lazy" width="1200" height="671">
+      <img src="img/trabajo-motor.webp" alt="Revisión de motor en un tracto" loading="lazy" width="600" height="450">
+    </div>
+    <div>
+      <span class="tag rv">Especialidad</span>
+      <h2 class="rv">Tractos <span>Freightliner</span> y motores Detroit</h2>
+      <p class="lead rv">Conocemos a fondo el Freightliner Cascadia y el motor Detroit DD15, los que más ruedan en las carreteras del sur. Sabemos dónde fallan y cómo dejarlos trabajando.</p>
+      <ul class="checks rv">
+        <li>Diagnóstico electrónico del motor y la cabina</li>
+        <li>Reparación y overhaul de motor</li>
+        <li>Turbo, inyectores y sistema de combustible</li>
+        <li>Soluciones integrales con experiencia México-Perú</li>
+      </ul>
+      <a class="btn btn-red wa rv" data-msg="Hola, tengo un Freightliner / motor Detroit y necesito una revisión." href="#"><svg class="ico"><use href="#wa"/></svg>Consultar por mi unidad</a>
+    </div>
+  </div>
+</section>
+
+<section class="aux" id="auxilio">
+  <div class="wrap">
+    <div class="aux-box rv">
+      <span class="tag">Auxilio mecánico</span>
+      <h2>¿Te quedaste en la <span>ruta</span>?</h2>
+      <p class="lead">Llámanos o mándanos tu ubicación por WhatsApp. Salimos a tu unidad las 24 horas, para que vuelvas a rodar lo antes posible.</p>
+      <a class="big-phone" href="tel:+51935414195">935 414 195</a>
+      <div class="cta" style="margin-top:14px">
+        <a class="btn btn-wa wa" data-msg="Hola, necesito auxilio mecánico. Le envío mi ubicación." href="#"><svg class="ico"><use href="#wa"/></svg>Enviar mi ubicación</a>
+        <a class="btn btn-line" href="tel:+51935414195"><svg class="ico"><use href="#phone"/></svg>Llamar ahora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="trabajos" style="padding-top:0">
+  <div class="wrap">
+    <span class="tag rv">Trabajos</span>
+    <h2 class="rv">Unidades que <span>pasan por nuestras manos</span></h2>
+    <div class="gal">
+      <figure class="g1 rv"><img src="img/flota-tres.webp" alt="Tractos Freightliner" loading="lazy"><figcaption>Tractos Freightliner</figcaption></figure>
+      <figure class="g2 rv"><img src="img/trabajo-capot.webp" alt="Tracto con el capot abierto para revisión" loading="lazy"><figcaption>Revisión de motor</figcaption></figure>
+      <figure class="g3 rv"><img src="img/flota.webp" alt="Flota de tractos" loading="lazy"><figcaption>Mantenimiento de flotas</figcaption></figure>
+      <figure class="g4 rv"><img src="img/trabajo-cabina.webp" alt="Motor de tracto en reparación" loading="lazy"><figcaption>Motor en reparación</figcaption></figure>
+      <figure class="g5 rv"><img src="img/cascadia-blanco.webp" alt="Freightliner Cascadia blanco" loading="lazy"><figcaption>Cascadia</figcaption></figure>
+      <figure class="g6 rv"><img src="img/ruta-almacen.webp" alt="Tracto con carreta en almacén" loading="lazy"><figcaption>Listo para la ruta</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <span class="tag rv">Cómo trabajamos</span>
+    <h2 class="rv">Rápido y <span>sin vueltas</span></h2>
+    <div class="steps">
+      <div class="step rv"><h3>Nos escribes</h3><p>Por WhatsApp o llamada, a cualquier hora. Cuéntanos qué tiene tu unidad.</p></div>
+      <div class="step rv"><h3>Diagnóstico</h3><p>Revisamos con scanner y experiencia para encontrar la falla real.</p></div>
+      <div class="step rv"><h3>Presupuesto claro</h3><p>Te decimos qué hay que hacer y cuánto cuesta antes de empezar.</p></div>
+      <div class="step rv"><h3>De vuelta a la ruta</h3><p>Reparamos, probamos y te entregamos la unidad lista para trabajar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contacto">
+  <div class="wrap">
+    <img class="logo-w rv" src="img/logo.png" alt="General Motor's E.I.R.L." loading="lazy" width="600" height="289">
+    <h2 class="rv">Tu unidad en <span>buenas manos</span></h2>
+    <p class="lead rv">Escríbenos y te respondemos al toque. Atendemos las 24 horas en Arequipa y en ruta.</p>
+    <div class="cta rv">
+      <a class="btn btn-wa wa" href="#"><svg class="ico"><use href="#wa"/></svg>WhatsApp 935 414 195</a>
+      <a class="btn btn-line" href="tel:+51935414195"><svg class="ico"><use href="#phone"/></svg>Llamar</a>
+    </div>
+    <div class="info rv">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Abierto 24 horas, todos los días</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Arequipa, Perú · Atención en ruta</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 General Motor's E.I.R.L. · Soluciones integrales México-Perú</span>
+    <span>Web hecha por <a href="https://bmj.com.pe" target="_blank" rel="noopener">BMJ Solutions</a></span>
+  </div>
+</footer>
+
+<a class="fab wa" href="#" aria-label="Escríbenos por WhatsApp"><svg><use href="#wa"/></svg><span class="t">¿Necesitas un mecánico?</span></a>
+
+<script>
+const WA="51935414195", DEF="Hola, vi su página web y quiero consultar por un servicio para mi unidad.";
+document.querySelectorAll('.wa').forEach(a=>{a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(a.dataset.msg||DEF);a.target="_blank";a.rel="noopener"});
+const h=document.querySelector('header');addEventListener('scroll',()=>h.classList.toggle('solid',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
