@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casa Wayra · Casa vivencial en Coporaque, Valle del Colca</title>
+<meta name="description" content="Casa vivencial en Coporaque, Valle del Colca, a cuadras de la plaza. Habitaciones con textiles andinos y desayuno. Reserva directo por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#faf6f0">
+<meta property="og:title" content="Casa Wayra · Casa vivencial en Coporaque, Valle del Colca">
+<meta property="og:description" content="Casa vivencial en Coporaque, Valle del Colca, a cuadras de la plaza. Habitaciones con textiles andinos y desayuno. Reserva directo por WhatsApp.">
+<meta property="og:image" content="img/hero.webp">
+<meta property="og:locale" content="es_PE">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+:root{--bg:#faf6f0;--bg2:#f1e5d8;--ink:#2b1a14;--mute:#6d5a50;--acc:#9b2c22;--acc2:#c98a2b;--on-acc:#fff;--line:rgba(40,30,20,.12);--card:#fff;--r:14px;--head:"DM Serif Display",Georgia,serif;--body:"Nunito Sans",system-ui,sans-serif;--pad:clamp(20px,5vw,64px);--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:16px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1,h2,h3{font-family:var(--head);line-height:1.08;font-weight:400;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.6vw,50px)}
+h2 em,h1 em{font-style:italic;color:var(--acc)}
+.lead{color:var(--mute);font-size:clamp(15px,1.6vw,18px);max-width:58ch}
+section{padding:clamp(64px,9vw,120px) 0}
+.sec-head{display:grid;gap:14px;margin-bottom:clamp(32px,5vw,56px);max-width:760px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;letter-spacing:.01em;transition:transform .2s,filter .2s,background .2s;border:0;cursor:pointer;font-family:var(--body)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:active{transform:scale(.98)}
+.btn-acc{background:var(--acc);color:var(--on-acc)}
+.btn-acc:hover{filter:brightness(1.08)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--ink)}
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+.top.on{background:rgba(250,246,240,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:800;font-size:18px;letter-spacing:.02em}
+.brand img{height:44px;width:auto;border-radius:0}
+.nav{display:none;gap:28px;font-size:14px;font-weight:600}
+.nav a{opacity:.85}.nav a:hover{opacity:1;color:var(--acc)}
+.top .btn{min-height:42px;padding:0 16px;font-size:14px}
+@media(min-width:900px){.nav{display:flex}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 clamp(48px,8vw,96px);overflow:hidden;color:#fff}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,14,8,.82) 0%,rgba(20,14,8,.45) 55%,rgba(20,14,8,.1) 100%),linear-gradient(0deg,rgba(20,14,8,.55),transparent 45%)}
+.hero .eyebrow{color:#f3d9a8}
+.hero h1{font-size:clamp(40px,7.4vw,88px);max-width:14ch;margin:16px 0 18px}
+.hero .lead{color:rgba(255,255,255,.9);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.chips{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;font-size:14px;color:rgba(255,255,255,.9)}
+.chips>span{display:inline-flex;align-items:center;gap:8px}
+.chips svg{width:18px;height:18px;color:var(--acc)}
+.chips b{color:#fff}
+/* services */
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--bg2)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.04)}
+.card .emo{display:grid;place-items:center}.card .emo span{font-size:72px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.25))}
+.card .bd{padding:22px 22px 24px;display:grid;gap:8px}
+.card h3{font-size:21px}
+.card p{color:var(--mute);font-size:15px}
+.card .tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-top:22px}
+.list div{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:calc(var(--r) * .7);background:var(--card);font-weight:600;font-size:15px}
+.list svg{width:20px;height:20px;color:var(--acc);flex:none;margin-top:2px}
+/* split */
+.alt{background:var(--bg2)}
+.split{display:grid;gap:clamp(28px,5vw,64px);align-items:center}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr}}
+.split .pic{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3.4}
+.split .pic img{width:100%;height:100%;object-fit:cover}
+.why{display:grid;gap:18px;margin-top:26px}
+.why>div{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.why i{width:44px;height:44px;border-radius:12px;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-style:normal;font-weight:800;font-family:var(--head)}
+.why h3{font-size:18px;margin-bottom:2px;font-family:var(--body);font-weight:700;letter-spacing:0}
+.why p{color:var(--mute);font-size:15px}
+/* gallery */
+.gal{display:grid;gap:12px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:800px){.gal{grid-template-columns:repeat(3,1fr)}}
+.gal button{border:0;padding:0;background:none;cursor:zoom-in;border-radius:calc(var(--r) * .8);overflow:hidden;aspect-ratio:1}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal button:hover img{transform:scale(1.05)}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;place-items:center;z-index:80;padding:20px}
+.lb.on{display:grid}
+.lb img{max-height:86vh;border-radius:10px}
+.lb button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#000;font-size:24px;cursor:pointer}
+/* steps */
+.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));counter-reset:s}
+.steps div{padding:26px 22px;border-radius:var(--r);border:1px solid var(--line);background:var(--card);counter-increment:s}
+.steps div::before{content:"0" counter(s);display:block;font-family:var(--head);font-size:34px;color:var(--acc);margin-bottom:10px;font-weight:700}
+.steps h3{font-size:19px;margin-bottom:6px}
+.steps p{color:var(--mute);font-size:15px}
+/* form */
+.quote{display:grid;gap:28px}
+@media(min-width:900px){.quote{grid-template-columns:1fr 1.1fr;align-items:start}}
+form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);padding:clamp(20px,4vw,34px);border-radius:var(--r)}
+label{display:grid;gap:6px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--mute)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+/* location */
+.loc{display:grid;gap:22px}
+@media(min-width:900px){.loc{grid-template-columns:1fr 1.3fr}}
+.info{display:grid;gap:16px}
+.info div{display:flex;gap:12px}
+.info svg{width:22px;height:22px;color:var(--acc);flex:none;margin-top:2px}
+.info b{display:block}
+.info span{color:var(--mute)}
+.map{border-radius:var(--r);overflow:hidden;min-height:320px;border:1px solid var(--line);background:var(--bg2)}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block;}
+/* footer */
+footer{padding:48px 0 110px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .wrap{display:grid;gap:22px}
+@media(min-width:800px){footer .wrap{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{color:var(--ink);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px;font-family:var(--body)}
+footer a:hover{color:var(--acc)}
+.legal{grid-column:1/-1;padding-top:18px;border-top:1px solid var(--line);font-size:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.soc{display:flex;gap:10px;margin-top:10px}
+.soc a{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.soc svg{width:18px;height:18px}
+/* floating wa */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px;background:#9b2c22;color:#fff;padding:12px 18px 12px 14px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.28);font-weight:700;font-size:14px}
+.fab svg{width:26px;height:26px}
+.fab .dot{width:9px;height:9px;border-radius:50%;background:#25d366;box-shadow:0 0 0 4px rgba(37,211,102,.25)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+@media(max-width:640px){.brand small{display:none}}.top:not(.on){color:#fff}.hero h1 em{color:#f5c47a}.hero .chips svg{color:#f5c47a}h2 em{color:#9b2c22}
+</style>
+</head>
+<body>
+<header class="top" id="top"><div class="wrap">
+<a class="brand" href="#inicio" aria-label="Casa Wayra, inicio"><span style="font-family:var(--head,inherit);font-weight:700;font-size:22px;letter-spacing:.01em;white-space:nowrap">Casa Wayra</span></a>
+<nav class="nav"><a href="#servicios">Habitaciones</a><a href="#nosotros">La casa</a><a href="#galeria">Fotos</a><a href="#ubicacion">Ubicación</a></nav>
+<a class="btn btn-acc" href="https://wa.me/51999000333?text=Hola%20Casa%20Wayra%2C%20quiero%20consultar%20disponibilidad." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg><span>Reservar</span></a>
+</div></header>
+
+<section class="hero" id="inicio">
+<div class="hero-bg"><img src="img/hero.webp" srcset="img/hero-sm.webp 600w, img/hero.webp 1200w" sizes="100vw" alt="Casa Wayra, casa de piedra con jardín en Coporaque" decoding="async"></div>
+<div class="wrap">
+<span class="eyebrow">Casa vivencial · Coporaque · Colca</span>
+<h1>Vive el Colca <em>como en casa</em></h1>
+<p class="lead">Una casa de piedra con jardín, a cuadras de la plaza de Coporaque. Habitaciones con textiles de la zona, desayuno y la atención de una familia del valle.</p>
+<div class="hero-cta"><a class="btn btn-acc" href="https://wa.me/51999000333?text=Hola%20Casa%20Wayra%2C%20quiero%20consultar%20disponibilidad." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>Consultar disponibilidad</a><a class="btn btn-ghost" href="#servicios">Ver habitaciones</a></div>
+<div class="chips"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>5.0</b> en Google</span></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Desayuno</b> incluido</span></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Coporaque, Valle del Colca</span></span></div>
+</div>
+</section>
+
+<section id="servicios"><div class="wrap">
+<div class="sec-head rv"><span class="eyebrow">Habitaciones</span><h2>Color y <em>abrigo andino</em></h2><p class="lead">Habitaciones dobles y triples con mantas y cojines tejidos.</p></div>
+<div class="grid"><article class="card rv"><div class="ph"><img src="img/hab1.webp" srcset="img/hab1-sm.webp 600w, img/hab1.webp 1200w" sizes="(max-width:800px) 100vw, 50vw" alt="Habitación triple" loading="lazy" decoding="async"></div><div class="bd"><span class="tag">Triple</span><h3>Habitación triple</h3><p>Tres camas, ideal para amigos o familia.</p></div></article><article class="card rv"><div class="ph"><img src="img/hab2.webp" srcset="img/hab2-sm.webp 600w, img/hab2.webp 1200w" sizes="(max-width:800px) 100vw, 50vw" alt="Habitación familiar" loading="lazy" decoding="async"></div><div class="bd"><span class="tag">Familiar</span><h3>Habitación familiar</h3><p>Espacio amplio con sala y alfombras tejidas.</p></div></article><article class="card rv"><div class="ph"><img src="img/ventana.webp" srcset="img/ventana-sm.webp 600w, img/ventana.webp 1200w" sizes="(max-width:800px) 100vw, 50vw" alt="Casa de piedra" loading="lazy" decoding="async"></div><div class="bd"><span class="tag">La casa</span><h3>Casa de piedra</h3><p>Construcción tradicional del valle, con jardín.</p></div></article><article class="card rv"><div class="ph emo" style="background:linear-gradient(135deg,#9b2c22,#c98a2b)"><span>☕</span></div><div class="bd"><span class="tag">Incluido</span><h3>Desayuno</h3><p>Desayuno casero para empezar el día.</p></div></article></div><div class="list"><div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Desayuno incluido</div><div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Jardín</div><div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>A cuadras de la plaza</div><div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Atención familiar</div></div>
+</div></section>
+
+<section class="alt" id="nosotros"><div class="wrap split">
+<div class="pic rv"><img src="img/ventana.webp" srcset="img/ventana-sm.webp 600w, img/ventana.webp 1200w" sizes="(max-width:800px) 100vw, 50vw" alt="Fachada de piedra de Casa Wayra" loading="lazy" decoding="async"></div>
+<div><div class="sec-head rv" style="margin-bottom:0"><span class="eyebrow">La casa</span><h2>Una experiencia <em>vivencial</em></h2><p class="lead">Quédate con una familia de Coporaque y conoce el día a día del Valle del Colca.</p></div><div class="why"><div class="rv"><i>1</i><div><h3>Trato de familia</h3><p>Te recibimos como en casa.</p></div></div><div class="rv"><i>2</i><div><h3>Arquitectura local</h3><p>Muros de piedra y puertas de madera.</p></div></div><div class="rv"><i>3</i><div><h3>Cerca de la plaza</h3><p>Camina por el pueblo y sus alrededores.</p></div></div><div class="rv"><i>4</i><div><h3>Reserva directa</h3><p>Escríbenos por WhatsApp y coordina sin intermediarios.</p></div></div></div></div>
+</div></section>
+
+<section id="galeria"><div class="wrap"><div class="sec-head rv"><span class="eyebrow">Galería</span><h2>Así es <em>Wayra</em></h2></div><div class="gal"><button class="rv" data-full="img/hero.webp" aria-label="Ver foto"><img src="img/hero.webp" srcset="img/hero-sm.webp 600w, img/hero.webp 1200w" sizes="(max-width:800px) 50vw, 33vw" alt="Casa Wayra" loading="lazy" decoding="async"></button><button class="rv" data-full="img/hab1.webp" aria-label="Ver foto"><img src="img/hab1.webp" srcset="img/hab1-sm.webp 600w, img/hab1.webp 1200w" sizes="(max-width:800px) 50vw, 33vw" alt="Casa Wayra" loading="lazy" decoding="async"></button><button class="rv" data-full="img/ventana.webp" aria-label="Ver foto"><img src="img/ventana.webp" srcset="img/ventana-sm.webp 600w, img/ventana.webp 1200w" sizes="(max-width:800px) 50vw, 33vw" alt="Casa Wayra" loading="lazy" decoding="async"></button></div></div></section>
+
+<section class="alt"><div class="wrap">
+<div class="sec-head rv"><span class="eyebrow">Cómo reservar</span><h2>Reserva directo en <em>3 pasos</em></h2></div>
+<div class="steps"><div class="rv"><h3>Elige tus fechas</h3><p>Dinos cuándo llegas y cuántos son.</p></div><div class="rv"><h3>Escríbenos</h3><p>Te confirmamos disponibilidad y precio por WhatsApp.</p></div><div class="rv"><h3>Llega al Colca</h3><p>Te esperamos con todo listo.</p></div></div>
+</div></section>
+
+<section id="contacto"><div class="wrap quote">
+<div class="sec-head rv"><span class="eyebrow">Reservas</span><h2>Consulta <em>disponibilidad</em></h2><p class="lead">Completa los datos y te llevamos a WhatsApp con el mensaje listo. Reserva directa, sin intermediarios.</p>
+<a class="btn btn-ghost" style="justify-self:start;margin-top:8px" href="https://wa.me/51999000333?text=Hola%20Casa%20Wayra%2C%20quiero%20consultar%20disponibilidad." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>999 000 333</a></div>
+<form id="q" class="rv">
+<label>Tu nombre<input name="n" required autocomplete="name" placeholder="Ej. Carla"></label>
+<label>Habitación<select name="s"><option>Matrimonial</option><option>Doble</option><option>Triple</option><option>Familiar</option><option>No sé, recomiéndenme</option></select></label>
+<label>Fechas<input name="x" placeholder="Ej. llegada 20 dic, salida 22 dic, 2 personas"></label>
+<label>Cuéntanos un poco más<textarea name="m" placeholder="Ej. llegamos en bus desde Arequipa"></textarea></label>
+<button class="btn btn-acc" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>Enviar por WhatsApp</button>
+</form>
+</div></section>
+
+<section class="alt" id="ubicacion"><div class="wrap loc">
+<div class="info rv"><div class="sec-head" style="margin-bottom:6px"><span class="eyebrow">Ubicación</span><h2>Estamos en <em>Coporaque</em></h2></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><p><b>Casa Wayra</b><span>A cuadras de la plaza de Armas, Coporaque, Valle del Colca, Arequipa</span></p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>Horario</b><span>Escríbenos para coordinar tu llegada.</span></p></div>
+<div><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg><p><b>WhatsApp</b><span><a href="https://wa.me/51999000333?text=Hola%20Casa%20Wayra%2C%20quiero%20consultar%20disponibilidad." target="_blank" rel="noopener">999 000 333</a></span></p></div>
+<a class="btn btn-acc" style="justify-self:start" href="https://www.google.com/maps/search/?api=1&query=Coporaque%2C%20Arequipa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Cómo llegar</a></div>
+<div class="map rv"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Coporaque%2C%20Arequipa&z=16&output=embed"></iframe></div>
+</div></section>
+
+<footer><div class="wrap">
+<div><a class="brand" href="#inicio" aria-label="Casa Wayra, inicio"><span style="font-family:var(--head,inherit);font-weight:700;font-size:22px;letter-spacing:.01em;white-space:nowrap">Casa Wayra</span></a><p style="margin-top:12px;max-width:40ch">Casa vivencial en Coporaque, Valle del Colca, Arequipa.</p><div class="soc"></div></div>
+<div><h4>Contacto</h4><p><a href="https://wa.me/51999000333?text=Hola%20Casa%20Wayra%2C%20quiero%20consultar%20disponibilidad." target="_blank" rel="noopener">WhatsApp 999 000 333</a></p><p>A cuadras de la plaza de Armas, Coporaque, Valle del Colca, Arequipa</p></div>
+<div><h4>Secciones</h4><p><a href="#servicios">Habitaciones</a></p><p><a href="#nosotros">La casa</a></p><p><a href="#galeria">Fotos</a></p><p><a href="#ubicacion">Ubicación</a></p></div>
+<div class="legal"><span>© <span id="y"></span> Casa Wayra · Arequipa, Perú</span><span>Diseño web: BMJ</span></div>
+</div></footer>
+
+<a class="fab" href="https://wa.me/51999000333?text=Hola%20Casa%20Wayra%2C%20quiero%20consultar%20disponibilidad." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg><span>Reservar</span><span class="dot"></span></a>
+<div class="lb" id="lb"><button aria-label="Cerrar">×</button><img alt=""></div>
+<script>
+(()=>{const t=document.getElementById('top');const f=()=>t.classList.toggle('on',scrollY>40);f();addEventListener('scroll',f,{passive:true});
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const lb=document.getElementById('lb'),li=lb.querySelector('img');document.querySelectorAll('[data-full]').forEach(b=>b.onclick=()=>{li.src=b.dataset.full;lb.classList.add('on')});lb.onclick=e=>{if(e.target!==li)lb.classList.remove('on')};
+document.getElementById('q').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);let m="Hola Casa Wayra, quiero consultar disponibilidad."+'\n\n*Nombre:* '+d.get('n')+'\n*Habitación:* '+d.get('s');if(d.get('x'))m+='\n*Fechas:* '+d.get('x');if(d.get('m'))m+='\n*Detalle:* '+d.get('m');open('https://wa.me/51999000333?text='+encodeURIComponent(m),'_blank')};})();
+</script>
+</body>
+</html>

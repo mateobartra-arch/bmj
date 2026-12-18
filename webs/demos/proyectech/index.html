@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nova · Cocinas y muebles a medida en Arequipa</title>
+<meta name="description" content="Cocinas Nova: cocinas, closets y centros de TV a medida en Arequipa. Cuarzo, melamina RH e iluminación LED. Diseño, fabricación e instalación con garantía.">
+<meta name="theme-color" content="#0b0b0b">
+<meta property="og:title" content="Nova · Cocinas y muebles a medida en Arequipa">
+<meta property="og:description" content="Diseñamos, fabricamos e instalamos tu cocina, closet o centro de TV. Cotiza por WhatsApp.">
+<meta property="og:image" content="img/hero-cocina-isla.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/cocina-isla-cuarzo.webp" media="(max-width: 800px)">
+<link rel="preload" as="image" href="img/hero-cocina-isla.webp" media="(min-width: 801px)">
+<style>
+:root{
+  --ink:#0b0b0b; --ink-2:#141412; --ink-3:#1d1c19;
+  --bone:#f3efe8; --stone:#b9b3a8; --mute:#8a857c;
+  --led:#e8b463; --walnut:#8a5a3b; --line:rgba(243,239,232,.12);
+  --wa:#25d366;
+  --r:14px;
+  --pad:clamp(20px,5vw,64px);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Montserrat",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--bone);font-family:var(--sans);font-weight:400;line-height:1.6;font-size:16px;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--led);font-weight:500}
+h1,h2,h3{font-weight:300;letter-spacing:.01em;line-height:1.12}
+h2{font-size:clamp(30px,5vw,52px)}
+h2 em,h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--led);letter-spacing:0}
+.lead{color:var(--stone);font-size:clamp(15px,1.6vw,18px);max-width:56ch}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-size:14px;font-weight:500;letter-spacing:.04em;transition:transform .2s,background .2s,border-color .2s}
+.btn:active{transform:scale(.98)}
+.btn-led{background:var(--bone);color:var(--ink)}
+.btn-led:hover{background:#fff}
+.btn-ghost{border:1px solid var(--line);color:var(--bone);background:rgba(11,11,11,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:rgba(243,239,232,.4)}
+.wa-ico{width:18px;height:18px;flex:none}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(11,11,11,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:30px;height:auto}
+.brand b{font-weight:300;letter-spacing:.28em;font-size:15px;display:block}
+.brand small{display:block;font-size:8.5px;letter-spacing:.42em;color:var(--stone);margin-top:2px}
+.nav-links{display:none;gap:34px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--stone)}
+.nav-links a:hover{color:var(--bone)}
+.nav .btn{padding:10px 16px;font-size:12.5px}
+@media(min-width:900px){.nav-links{display:flex}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero picture img{object-position:62% 50%;animation:kb 18s ease-out both}
+@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(180deg,rgba(11,11,11,.55) 0%,rgba(11,11,11,0) 22%,rgba(11,11,11,.1) 45%,rgba(11,11,11,.92) 82%,var(--ink) 100%),
+  linear-gradient(90deg,rgba(11,11,11,.78) 0%,rgba(11,11,11,.35) 45%,rgba(11,11,11,0) 70%)}
+@media(max-width:800px){
+  .hero picture,.hero picture img{height:60svh;bottom:auto}
+  .hero picture img{object-position:50% 30%}
+  .hero::after{background:linear-gradient(180deg,rgba(11,11,11,.5) 0%,rgba(11,11,11,0) 18%,rgba(11,11,11,0) 34%,rgba(11,11,11,.8) 50%,var(--ink) 60%)}
+}
+.hero .wrap{padding-bottom:clamp(36px,8vh,90px);width:100%}
+.hero h1{font-size:clamp(36px,5.4vw,70px);max-width:15ch;margin:18px 0 18px}
+.hero .lead{margin-bottom:30px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line);max-width:640px}
+.stats div{padding:16px 0 0}
+.stats strong{display:block;font-weight:300;font-size:clamp(22px,3.4vw,32px);letter-spacing:.02em}
+.stats span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+
+/* section base */
+section{padding:clamp(72px,11vw,140px) 0}
+.sec-head{display:grid;gap:18px;margin-bottom:clamp(36px,5vw,60px)}
+@media(min-width:900px){.sec-head.split{grid-template-columns:1.1fr 1fr;align-items:end}}
+
+/* services */
+.services{display:grid;gap:18px}
+@media(min-width:760px){.services{grid-template-columns:repeat(3,1fr)}}
+.svc{position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink-2);display:flex;flex-direction:column}
+.svc figure{aspect-ratio:4/5;overflow:hidden}
+.svc figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.svc:hover figure img{transform:scale(1.04)}
+.svc .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.svc h3{font-size:24px}
+.svc p{color:var(--stone);font-size:14.5px}
+.price{display:flex;align-items:baseline;gap:8px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.price small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.price b{font-weight:400;font-size:22px;color:var(--led)}
+.price i{font-style:normal;font-size:12.5px;color:var(--mute)}
+.svc .go{font-size:13px;color:var(--bone);display:inline-flex;gap:8px;align-items:center;margin-top:6px}
+.svc .go:hover{color:var(--led)}
+
+/* gallery */
+.gallery{columns:2;column-gap:12px}
+@media(min-width:900px){.gallery{columns:3;column-gap:16px}}
+.gallery button{all:unset;cursor:zoom-in;display:block;break-inside:avoid;margin-bottom:12px;border-radius:10px;overflow:hidden;position:relative;width:100%}
+@media(min-width:900px){.gallery button{margin-bottom:16px}}
+.gallery img{width:100%;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .4s}
+.gallery button:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;font-size:12px;letter-spacing:.08em;background:linear-gradient(transparent,rgba(11,11,11,.8));opacity:.95}
+.gallery button:focus-visible{outline:2px solid var(--led);outline-offset:3px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(5,5,5,.95);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb img{max-height:86vh;max-width:min(1100px,100%);border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb p{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--stone);font-size:13px;letter-spacing:.08em}
+.lb .x,.lb .nav-b{position:absolute;background:rgba(243,239,232,.08);border:1px solid var(--line);color:var(--bone);width:46px;height:46px;border-radius:50%;font-size:20px;cursor:pointer;display:grid;place-items:center}
+.lb .x{top:18px;right:18px}
+.lb .prev{left:14px;top:50%;transform:translateY(-50%)}
+.lb .next{right:14px;top:50%;transform:translateY(-50%)}
+
+/* feature band */
+.band{position:relative;border-radius:var(--r);overflow:hidden;min-height:520px;display:flex;align-items:flex-end;isolation:isolate}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,11,0) 25%,rgba(11,11,11,.92) 70%)}
+@media(max-width:760px){.band img{object-position:50% 0;height:62%}.band{min-height:560px;background:var(--ink-2)}.band::after{background:linear-gradient(180deg,rgba(11,11,11,0) 30%,var(--ink-2) 62%)}}
+.band .in{padding:clamp(24px,4vw,48px);max-width:640px}
+.band h2{margin:14px 0 12px}
+
+.mats{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:18px}
+@media(min-width:760px){.mats{grid-template-columns:repeat(4,1fr)}}
+.mat{background:var(--ink);padding:26px 22px}
+.mat svg{width:26px;height:26px;stroke:var(--led);fill:none;stroke-width:1.3;margin-bottom:16px}
+.mat h3{font-size:17px;font-weight:500;margin-bottom:6px}
+.mat p{font-size:14px;color:var(--stone)}
+
+/* process */
+.steps{display:grid;gap:14px;counter-reset:s}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{padding:26px 22px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,var(--ink-2),var(--ink))}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-style:italic;font-size:34px;color:var(--led);display:block;margin-bottom:10px}
+.step h3{font-size:18px;font-weight:500;margin-bottom:6px}
+.step p{font-size:14px;color:var(--stone)}
+
+/* quote form */
+.quote{display:grid;gap:28px;align-items:start}
+@media(min-width:900px){.quote{grid-template-columns:1fr 1.05fr;gap:56px}}
+.qimg{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.qimg img{width:100%;height:100%;object-fit:cover}
+form{display:grid;gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{padding:11px 16px;border:1px solid var(--line);border-radius:999px;font-size:13.5px;cursor:pointer;color:var(--stone);transition:all .2s}
+.chips input:checked+label{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.chips input:focus-visible+label{outline:2px solid var(--led);outline-offset:2px}
+.field label{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;background:var(--ink-2);border:1px solid var(--line);border-radius:10px;color:var(--bone);font:inherit;font-size:15px;padding:14px 14px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--led)}
+.row2{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+.note{font-size:12.5px;color:var(--mute)}
+form .btn{justify-content:center;width:100%;padding:17px}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:56px 0 110px;color:var(--stone);font-size:14px}
+.foot{display:grid;gap:28px}
+@media(min-width:800px){.foot{grid-template-columns:1.4fr 1fr 1fr}}
+.foot h4{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);font-weight:500;margin-bottom:12px}
+.foot a:hover{color:var(--bone)}
+.credit{margin-top:40px;font-size:12px;color:var(--mute)}
+
+/* floating whatsapp: dark, discreet */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;padding:12px 18px 12px 14px;border-radius:999px;background:rgba(20,20,18,.92);border:1px solid rgba(243,239,232,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 12px 30px rgba(0,0,0,.45);font-size:13.5px;font-weight:500}
+.fab .dot{width:34px;height:34px;border-radius:50%;background:var(--wa);display:grid;place-items:center}
+.fab .dot svg{width:19px;height:19px;fill:#fff}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero picture img{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Cocinas Nova, inicio"><span style="font-family:var(--head,inherit);font-weight:700;font-size:22px;letter-spacing:.01em;white-space:nowrap">Cocinas Nova</span></a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#cotiza">Cotiza</a>
+    </nav>
+    <a class="btn btn-ghost wa-link" href="#" data-msg="Hola Nova, quiero cotizar un mueble a medida.">
+      <svg class="wa-ico" viewBox="0 0 24 24" fill="#25d366" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3z"/></svg>
+      Cotizar
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <picture>
+    <source media="(max-width: 800px)" srcset="img/cocina-isla-cuarzo.webp">
+    <img src="img/hero-cocina-isla.webp" alt="Cocina con isla de cuarzo negro, frente de listones iluminado y vitrinas con luz LED, entregada por Nova en Arequipa" width="1600" height="1000" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <p class="eyebrow">Arequipa · Diseño, fabricación e instalación</p>
+    <h1>Cocinas y muebles a medida que <em>se sienten de lujo.</em></h1>
+    <p class="lead">Diseñamos tu cocina, closet o centro de TV pensando en cómo vives. Cuarzo, melamina RH e iluminación LED, fabricado en nuestro taller e instalado con garantía.</p>
+    <div class="cta-row">
+      <a class="btn btn-led wa-link" href="#" data-msg="Hola Nova, vi su página y quiero cotizar.">
+        <svg class="wa-ico" viewBox="0 0 24 24" fill="#128c4b" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3z"/></svg>
+        Cotiza gratis por WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#proyectos">Ver proyectos entregados</a>
+    </div>
+    <div class="stats">
+      <div><strong>81.9K</strong><span>seguidores</span></div>
+      <div><strong>+465K</strong><span>me gusta</span></div>
+      <div><strong>AQP</strong><span>y Moquegua</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="sec-head split rv">
+      <div>
+        <p class="eyebrow">Lo que hacemos</p>
+        <h2>Todo a medida, <em>nada de catálogo.</em></h2>
+      </div>
+      <p class="lead">Cada mueble se diseña para tu espacio y tu presupuesto. Te mostramos precios reales de proyectos que ya entregamos para que sepas desde dónde partimos.</p>
+    </div>
+    <div class="services">
+      <article class="svc rv">
+        <figure><img src="img/cocina-isla-cuarzo-sm.webp" srcset="img/cocina-isla-cuarzo-sm.webp 500w, img/cocina-isla-cuarzo.webp 1000w" sizes="(min-width:760px) 33vw, 100vw" alt="Cocina con isla de cuarzo y frente de listones" width="1000" height="1250" loading="lazy"></figure>
+        <div class="body">
+          <h3>Cocinas</h3>
+          <p>Muebles altos y bajos, islas y desayunadores. Mesadas de cuarzo de 20 mm, melamina RH resistente a la humedad y luz LED bajo los muebles.</p>
+          <div class="price"><small>Proyectos desde</small><b>S/ 1,500</b></div>
+          <a class="go wa-link" href="#" data-msg="Hola Nova, quiero cotizar una cocina.">Cotizar mi cocina →</a>
+        </div>
+      </article>
+      <article class="svc rv">
+        <figure><img src="img/closet-tocador-sm.webp" srcset="img/closet-tocador-sm.webp 500w, img/closet-tocador.webp 1000w" sizes="(min-width:760px) 33vw, 100vw" alt="Closet empotrado con tocador y espejo circular iluminado" width="1000" height="1250" loading="lazy"></figure>
+        <div class="body">
+          <h3>Closets y dormitorios</h3>
+          <p>Closets de piso a techo, tocadores con espejo iluminado, cabeceras de listones y veladores flotantes que aprovechan cada centímetro.</p>
+          <div class="price"><small>Closets desde</small><b>S/ 1,300</b></div>
+          <a class="go wa-link" href="#" data-msg="Hola Nova, quiero cotizar un closet.">Cotizar mi closet →</a>
+        </div>
+      </article>
+      <article class="svc rv">
+        <figure><img src="img/centro-tv-marmol-sm.webp" srcset="img/centro-tv-marmol-sm.webp 500w, img/centro-tv-marmol.webp 1000w" sizes="(min-width:760px) 33vw, 100vw" alt="Centro de TV flotante con panel efecto mármol y luz cálida" width="1000" height="1250" loading="lazy"></figure>
+        <div class="body">
+          <h3>Centros de TV</h3>
+          <p>Muebles flotantes con paneles efecto mármol o piedra, vitrinas con vidrio y luz indirecta para que tu sala cambie por completo.</p>
+          <div class="price"><small>Desde</small><b>S/ 480</b><i>por m²</i></div>
+          <a class="go wa-link" href="#" data-msg="Hola Nova, quiero cotizar un centro de TV.">Cotizar mi centro de TV →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head split rv">
+      <div>
+        <p class="eyebrow">Proyectos entregados</p>
+        <h2>Hechos en Arequipa, <em>para casas reales.</em></h2>
+      </div>
+      <p class="lead">Una muestra de lo que entregamos este año. Toca una foto para verla en grande.</p>
+    </div>
+    <div class="gallery" id="gallery">
+      <button data-full="img/cocina-luminarias.webp"><img src="img/cocina-luminarias-sm.webp" alt="Cocina con cielo raso de listones iluminado y lámparas colgantes" width="600" height="450" loading="lazy"><figcaption>Cocina con cielo raso iluminado</figcaption></button>
+      <button data-full="img/detalle-vitrina-led.webp"><img src="img/detalle-vitrina-led-sm.webp" alt="Vitrina con repisas iluminadas con LED" width="500" height="625" loading="lazy"><figcaption>Vitrina con LED en cada repisa</figcaption></button>
+      <button data-full="img/cocina-nogal-verde.webp"><img src="img/cocina-nogal-verde-sm.webp" alt="Cocina en L con muebles altos color nogal y bajos verde salvia" width="600" height="450" loading="lazy"><figcaption>Nogal y verde salvia</figcaption></button>
+      <button data-full="img/centro-tv-piedra.webp"><img src="img/centro-tv-piedra-sm.webp" alt="Centro de TV flotante con muro de piedra y vitrina iluminada" width="600" height="450" loading="lazy"><figcaption>Centro de TV con piedra y vitrina</figcaption></button>
+      <button data-full="img/dormitorio-completo.webp"><img src="img/dormitorio-completo-sm.webp" alt="Dormitorio con muebles altos, cabecera de listones y closet con espejo" width="600" height="450" loading="lazy"><figcaption>Dormitorio completo a medida</figcaption></button>
+      <button data-full="img/detalle-nogal-led.webp"><img src="img/detalle-nogal-led-sm.webp" alt="Detalle de muebles altos nogal con tira LED y salpicadero efecto mármol" width="600" height="450" loading="lazy"><figcaption>Detalle: LED bajo muebles altos</figcaption></button>
+      <button data-full="img/cocina-isla-cuarzo.webp"><img src="img/cocina-isla-cuarzo-sm.webp" alt="Isla de cuarzo con frente de listones" width="500" height="625" loading="lazy"><figcaption>Isla de cuarzo de 20 mm</figcaption></button>
+      <button data-full="img/closet-tocador.webp"><img src="img/closet-tocador-sm.webp" alt="Closet con tocador y espejo iluminado" width="500" height="625" loading="lazy"><figcaption>Closet con tocador iluminado</figcaption></button>
+      <button data-full="img/centro-tv-marmol.webp"><img src="img/centro-tv-marmol-sm.webp" alt="Centro de TV con panel efecto mármol" width="500" height="625" loading="lazy"><figcaption>Panel efecto mármol</figcaption></button>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="band rv">
+      <img src="img/detalle-nogal-led.webp" alt="" width="1200" height="900" loading="lazy">
+      <div class="in">
+        <p class="eyebrow">Por qué Nova</p>
+        <h2>La diferencia está <em>en los detalles.</em></h2>
+        <p class="lead">No es solo cómo se ve el primer día. Usamos materiales pensados para durar en una cocina de verdad, con vapor, agua y uso diario.</p>
+      </div>
+    </div>
+    <div class="mats">
+      <div class="mat rv">
+        <svg viewBox="0 0 24 24"><path d="M3 9h18v3H3zM5 12v8M19 12v8"/></svg>
+        <h3>Cuarzo de 20 mm</h3><p>Mesadas resistentes a manchas y rayones, con el acabado que elijas.</p>
+      </div>
+      <div class="mat rv">
+        <svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 10a6 6 0 0 1-12 0c0-3 3-6 6-10z"/></svg>
+        <h3>Melamina RH</h3><p>Tableros resistentes a la humedad, ideales para cocina y baño.</p>
+      </div>
+      <div class="mat rv">
+        <svg viewBox="0 0 24 24"><path d="M3 7h18M6 7v2M18 7v2M8 13l-1 3M12 13v4M16 13l1 3"/></svg>
+        <h3>Luz LED integrada</h3><p>Tiras cálidas bajo muebles, en vitrinas y repisas. Iluminan y dan ambiente.</p>
+      </div>
+      <div class="mat rv">
+        <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Garantía</h3><p>Diseñamos, fabricamos e instalamos nosotros. Si algo falla, respondemos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proceso" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Cómo trabajamos</p>
+      <h2>De la idea a tu casa <em>en 4 pasos.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h3>Escríbenos</h3><p>Mándanos por WhatsApp fotos y medidas aproximadas de tu espacio, o una idea que te guste.</p></div>
+      <div class="step rv"><h3>Diseño y presupuesto</h3><p>Te proponemos el diseño, colores y materiales, con un presupuesto claro y sin sorpresas.</p></div>
+      <div class="step rv"><h3>Fabricación</h3><p>Fabricamos cada pieza a medida en nuestro taller y te vamos mostrando el avance.</p></div>
+      <div class="step rv"><h3>Instalación y entrega</h3><p>Instalamos, probamos la iluminación y te entregamos tu espacio listo para usar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cotiza" style="padding-top:0">
+  <div class="wrap quote">
+    <div class="qimg rv"><img src="img/cocina-nogal-verde.webp" alt="Cocina con muebles nogal y verde salvia entregada en Arequipa" width="1200" height="900" loading="lazy" style="object-position:40% 50%"></div>
+    <div class="rv">
+      <p class="eyebrow">Cotiza en 1 minuto</p>
+      <h2 style="margin:14px 0 14px">Cuéntanos qué <em>necesitas.</em></h2>
+      <p class="lead" style="margin-bottom:26px">Arma tu pedido aquí y se abre WhatsApp con el mensaje listo. Te respondemos con una cotización.</p>
+      <form id="qform" novalidate>
+        <div class="field">
+          <label>¿Qué quieres hacer?</label>
+          <div class="chips">
+            <input type="radio" name="tipo" id="t1" value="una cocina" checked><label for="t1">Cocina</label>
+            <input type="radio" name="tipo" id="t2" value="un closet"><label for="t2">Closet</label>
+            <input type="radio" name="tipo" id="t3" value="un centro de TV"><label for="t3">Centro de TV</label>
+            <input type="radio" name="tipo" id="t4" value="otro mueble a medida"><label for="t4">Otro</label>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="med">Medida aprox.</label><input id="med" placeholder="Ej: 3 metros" inputmode="text"></div>
+          <div class="field"><label for="dist">Distrito</label><input id="dist" placeholder="Ej: Cayma"></div>
+        </div>
+        <div class="field"><label for="nom">Tu nombre</label><input id="nom" placeholder="Opcional" autocomplete="given-name"></div>
+        <div class="field"><label for="det">Detalles</label><textarea id="det" rows="3" placeholder="Colores, si quieres isla, mesada de cuarzo, luz LED..."></textarea></div>
+        <button class="btn btn-led" type="submit">
+          <svg class="wa-ico" viewBox="0 0 24 24" fill="#128c4b" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3z"/></svg>
+          Enviar por WhatsApp
+        </button>
+        <p class="note">Tip: después de enviar, adjunta fotos de tu espacio en el mismo chat.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Cocinas Nova, inicio"><span style="font-family:var(--head,inherit);font-weight:700;font-size:22px;letter-spacing:.01em;white-space:nowrap">Cocinas Nova</span></a>
+        <p style="margin-top:16px;max-width:36ch">Cocinas, closets y centros de TV a medida. Diseño, fabricación e instalación en Arequipa.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p><a class="wa-link" href="#" data-msg="Hola Nova, quiero cotizar.">WhatsApp 999 000 333</a></p>
+        <p>Arequipa, Perú</p>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <p><a href="#" target="_blank" rel="noopener">TikTok @cocinasnova</a></p>
+      </div>
+    </div>
+    <p class="credit">© <span id="yr"></span> Cocinas Nova · Web por BMJ</p>
+  </div>
+</footer>
+
+<a class="fab wa-link" href="#" data-msg="Hola Nova, quiero cotizar un mueble a medida." aria-label="Escribir por WhatsApp">
+  <span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3z"/></svg></span>
+  Cotizar
+</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="x" aria-label="Cerrar">×</button>
+  <button class="nav-b prev" aria-label="Anterior">‹</button>
+  <img alt="">
+  <button class="nav-b next" aria-label="Siguiente">›</button>
+  <p></p>
+</div>
+
+<script>
+const WA = "51999000333";
+const wa = m => "https://wa.me/" + WA + "?text=" + encodeURIComponent(m);
+document.querySelectorAll(".wa-link").forEach(a => { a.href = wa(a.dataset.msg || "Hola Nova"); a.target = "_blank"; a.rel = "noopener"; });
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+// header solid on scroll
+const hd = document.getElementById("top");
+const onS = () => hd.classList.toggle("solid", scrollY > 40);
+addEventListener("scroll", onS, {passive:true}); onS();
+
+// reveal
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+// quote form -> WhatsApp
+document.getElementById("qform").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const tipo = document.querySelector('input[name="tipo"]:checked').value;
+  let m = "Hola Nova" + (v("nom") ? ", soy " + v("nom") : "") + ". Quiero cotizar " + tipo + ".";
+  if (v("med")) m += "\nMedida aprox.: " + v("med");
+  if (v("dist")) m += "\nDistrito: " + v("dist");
+  if (v("det")) m += "\nDetalles: " + v("det");
+  window.open(wa(m), "_blank", "noopener");
+});
+
+// lightbox
+const btns = [...document.querySelectorAll("#gallery button")];
+const lb = document.getElementById("lb"), lbi = lb.querySelector("img"), lbp = lb.querySelector("p");
+let cur = 0;
+const show = i => { cur = (i + btns.length) % btns.length; const b = btns[cur]; lbi.src = b.dataset.full; lbi.alt = b.querySelector("img").alt; lbp.textContent = b.querySelector("figcaption").textContent; };
+btns.forEach((b,i) => b.addEventListener("click", () => { show(i); lb.classList.add("open"); document.body.style.overflow = "hidden"; lb.querySelector(".x").focus(); }));
+const close = () => { lb.classList.remove("open"); document.body.style.overflow = ""; btns[cur].focus(); };
+lb.querySelector(".x").onclick = close;
+lb.querySelector(".prev").onclick = () => show(cur - 1);
+lb.querySelector(".next").onclick = () => show(cur + 1);
+lb.addEventListener("click", e => { if (e.target === lb) close(); });
+addEventListener("keydown", e => { if (!lb.classList.contains("open")) return; if (e.key === "Escape") close(); if (e.key === "ArrowLeft") show(cur - 1); if (e.key === "ArrowRight") show(cur + 1); });
+let tx = 0; lb.addEventListener("touchstart", e => tx = e.touches[0].clientX, {passive:true});
+lb.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) show(cur + (d < 0 ? 1 : -1)); });
+</script>
+</body>
+</html>
