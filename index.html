@@ -43,8 +43,8 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 h2{font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;font-weight:600;margin:0;text-wrap:balance}
 .mut{color:var(--mut)}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--ink);color:#0a0a0a;font-weight:600;text-decoration:none;border:0;font:600 15px "Inter Tight",sans-serif;cursor:pointer;transition:background .25s,transform .25s}
-.btn:hover{background:var(--gold);transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--gold);color:#031116;font-weight:600;text-decoration:none;border:0;font:600 15px "Inter Tight",sans-serif;cursor:pointer;transition:background .25s,transform .25s}
+.btn:hover{background:#7fdcf2;transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px #ffffff40}
 .btn.ghost:hover{background:#ffffff14}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -123,6 +123,7 @@ body.home .top>a{opacity:0;pointer-events:none}
 .hl p{margin:14px 0 0;font:400 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#c3cdd2}
 .hr{position:absolute;right:max(2.5vw,16px);top:27%;transform:translateY(-50%);z-index:10;max-width:250px;font-size:clamp(17px,1.4vw,21px);line-height:1.2;letter-spacing:-.02em;font-weight:500;margin:0}
 .hr a{display:block;width:fit-content;margin-top:16px;font-size:15px;color:var(--gold);letter-spacing:0;text-decoration:none;border-bottom:1px solid #45cbea55;padding-bottom:2px;transition:border-color .3s}.hr a:hover{border-color:var(--gold)}
+.hr{max-width:300px}.hsub{margin:12px 0 0;font-size:14px;line-height:1.45;color:#b9c4c9;font-weight:400;letter-spacing:0}.hcta{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.hcta .btn{display:inline-flex;padding-bottom:0;min-height:42px;padding:0 18px;font-size:14px;width:auto;margin:0;border:0;color:#031116}.hr .hcta a.btn{background:var(--gold);color:#031116!important;text-shadow:none;margin-top:0!important;padding:0 18px!important;font-size:14px!important;box-shadow:0 8px 30px #45cbea40}.hr .hcta a.btn.ghost{background:#0a0a0acc;color:var(--ink)!important;box-shadow:inset 0 0 0 1px #ffffff40}
 .hl,.hr{opacity:0;animation:fade 1s .3s forwards}
 @keyframes fade{to{opacity:1}}
 @media(max-width:860px){.plane{width:60vw;top:36%}.top>svg{visibility:hidden}.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(#0a0a0a 55%,transparent);z-index:5;pointer-events:none}.hl{z-index:10}.top{z-index:11}.hl{top:62px;transform:none}.hl svg{width:132px}.hr{top:150px;bottom:auto;transform:none;left:max(2.5vw,16px);right:max(2.5vw,16px);max-width:none!important;font-size:17px!important;text-shadow:0 2px 20px #000}.plane{top:42%!important}.hl::before,.hr::before{display:none}.stage{-webkit-mask:linear-gradient(#000 0,#000 82%,#0000 94%)!important;mask:linear-gradient(#000 0,#000 82%,#0000 94%)!important}.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,#030507d9);z-index:5;pointer-events:none}}
@@ -131,7 +132,7 @@ body.home .top>a{opacity:0;pointer-events:none}
   <canvas id="bh" aria-hidden="true"></canvas>
   <div class="stage" id="stage"><div class="plane" id="plane"></div></div>
   <div class="hl"><div><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">BMJ</span><svg viewBox="0 0 1480 440" aria-hidden="true"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg></div><p>LANDING PAGES · WEBS · APPS</p></div>
-  <div class="hr"><h1 style="font:inherit;margin:0;letter-spacing:inherit">Webs, sistemas a medida y automatización con IA para vender y operar mejor.</h1></div>
+  <div class="hr"><h1 style="font:inherit;margin:0;letter-spacing:inherit">Webs hechas para <span style="color:var(--gold)">negocios de Arequipa</span>.</h1><p class="hsub">Portafolio de BMJ: clínicas, talleres, restaurantes, hospedajes y más. Mira cómo podría verse la tuya.</p><div class="hcta"><a class="btn" href="#trabajos" data-go="trabajos">Ver trabajos</a><a class="btn ghost" id="hwa" href="https://wa.me/51917850516?text=Hola%20Mateo%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar." target="_blank" rel="noopener">Escríbeme</a></div></div>
   <div class="nav-ar" aria-hidden="true"><i>‹</i><i>›</i></div>
   <div class="cap" id="cap" role="button" tabindex="0" style="cursor:pointer;z-index:13;pointer-events:auto"><b id="capt"></b><span id="capk"></span></div>
 </header>
@@ -185,7 +186,7 @@ body.home .top>a{opacity:0;pointer-events:none}
 <style>
 .sxh{padding:clamp(110px,14vh,160px) 0 40px}
 .sytag{display:inline-flex;align-items:center;gap:10px;font:500 12px "JetBrains Mono",monospace;letter-spacing:.22em;color:var(--mut);padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);background:#ffffff06;margin-bottom:22px}
-.sytag::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30}
+.sytag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
 .syt{font-size:clamp(46px,8.4vw,124px);line-height:.9;letter-spacing:-.045em;font-weight:700;margin:0}
 .syt em{font-style:normal;color:#87939a}
 .syt span{color:var(--gold)}
@@ -233,7 +234,7 @@ body.home .top>a{opacity:0;pointer-events:none}
 .xrail{position:absolute;right:max(5vw,20px);top:clamp(58px,9.5vh,96px);display:flex;gap:6px;z-index:3;padding:6px;border-radius:999px;background:#ffffff08;box-shadow:inset 0 0 0 1px var(--line)}
 .xrail button{font:500 12px "Inter Tight",sans-serif;color:var(--mut);padding:7px 12px;border-radius:999px;background:none;border:0;cursor:pointer;transition:.3s}
 .xrail button.on{background:var(--ink);color:#0a0a0a}
-.xbar{position:absolute;left:0;top:0;height:2px;background:#ff3b30;z-index:5;width:0}
+.xbar{position:absolute;left:0;top:0;height:2px;background:var(--gold);z-index:5;width:0}
 .sxe{padding:70px 0 90px;border-top:1px solid var(--line)}
 .sxe .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .sxe h3{margin:0;font-size:clamp(28px,3.4vw,48px);letter-spacing:-.03em;line-height:1}
@@ -817,12 +818,6 @@ footer{padding:40px max(5vw,16px) 32px;border-top:1px solid var(--line)}
 // ====== CONFIGURA AQUÍ ======
 const WHATSAPP = '51917850516';           // tu número con código de país, sin + ni espacios
 const PROJECTS = [                        // img = captura; pc/mov = archivo de la web (vista computadora / celular)
-  {t:'Llantería y taller',k:'Landing',y:2026,d:'Landing para una llantería: llantas por tipo de vehículo, marcas, servicios de taller, sedes y cotización por WhatsApp.',c:['#7a1216','#e01b22'],img:'assets/llanteria.jpg',pc:'webs/llanteria-pc.html',pcw:1280,mov:'webs/llanteria-movil.html'},
-  {t:'Colegio',k:'Landing',y:2026,d:'Landing para un colegio: niveles, pilares, por qué elegirnos, ubicación y pedido de informes por WhatsApp.',c:['#14213d','#DC2F21'],img:'assets/colegio.jpg',pc:'webs/colegio-pc.html',pcw:1440,mov:'webs/colegio-movil.html'},
-  {t:'Radiadores industriales',k:'Web',y:2026,d:'Web corporativa industrial: servicios, galería, sectores, clientes y formulario de cotización.',c:['#5a1d06','#FC4805'],img:'assets/radiadores.jpg',pc:'webs/radiadores-pc.html',pcw:1440,mov:''},
-  {t:'Tienda de ropa infantil',k:'Web',y:2026,d:'Tienda de ropa para niños con pasarela de prendas animada, ventana de detalle con colores y tallas, bolsa de compras y pedido por WhatsApp.',c:['#f6f4ef','#e0786a'],img:'assets/kids.jpg',pc:'webs/kids/index.html',pcw:1440,mov:'webs/kids/index.html'},
-  {t:'Transporte de carga',k:'Landing',y:2026,d:'Landing para una empresa de transporte de carga pesada: tipos de carga, rutas, flota y cotización por WhatsApp.',c:['#0b0b0c','#e01b22'],img:'assets/carga.jpg',pc:'webs/carga/index.html',pcw:1440,mov:'webs/carga/index.html'},
-  {t:'Restaurante',k:'Web',y:2026,d:'Web para restaurante con carrusel giratorio de platos, comanda que se imprime en vivo, carta por categorías, reservas y pedido por WhatsApp.',c:['#f1efec','#c2410c'],img:'assets/restaurante.jpg',pc:'webs/restaurante/index.html',pcw:1440,mov:'webs/restaurante/index.html'},
   {t:'Clínica dental',k:'Landing',y:2026,d:'Landing para una clínica dental: tratamientos, el equipo, la clínica y reserva de cita por WhatsApp.',c:['#f7f8fb','#1f3a8a'],img:'assets/demo-multidentis.jpg',pc:'webs/demos/multidentis/index.html',pcw:1440,mov:'webs/demos/multidentis/index.html'},
   {t:'Lodge en el Colca',k:'Landing',y:2026,d:'Landing para un lodge en el Valle del Colca: habitaciones, fotos, ubicación y reserva directa por WhatsApp, sin comisiones.',c:['#faf7f1','#8a5a2b'],img:'assets/demo-qopuy.jpg',pc:'webs/demos/qopuy/index.html',pcw:1440,mov:'webs/demos/qopuy/index.html'},
   {t:'Taller de mecánica general',k:'Landing',y:2026,d:'Landing para un taller mecánico: servicios, por qué elegirnos, sedes y reserva de cita por WhatsApp.',c:['#0c0c0e','#e11d2a'],img:'assets/demo-premiumautomotriz.jpg',pc:'webs/demos/premiumautomotriz/index.html',pcw:1440,mov:'webs/demos/premiumautomotriz/index.html'},
@@ -842,6 +837,12 @@ const PROJECTS = [                        // img = captura; pc/mov = archivo de 
   {t:'Casa vivencial',k:'Landing',y:2026,d:'Landing para una casa vivencial en el Colca: habitaciones, la casa, fotos y reserva directa por WhatsApp.',c:['#faf6f0','#9b2c22'],img:'assets/demo-yuraqqaqa.jpg',pc:'webs/demos/yuraqqaqa/index.html',pcw:1440,mov:'webs/demos/yuraqqaqa/index.html'},
   {t:'Taller de mecánica y planchado',k:'Landing',y:2026,d:'Landing para un taller: diagnóstico, mecánica, planchado y pintura, trabajos realizados y reserva de cita por WhatsApp.',c:['#f4f5f7','#1d4ed8'],img:'assets/demo-amkmotors.jpg',pc:'webs/demos/amkmotors/index.html',pcw:1440,mov:'webs/demos/amkmotors/index.html'},
   {t:'Mayorista',k:'Landing',y:2026,d:'Landing para un mayorista: productos por docena, cómo comprar, pedidos online y ubicación.',c:['#fffdf7','#e3121b'],img:'assets/demo-inversionesdylan.jpg',pc:'webs/demos/inversionesdylan/index.html',pcw:1440,mov:'webs/demos/inversionesdylan/index.html'},
+  {t:'Llantería y taller',k:'Landing',y:2026,d:'Landing para una llantería: llantas por tipo de vehículo, marcas, servicios de taller, sedes y cotización por WhatsApp.',c:['#7a1216','#e01b22'],img:'assets/llanteria.jpg',pc:'webs/llanteria-pc.html',pcw:1280,mov:'webs/llanteria-movil.html'},
+  {t:'Colegio',k:'Landing',y:2026,d:'Landing para un colegio: niveles, pilares, por qué elegirnos, ubicación y pedido de informes por WhatsApp.',c:['#14213d','#DC2F21'],img:'assets/colegio.jpg',pc:'webs/colegio-pc.html',pcw:1440,mov:'webs/colegio-movil.html'},
+  {t:'Radiadores industriales',k:'Web',y:2026,d:'Web corporativa industrial: servicios, galería, sectores, clientes y formulario de cotización.',c:['#5a1d06','#FC4805'],img:'assets/radiadores.jpg',pc:'webs/radiadores-pc.html',pcw:1440,mov:''},
+  {t:'Tienda de ropa infantil',k:'Web',y:2026,d:'Tienda de ropa para niños con pasarela de prendas animada, ventana de detalle con colores y tallas, bolsa de compras y pedido por WhatsApp.',c:['#f6f4ef','#e0786a'],img:'assets/kids.jpg',pc:'webs/kids/index.html',pcw:1440,mov:'webs/kids/index.html'},
+  {t:'Transporte de carga',k:'Landing',y:2026,d:'Landing para una empresa de transporte de carga pesada: tipos de carga, rutas, flota y cotización por WhatsApp.',c:['#0b0b0c','#e01b22'],img:'assets/carga.jpg',pc:'webs/carga/index.html',pcw:1440,mov:'webs/carga/index.html'},
+  {t:'Restaurante',k:'Web',y:2026,d:'Web para restaurante con carrusel giratorio de platos, comanda que se imprime en vivo, carta por categorías, reservas y pedido por WhatsApp.',c:['#f1efec','#c2410c'],img:'assets/restaurante.jpg',pc:'webs/restaurante/index.html',pcw:1440,mov:'webs/restaurante/index.html'},
 ];
 const SERVICES = [
   {t:'Marca e identidad',d:'Logo, colores, tipografía y tono. La base para que tu empresa se reconozca en todo lo que hace.',i:['Identidad visual','Manual de marca','Piezas para redes']},
@@ -1079,7 +1080,7 @@ go(location.hash.slice(1)||'inicio');
 .ck.on{display:block;animation:fade .4s forwards}
 .ck p{margin:0 0 14px;color:#cdd6da}.ck a{color:var(--gold)}
 .ck .b{display:flex;gap:8px;flex-wrap:wrap}.ck .btn{min-height:40px;font-size:14px;padding:0 16px}
-@media(max-width:860px){.ck{left:12px;right:12px;max-width:none;bottom:150px}}
+@media(max-width:860px){.ck{left:12px;right:12px;max-width:none;bottom:84px;padding:12px 14px;font-size:12.5px}.ck p{margin:0 0 10px}.ck .btn{min-height:34px;font-size:13px;padding:0 14px}}
 </style>
 <div class="ck" id="ck" role="dialog" aria-label="Aviso de cookies">
   <p>Usamos cookies de Google Analytics solo para saber cuántas personas visitan la web y qué trabajos les interesan. Nada de publicidad. <a href="/privacidad.html#cookies">Más info</a></p>
@@ -1106,6 +1107,72 @@ const GA_ID='G-HSQXF5BW8B';
   document.addEventListener('click',e=>{const c=e.target.closest('[data-cookies]');if(c){e.preventDefault();ask();return}
     const a=e.target.closest('a[href*="wa.me"]');if(a)bmjTrack('contact_whatsapp',{origen:a.id||a.className||'link'})},true);
   const c=get();if(c==='si')load();else if(c!=='no')setTimeout(ask,1500);
+})();
+</script>
+<!-- ===== Entrada cinematográfica ===== -->
+<style>
+#cine{position:fixed;inset:0;z-index:400;background:#000;overflow:hidden;color:#fff;cursor:pointer;transition:opacity .9s ease,visibility .9s}
+#cine.out{opacity:0;visibility:hidden;pointer-events:none}
+#cine .ph{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;transform:scale(1.18);filter:saturate(1.1) contrast(1.08) brightness(.62)}
+#cine .ph.on{opacity:1;animation:kb 2.2s cubic-bezier(.2,.6,.2,1) forwards}
+@keyframes kb{from{transform:scale(1.18) translate3d(1.5%,1%,0)}to{transform:scale(1.04) translate3d(-1%,-.5%,0)}}
+#cine::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 35%,#000c 100%),linear-gradient(transparent 55%,#000a)}
+#cine::after{content:"";position:absolute;inset:-50%;z-index:3;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .5s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-2%)}}
+#cine .bar{position:absolute;left:0;right:0;height:0;background:#000;z-index:4;transition:height 1s cubic-bezier(.7,0,.2,1)}
+#cine .bar.t{top:0}#cine .bar.b{bottom:0}
+#cine.lb .bar{height:9vh}
+#cine .tx{position:absolute;left:0;right:0;top:50%;z-index:5;transform:translateY(-50%);text-align:center;padding:0 6vw;font:700 clamp(40px,8.4vw,132px)/.98 "Inter Tight",system-ui,sans-serif;letter-spacing:-.045em;text-shadow:0 10px 60px #000}
+#cine .tx span{display:block;opacity:0;transform:translateY(.25em);filter:blur(10px);transition:opacity .55s,transform .7s cubic-bezier(.2,.7,.2,1),filter .55s}
+#cine .tx span.on{opacity:1;transform:none;filter:none}
+#cine .tx em{font-style:normal;color:#45cbea}
+#cine .tx small{display:block;margin-top:.9em;font:500 clamp(11px,1vw,13px) "JetBrains Mono",monospace;letter-spacing:.34em;color:#c3cdd2;text-transform:uppercase}
+#cine .lg{position:absolute;left:50%;top:50%;z-index:5;width:min(46vw,420px);transform:translate(-50%,-50%) scale(.92);opacity:0;fill:#fff;transition:opacity .6s,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+#cine .lg.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#cine .fl{position:absolute;inset:0;z-index:6;background:#fff;opacity:0;pointer-events:none}
+#cine .fl.on{animation:fl .5s ease-out}
+@keyframes fl{0%{opacity:.55}100%{opacity:0}}
+#cine .sk{position:absolute;right:max(3vw,16px);bottom:calc(9vh + 16px);z-index:7;font:500 12px "JetBrains Mono",monospace;letter-spacing:.2em;color:#ffffffaa;background:none;border:1px solid #ffffff40;border-radius:999px;padding:9px 14px;cursor:pointer}
+#cine .sk:hover{color:#fff;border-color:#45cbea}
+#cine .cap2{position:absolute;left:max(3vw,16px);bottom:calc(9vh + 20px);z-index:7;font:500 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#ffffff99;text-transform:uppercase;transition:opacity .4s}
+@media(prefers-reduced-motion:reduce){#cine{display:none}}
+</style>
+<div id="cine" aria-hidden="true">
+  <div class="ph" data-s="webs/demos/qopuy/img/hero.webp" data-c="Lodge · Valle del Colca"></div>
+  <div class="ph" data-s="webs/demos/lacasita/img/hero.webp" data-c="Cevichería · Cayma"></div>
+  <div class="ph" data-s="webs/demos/muebleart/img/hero.webp" data-c="Muebles a medida · Arequipa"></div>
+  <div class="ph" data-s="webs/demos/amarebakery/img/hero.webp" data-c="Pastelería · Arequipa"></div>
+  <div class="ph" data-s="webs/demos/terraalta/img/hero.webp" data-c="Hospedaje · Yanque"></div>
+  <div class="bar t"></div><div class="bar b"></div>
+  <div class="tx"><span>Cada negocio</span><span>tiene una historia.</span><span><em>Hagamos que se vea.</em><small>Webs para negocios de Arequipa</small></span></div>
+  <svg class="lg" viewBox="0 0 1480 440"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg>
+  <div class="fl"></div>
+  <span class="cap2"></span>
+  <button class="sk" type="button">SALTAR ›</button>
+</div>
+<script>
+(()=>{const c=document.getElementById('cine');if(!c)return;
+ const home=!location.hash||location.hash==='#inicio';
+ if(!home||matchMedia('(prefers-reduced-motion:reduce)').matches){c.remove();return}
+ document.documentElement.style.overflow='hidden';
+ const ph=[...c.querySelectorAll('.ph')],tx=[...c.querySelectorAll('.tx span')],lg=c.querySelector('.lg'),fl=c.querySelector('.fl'),cap=c.querySelector('.cap2');
+ let done=false,T=[];const at=(ms,f)=>T.push(setTimeout(f,ms));
+ const show=i=>{ph.forEach((p,k)=>{p.classList.toggle('on',k===i)});cap.textContent=ph[i].dataset.c;fl.classList.remove('on');void fl.offsetWidth;fl.classList.add('on')};
+ const end=()=>{if(done)return;done=true;T.forEach(clearTimeout);c.classList.add('out');document.documentElement.style.overflow='';setTimeout(()=>c.remove(),1000)};
+ const go=()=>{
+  at(80,()=>c.classList.add('lb'));
+  at(250,()=>{show(0);tx[0].classList.add('on')});
+  at(1350,()=>{show(1);tx[1].classList.add('on')});
+  at(2450,()=>show(2));
+  at(3050,()=>{show(3);tx[2].classList.add('on')});
+  at(3650,()=>show(4));
+  at(4500,()=>{tx.forEach(s=>s.classList.remove('on'));ph.forEach(p=>p.style.transition='opacity .6s');ph[4].style.opacity='.25';cap.style.opacity=0;lg.classList.add('on')});
+  at(5700,end)};
+ // precarga: arranca cuando la 1.ª foto está lista (máx. 1,5 s de espera)
+ let n=0;const ready=()=>{if(++n===1)go()};
+ ph.forEach((p,i)=>{const im=new Image();im.onload=()=>{p.style.backgroundImage=`url(${p.dataset.s})`;if(i===0)ready()};im.src=p.dataset.s});
+ setTimeout(ready,1500);
+ c.addEventListener('click',end);addEventListener('keydown',end,{once:true});addEventListener('wheel',end,{once:true,passive:true});addEventListener('touchmove',end,{once:true,passive:true});
 })();
 </script>
 </body>
