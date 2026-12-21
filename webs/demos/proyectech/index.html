@@ -13,7 +13,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/cocina-isla-cuarzo.webp" media="(max-width: 800px)">
 <link rel="preload" as="image" href="img/hero-cocina-isla.webp" media="(min-width: 801px)">
 <style>
@@ -24,8 +24,8 @@
   --wa:#25d366;
   --r:14px;
   --pad:clamp(20px,5vw,64px);
-  --serif:"Cormorant Garamond",Georgia,serif;
-  --sans:"Montserrat",system-ui,-apple-system,Segoe UI,sans-serif;
+  --serif:"Bodoni Moda",Georgia,serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,Segoe UI,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -184,6 +184,26 @@ footer{border-top:1px solid var(--line);padding:56px 0 110px;color:var(--stone);
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.hero picture img{animation:none}html{scroll-behavior:auto}}
 </style>
+<style id="cine">
+/* Entrada cinematográfica BMJ */
+body::before{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;background:linear-gradient(#000,#000) top/100% 50% no-repeat,linear-gradient(#000,#000) bottom/100% 50% no-repeat;animation:cineBars 1.5s cubic-bezier(.75,0,.2,1) .2s both}
+@keyframes cineBars{to{background-size:100% 0,100% 0}}
+.hero{color:#fff}
+.hero::before{background:radial-gradient(130% 95% at 50% 40%,rgba(0,0,0,0) 35%,rgba(0,0,0,.6) 100%),linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.08) 30%,rgba(0,0,0,.35) 60%,rgba(0,0,0,.9) 100%),linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 70%)!important}
+.top:not(.on) .brand,.top:not(.on) .nav{color:#fff!important}
+.hero h1{color:#fff;text-shadow:0 6px 40px rgba(0,0,0,.5)}
+.hero .lead{color:rgba(255,255,255,.88)!important}
+.hero .eyebrow{color:#fff!important}
+.hero .btn-ghost{color:#fff!important;border-color:rgba(255,255,255,.5)!important}
+.hero .chips,.hero .chips *{color:rgba(255,255,255,.86)!important}
+.hero-bg img,.hero picture img{animation:cineZoom 18s cubic-bezier(.15,.6,.2,1) both!important;transform-origin:55% 45%}
+@keyframes cineZoom{0%{transform:scale(1.25);filter:brightness(.15) saturate(.5) blur(6px)}18%{filter:brightness(1) saturate(1.08) blur(0)}100%{transform:scale(1.03);filter:brightness(1) saturate(1.08)}}
+.hero .wrap>*{animation:cineUp 1.2s cubic-bezier(.2,.75,.2,1) both}
+.hero .wrap>*:nth-child(1){animation-delay:1.1s}.hero .wrap>*:nth-child(2){animation-delay:1.3s}.hero .wrap>*:nth-child(3){animation-delay:1.55s}.hero .wrap>*:nth-child(4){animation-delay:1.75s}.hero .wrap>*:nth-child(n+5){animation-delay:1.95s}
+@keyframes cineUp{from{opacity:0;transform:translateY(40px);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){body::before{display:none}.hero-bg img,.hero picture img,.hero .wrap>*{animation:none!important}}
+</style>
+<style id="tipo">h1,h2{font-family:var(--serif)!important;font-weight:500!important;letter-spacing:-.01em}</style>
 </head>
 <body>
 

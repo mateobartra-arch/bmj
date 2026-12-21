@@ -13,10 +13,10 @@
 <meta property="og:locale" content="es_PE">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300..800&family=Hanken+Grotesk:wght@300..700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/hero.webp">
 <style>
-:root{--bg:#0f0d0b;--bg2:#17140f;--ink:#f6f1ea;--mute:#b3a99b;--acc:#c8a46a;--acc2:#e8d5b0;--on-acc:#1a140c;--line:rgba(255,240,220,.1);--card:#1a1612;--r:4px;--head:"Playfair Display",Georgia,serif;--body:"Manrope",system-ui,sans-serif;--pad:clamp(20px,5vw,64px);--max:1180px}
+:root{--bg:#0f0d0b;--bg2:#17140f;--ink:#f6f1ea;--mute:#b3a99b;--acc:#c8a46a;--acc2:#e8d5b0;--on-acc:#1a140c;--line:rgba(255,240,220,.1);--card:#1a1612;--r:4px;--head:"Unbounded",Georgia,serif;--body:"Hanken Grotesk",system-ui,sans-serif;--pad:clamp(20px,5vw,64px);--max:1180px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:16px;overflow-x:hidden}
@@ -139,6 +139,25 @@ footer a:hover{color:var(--acc)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 .hero h1 em,h2 em{color:#e1c38c}.eyebrow{color:#d9b57a}
+</style>
+<style id="cine">
+/* Entrada cinematográfica BMJ */
+body::before{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;background:linear-gradient(#000,#000) top/100% 50% no-repeat,linear-gradient(#000,#000) bottom/100% 50% no-repeat;animation:cineBars 1.5s cubic-bezier(.75,0,.2,1) .2s both}
+@keyframes cineBars{to{background-size:100% 0,100% 0}}
+.hero{color:#fff}
+.hero::before{background:radial-gradient(130% 95% at 50% 40%,rgba(0,0,0,0) 35%,rgba(0,0,0,.6) 100%),linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.08) 30%,rgba(0,0,0,.35) 60%,rgba(0,0,0,.9) 100%),linear-gradient(90deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 70%)!important}
+.top:not(.on) .brand,.top:not(.on) .nav{color:#fff!important}
+.hero h1{color:#fff;text-shadow:0 6px 40px rgba(0,0,0,.5)}
+.hero .lead{color:rgba(255,255,255,.88)!important}
+.hero .eyebrow{color:#fff!important}
+.hero .btn-ghost{color:#fff!important;border-color:rgba(255,255,255,.5)!important}
+.hero .chips,.hero .chips *{color:rgba(255,255,255,.86)!important}
+.hero-bg img,.hero picture img{animation:cineZoom 18s cubic-bezier(.15,.6,.2,1) both!important;transform-origin:55% 45%}
+@keyframes cineZoom{0%{transform:scale(1.25);filter:brightness(.15) saturate(.5) blur(6px)}18%{filter:brightness(1) saturate(1.08) blur(0)}100%{transform:scale(1.03);filter:brightness(1) saturate(1.08)}}
+.hero .wrap>*{animation:cineUp 1.2s cubic-bezier(.2,.75,.2,1) both}
+.hero .wrap>*:nth-child(1){animation-delay:1.1s}.hero .wrap>*:nth-child(2){animation-delay:1.3s}.hero .wrap>*:nth-child(3){animation-delay:1.55s}.hero .wrap>*:nth-child(4){animation-delay:1.75s}.hero .wrap>*:nth-child(n+5){animation-delay:1.95s}
+@keyframes cineUp{from{opacity:0;transform:translateY(40px);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+@media(prefers-reduced-motion:reduce){body::before{display:none}.hero-bg img,.hero picture img,.hero .wrap>*{animation:none!important}}
 </style>
 </head>
 <body>
