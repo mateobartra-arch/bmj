@@ -13,7 +13,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300..700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/cocina-isla-cuarzo.webp" media="(max-width: 800px)">
 <link rel="preload" as="image" href="img/hero-cocina-isla.webp" media="(min-width: 801px)">
 <style>
@@ -24,8 +24,8 @@
   --wa:#25d366;
   --r:14px;
   --pad:clamp(20px,5vw,64px);
-  --serif:"Cormorant Garamond",Georgia,serif;
-  --sans:"Montserrat",system-ui,-apple-system,Segoe UI,sans-serif;
+  --serif:"Bodoni Moda",Georgia,serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,Segoe UI,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -203,6 +203,7 @@ body::before{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;
 @keyframes cineUp{from{opacity:0;transform:translateY(40px);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
 @media(prefers-reduced-motion:reduce){body::before{display:none}.hero-bg img,.hero picture img,.hero .wrap>*{animation:none!important}}
 </style>
+<style id="tipo">h1,h2{font-family:var(--serif)!important;font-weight:500!important;letter-spacing:-.01em}</style>
 </head>
 <body>
 
