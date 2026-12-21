@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><body><p id="s">Cargando videos BMJ...</p><script>
+const names=['Restaurante','Transporte','Colegio','TiendaRopa','Industrial'];
+const base='https://raw.githubusercontent.com/mateobartra-arch/bmj/claude/project-thread-pq2seb/redes/';
+(async()=>{for(const n of names){const r=await fetch(base+n+'.mp4');const buf=await r.arrayBuffer();window.opener.postMessage({bmjVideo:1,name:n,buf},'https://www.facebook.com',[buf]);document.getElementById('s').textContent+=' '+n;}
+document.getElementById('s').textContent+=' LISTO';})().catch(e=>document.getElementById('s').textContent='ERROR '+e);
+</script></body></html>
