@@ -43,8 +43,8 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 h2{font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;font-weight:600;margin:0;text-wrap:balance}
 .mut{color:var(--mut)}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--ink);color:#0a0a0a;font-weight:600;text-decoration:none;border:0;font:600 15px "Inter Tight",sans-serif;cursor:pointer;transition:background .25s,transform .25s}
-.btn:hover{background:var(--gold);transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;background:var(--gold);color:#031116;font-weight:600;text-decoration:none;border:0;font:600 15px "Inter Tight",sans-serif;cursor:pointer;transition:background .25s,transform .25s}
+.btn:hover{background:#7fdcf2;transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px #ffffff40}
 .btn.ghost:hover{background:#ffffff14}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -123,6 +123,7 @@ body.home .top>a{opacity:0;pointer-events:none}
 .hl p{margin:14px 0 0;font:400 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#c3cdd2}
 .hr{position:absolute;right:max(2.5vw,16px);top:27%;transform:translateY(-50%);z-index:10;max-width:250px;font-size:clamp(17px,1.4vw,21px);line-height:1.2;letter-spacing:-.02em;font-weight:500;margin:0}
 .hr a{display:block;width:fit-content;margin-top:16px;font-size:15px;color:var(--gold);letter-spacing:0;text-decoration:none;border-bottom:1px solid #45cbea55;padding-bottom:2px;transition:border-color .3s}.hr a:hover{border-color:var(--gold)}
+.hr{max-width:300px}.hsub{margin:12px 0 0;font-size:14px;line-height:1.45;color:#b9c4c9;font-weight:400;letter-spacing:0}.hcta{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.hcta .btn{display:inline-flex;padding-bottom:0;min-height:42px;padding:0 18px;font-size:14px;width:auto;margin:0;border:0;color:#031116}.hr .hcta a.btn{background:var(--gold);color:#031116!important;text-shadow:none;margin-top:0!important;padding:0 18px!important;font-size:14px!important;box-shadow:0 8px 30px #45cbea40}.hr .hcta a.btn.ghost{background:#0a0a0acc;color:var(--ink)!important;box-shadow:inset 0 0 0 1px #ffffff40}
 .hl,.hr{opacity:0;animation:fade 1s .3s forwards}
 @keyframes fade{to{opacity:1}}
 @media(max-width:860px){.plane{width:60vw;top:36%}.top>svg{visibility:hidden}.hero::before{content:"";position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(#0a0a0a 55%,transparent);z-index:5;pointer-events:none}.hl{z-index:10}.top{z-index:11}.hl{top:62px;transform:none}.hl svg{width:132px}.hr{top:150px;bottom:auto;transform:none;left:max(2.5vw,16px);right:max(2.5vw,16px);max-width:none!important;font-size:17px!important;text-shadow:0 2px 20px #000}.plane{top:42%!important}.hl::before,.hr::before{display:none}.stage{-webkit-mask:linear-gradient(#000 0,#000 82%,#0000 94%)!important;mask:linear-gradient(#000 0,#000 82%,#0000 94%)!important}.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,#030507d9);z-index:5;pointer-events:none}}
@@ -131,7 +132,7 @@ body.home .top>a{opacity:0;pointer-events:none}
   <canvas id="bh" aria-hidden="true"></canvas>
   <div class="stage" id="stage"><div class="plane" id="plane"></div></div>
   <div class="hl"><div><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">BMJ</span><svg viewBox="0 0 1480 440" aria-hidden="true"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg></div><p>LANDING PAGES · WEBS · APPS</p></div>
-  <div class="hr"><h1 style="font:inherit;margin:0;letter-spacing:inherit">Webs, sistemas a medida y automatización con IA para vender y operar mejor.</h1></div>
+  <div class="hr"><h1 style="font:inherit;margin:0;letter-spacing:inherit">Tu negocio con <span style="color:var(--gold)">página web propia</span>, lista en 3 días.</h1><p class="hsub">Webs, sistemas a medida y automatización con IA. Arequipa, desde S/ 120.</p><div class="hcta"><a class="btn" id="hwa" href="https://wa.me/51917850516?text=Hola%20BMJ%2C%20quiero%20una%20web%20para%20mi%20negocio." target="_blank" rel="noopener">Quiero mi web</a><a class="btn ghost" href="#trabajos" data-go="trabajos">Ver trabajos</a></div></div>
   <div class="nav-ar" aria-hidden="true"><i>‹</i><i>›</i></div>
   <div class="cap" id="cap" role="button" tabindex="0" style="cursor:pointer;z-index:13;pointer-events:auto"><b id="capt"></b><span id="capk"></span></div>
 </header>
@@ -185,7 +186,7 @@ body.home .top>a{opacity:0;pointer-events:none}
 <style>
 .sxh{padding:clamp(110px,14vh,160px) 0 40px}
 .sytag{display:inline-flex;align-items:center;gap:10px;font:500 12px "JetBrains Mono",monospace;letter-spacing:.22em;color:var(--mut);padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);background:#ffffff06;margin-bottom:22px}
-.sytag::before{content:"";width:7px;height:7px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30}
+.sytag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
 .syt{font-size:clamp(46px,8.4vw,124px);line-height:.9;letter-spacing:-.045em;font-weight:700;margin:0}
 .syt em{font-style:normal;color:#87939a}
 .syt span{color:var(--gold)}
@@ -233,7 +234,7 @@ body.home .top>a{opacity:0;pointer-events:none}
 .xrail{position:absolute;right:max(5vw,20px);top:clamp(58px,9.5vh,96px);display:flex;gap:6px;z-index:3;padding:6px;border-radius:999px;background:#ffffff08;box-shadow:inset 0 0 0 1px var(--line)}
 .xrail button{font:500 12px "Inter Tight",sans-serif;color:var(--mut);padding:7px 12px;border-radius:999px;background:none;border:0;cursor:pointer;transition:.3s}
 .xrail button.on{background:var(--ink);color:#0a0a0a}
-.xbar{position:absolute;left:0;top:0;height:2px;background:#ff3b30;z-index:5;width:0}
+.xbar{position:absolute;left:0;top:0;height:2px;background:var(--gold);z-index:5;width:0}
 .sxe{padding:70px 0 90px;border-top:1px solid var(--line)}
 .sxe .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .sxe h3{margin:0;font-size:clamp(28px,3.4vw,48px);letter-spacing:-.03em;line-height:1}
@@ -1079,7 +1080,7 @@ go(location.hash.slice(1)||'inicio');
 .ck.on{display:block;animation:fade .4s forwards}
 .ck p{margin:0 0 14px;color:#cdd6da}.ck a{color:var(--gold)}
 .ck .b{display:flex;gap:8px;flex-wrap:wrap}.ck .btn{min-height:40px;font-size:14px;padding:0 16px}
-@media(max-width:860px){.ck{left:12px;right:12px;max-width:none;bottom:150px}}
+@media(max-width:860px){.ck{left:12px;right:12px;max-width:none;bottom:84px;padding:12px 14px;font-size:12.5px}.ck p{margin:0 0 10px}.ck .btn{min-height:34px;font-size:13px;padding:0 14px}}
 </style>
 <div class="ck" id="ck" role="dialog" aria-label="Aviso de cookies">
   <p>Usamos cookies de Google Analytics solo para saber cuántas personas visitan la web y qué trabajos les interesan. Nada de publicidad. <a href="/privacidad.html#cookies">Más info</a></p>
