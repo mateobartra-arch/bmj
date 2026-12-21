@@ -1135,7 +1135,7 @@ const GA_ID='G-HSQXF5BW8B';
 #cine .sk{position:absolute;right:max(3vw,16px);bottom:calc(9vh + 16px);z-index:7;font:500 12px "JetBrains Mono",monospace;letter-spacing:.2em;color:#ffffffaa;background:none;border:1px solid #ffffff40;border-radius:999px;padding:9px 14px;cursor:pointer}
 #cine .sk:hover{color:#fff;border-color:#45cbea}
 #cine .cap2{position:absolute;left:max(3vw,16px);bottom:calc(9vh + 20px);z-index:7;font:500 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#ffffff99;text-transform:uppercase;transition:opacity .4s}
-@media(prefers-reduced-motion:reduce){#cine{display:none}}
+@media(prefers-reduced-motion:reduce){#cine .ph.on{animation:none;transform:scale(1.04)}#cine::after{animation:none}}
 </style>
 <div id="cine" aria-hidden="true">
   <div class="ph" data-s="webs/demos/qopuy/img/hero.webp" data-c="Lodge · Valle del Colca"></div>
@@ -1153,7 +1153,7 @@ const GA_ID='G-HSQXF5BW8B';
 <script>
 (()=>{const c=document.getElementById('cine');if(!c)return;
  const home=!location.hash||location.hash==='#inicio';
- if(!home||matchMedia('(prefers-reduced-motion:reduce)').matches){c.remove();return}
+ if(!home){c.remove();return}
  document.documentElement.style.overflow='hidden';
  const ph=[...c.querySelectorAll('.ph')],tx=[...c.querySelectorAll('.tx span')],lg=c.querySelector('.lg'),fl=c.querySelector('.fl'),cap=c.querySelector('.cap2');
  let done=false,T=[];const at=(ms,f)=>T.push(setTimeout(f,ms));
