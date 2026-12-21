@@ -1109,5 +1109,71 @@ const GA_ID='G-HSQXF5BW8B';
   const c=get();if(c==='si')load();else if(c!=='no')setTimeout(ask,1500);
 })();
 </script>
+<!-- ===== Entrada cinematográfica ===== -->
+<style>
+#cine{position:fixed;inset:0;z-index:400;background:#000;overflow:hidden;color:#fff;cursor:pointer;transition:opacity .9s ease,visibility .9s}
+#cine.out{opacity:0;visibility:hidden;pointer-events:none}
+#cine .ph{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;transform:scale(1.18);filter:saturate(1.1) contrast(1.08) brightness(.62)}
+#cine .ph.on{opacity:1;animation:kb 2.2s cubic-bezier(.2,.6,.2,1) forwards}
+@keyframes kb{from{transform:scale(1.18) translate3d(1.5%,1%,0)}to{transform:scale(1.04) translate3d(-1%,-.5%,0)}}
+#cine::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 35%,#000c 100%),linear-gradient(transparent 55%,#000a)}
+#cine::after{content:"";position:absolute;inset:-50%;z-index:3;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .5s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-2%)}}
+#cine .bar{position:absolute;left:0;right:0;height:0;background:#000;z-index:4;transition:height 1s cubic-bezier(.7,0,.2,1)}
+#cine .bar.t{top:0}#cine .bar.b{bottom:0}
+#cine.lb .bar{height:9vh}
+#cine .tx{position:absolute;left:0;right:0;top:50%;z-index:5;transform:translateY(-50%);text-align:center;padding:0 6vw;font:700 clamp(40px,8.4vw,132px)/.98 "Inter Tight",system-ui,sans-serif;letter-spacing:-.045em;text-shadow:0 10px 60px #000}
+#cine .tx span{display:block;opacity:0;transform:translateY(.25em);filter:blur(10px);transition:opacity .55s,transform .7s cubic-bezier(.2,.7,.2,1),filter .55s}
+#cine .tx span.on{opacity:1;transform:none;filter:none}
+#cine .tx em{font-style:normal;color:#45cbea}
+#cine .tx small{display:block;margin-top:.9em;font:500 clamp(11px,1vw,13px) "JetBrains Mono",monospace;letter-spacing:.34em;color:#c3cdd2;text-transform:uppercase}
+#cine .lg{position:absolute;left:50%;top:50%;z-index:5;width:min(46vw,420px);transform:translate(-50%,-50%) scale(.92);opacity:0;fill:#fff;transition:opacity .6s,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+#cine .lg.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#cine .fl{position:absolute;inset:0;z-index:6;background:#fff;opacity:0;pointer-events:none}
+#cine .fl.on{animation:fl .5s ease-out}
+@keyframes fl{0%{opacity:.55}100%{opacity:0}}
+#cine .sk{position:absolute;right:max(3vw,16px);bottom:calc(9vh + 16px);z-index:7;font:500 12px "JetBrains Mono",monospace;letter-spacing:.2em;color:#ffffffaa;background:none;border:1px solid #ffffff40;border-radius:999px;padding:9px 14px;cursor:pointer}
+#cine .sk:hover{color:#fff;border-color:#45cbea}
+#cine .cap2{position:absolute;left:max(3vw,16px);bottom:calc(9vh + 20px);z-index:7;font:500 11px "JetBrains Mono",monospace;letter-spacing:.24em;color:#ffffff99;text-transform:uppercase;transition:opacity .4s}
+@media(prefers-reduced-motion:reduce){#cine{display:none}}
+</style>
+<div id="cine" aria-hidden="true">
+  <div class="ph" data-s="webs/demos/qopuy/img/hero.webp" data-c="Lodge · Valle del Colca"></div>
+  <div class="ph" data-s="webs/demos/lacasita/img/hero.webp" data-c="Cevichería · Cayma"></div>
+  <div class="ph" data-s="webs/demos/muebleart/img/hero.webp" data-c="Muebles a medida · Arequipa"></div>
+  <div class="ph" data-s="webs/demos/amarebakery/img/hero.webp" data-c="Pastelería · Arequipa"></div>
+  <div class="ph" data-s="webs/demos/terraalta/img/hero.webp" data-c="Hospedaje · Yanque"></div>
+  <div class="bar t"></div><div class="bar b"></div>
+  <div class="tx"><span>Cada negocio</span><span>tiene una historia.</span><span><em>Hagamos que se vea.</em><small>Webs para negocios de Arequipa</small></span></div>
+  <svg class="lg" viewBox="0 0 1480 440"><rect width="110" height="440" rx="20"/><path d="M150 0h70a105 105 0 0 1 0 210h-70zM150 240h90a100 100 0 0 1 0 200h-90z"/><rect x="492" width="110" height="440" rx="20"/><path d="M655 0h190L750 284z"/><rect x="898" width="110" height="440" rx="20"/><rect x="1374" width="106" height="252" rx="20"/><path d="M1163 282h317a158.5 158.5 0 0 1-317 0z"/></svg>
+  <div class="fl"></div>
+  <span class="cap2"></span>
+  <button class="sk" type="button">SALTAR ›</button>
+</div>
+<script>
+(()=>{const c=document.getElementById('cine');if(!c)return;
+ const home=!location.hash||location.hash==='#inicio';
+ if(!home||matchMedia('(prefers-reduced-motion:reduce)').matches){c.remove();return}
+ document.documentElement.style.overflow='hidden';
+ const ph=[...c.querySelectorAll('.ph')],tx=[...c.querySelectorAll('.tx span')],lg=c.querySelector('.lg'),fl=c.querySelector('.fl'),cap=c.querySelector('.cap2');
+ let done=false,T=[];const at=(ms,f)=>T.push(setTimeout(f,ms));
+ const show=i=>{ph.forEach((p,k)=>{p.classList.toggle('on',k===i)});cap.textContent=ph[i].dataset.c;fl.classList.remove('on');void fl.offsetWidth;fl.classList.add('on')};
+ const end=()=>{if(done)return;done=true;T.forEach(clearTimeout);c.classList.add('out');document.documentElement.style.overflow='';setTimeout(()=>c.remove(),1000)};
+ const go=()=>{
+  at(80,()=>c.classList.add('lb'));
+  at(250,()=>{show(0);tx[0].classList.add('on')});
+  at(1350,()=>{show(1);tx[1].classList.add('on')});
+  at(2450,()=>show(2));
+  at(3050,()=>{show(3);tx[2].classList.add('on')});
+  at(3650,()=>show(4));
+  at(4500,()=>{tx.forEach(s=>s.classList.remove('on'));ph.forEach(p=>p.style.transition='opacity .6s');ph[4].style.opacity='.25';cap.style.opacity=0;lg.classList.add('on')});
+  at(5700,end)};
+ // precarga: arranca cuando la 1.ª foto está lista (máx. 1,5 s de espera)
+ let n=0;const ready=()=>{if(++n===1)go()};
+ ph.forEach((p,i)=>{const im=new Image();im.onload=()=>{p.style.backgroundImage=`url(${p.dataset.s})`;if(i===0)ready()};im.src=p.dataset.s});
+ setTimeout(ready,1500);
+ c.addEventListener('click',end);addEventListener('keydown',end,{once:true});addEventListener('wheel',end,{once:true,passive:true});addEventListener('touchmove',end,{once:true,passive:true});
+})();
+</script>
 </body>
 </html>
