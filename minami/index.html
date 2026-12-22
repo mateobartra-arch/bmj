@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minami Cargo | Solución logística integral</title>
+<meta name="description" content="Minami Cargo: solución logística integral con cortineros, plataformas y una línea de furgones 100% eléctricos de 2 toneladas. Afíliate y maneja en tus horas libres.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f1f42">
+<meta property="og:title" content="Minami Cargo | Solución logística integral">
+<meta property="og:description" content="Cortineros, plataformas y furgones 100% eléctricos. Afíliate y maneja en tus horas libres.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="preload" as="image" href="img/portada.webp" media="(min-width: 761px)" type="image/webp">
+<link rel="preload" as="image" href="img/portada-m.webp" media="(max-width: 760px)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="sol-clip"><circle cx="50" cy="50" r="50"/></clipPath>
+    <symbol id="sol" viewBox="0 0 100 100">
+      <g clip-path="url(#sol-clip)" fill="currentColor">
+        <rect x="0" y="0" width="100" height="59"/>
+        <rect x="0" y="65" width="100" height="7"/>
+        <rect x="0" y="78" width="100" height="7"/>
+        <rect x="0" y="91" width="100" height="9"/>
+      </g>
+    </symbol>
+    <symbol id="minami" viewBox="0 0 514 100">
+      <g fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="10,90 49,10 62,38"/>
+        <polyline points="45,90 82,10 121,90"/>
+        <line x1="148" y1="10" x2="148" y2="90"/>
+        <polyline points="183,90 183,10 234,90 234,10"/>
+        <polygon points="299,10 264,90 334,90"/>
+        <polyline points="364,90 403,10 416,38"/>
+        <polyline points="399,90 436,10 475,90"/>
+        <line x1="503" y1="10" x2="503" y2="90"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="cortina" aria-hidden="true">
+  <div class="cortina-marca">
+    <svg class="cortina-sol"><use href="#sol"/></svg>
+    <svg class="cortina-nombre"><use href="#minami"/></svg>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="marca" href="#inicio" aria-label="Minami Cargo, inicio">
+    <svg class="marca-sol"><use href="#sol"/></svg>
+    <span class="marca-txt">
+      <svg class="marca-nombre"><use href="#minami"/></svg>
+      <span class="marca-cargo">CARGO</span>
+    </span>
+  </a>
+  <nav class="nav-links" id="menu">
+    <a href="#ruta">Servicios</a>
+    <a href="#electrica">Línea eléctrica</a>
+    <a href="#conduce">Maneja con Minami</a>
+    <a href="#pasos">Cómo funciona</a>
+    <a href="#contacto" class="btn btn-rojo nav-cta" data-tab="conductor">Quiero afiliarme</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+<section class="portada" id="inicio">
+  <video class="portada-video" id="portadaVideo" muted loop playsinline preload="none" poster="img/portada.webp" aria-label="Furgón eléctrico de Minami Cargo avanzando por la ciudad al amanecer"></video>
+  <div class="portada-velo"></div>
+  <div class="portada-txt">
+    <p class="sobre sube" style="--d:0"><i class="punto"></i>Solución logística integral</p>
+    <h1>
+      <span class="linea"><span style="--d:1">Movemos</span></span>
+      <span class="linea"><span style="--d:2">tu carga.</span></span>
+      <span class="linea"><span style="--d:3"><em>Y el futuro.</em></span></span>
+    </h1>
+    <p class="bajada sube" style="--d:5">Logística integral con <strong>cortineros y plataformas</strong>, y una nueva línea de <strong>furgones 100% eléctricos</strong> que conducen personas afiliadas en su tiempo libre.</p>
+    <div class="portada-btns sube" style="--d:6">
+      <a href="#contacto" class="btn btn-rojo" data-tab="empresa">Cotizar un envío</a>
+      <a href="#conduce" class="btn btn-claro">Maneja en tus horas libres</a>
+    </div>
+  </div>
+  <a class="baja sube" style="--d:8" href="#caminos" aria-label="Bajar"><span></span>Desliza</a>
+</section>
+
+<div class="cinta" aria-hidden="true">
+  <div class="cinta-pista">
+    <span>Solución logística integral</span><i></i><span>Cortineros</span><i></i><span>Plataformas</span><i></i><span>Furgones 100% eléctricos</span><i></i><span>Tú eliges tus horas</span><i></i>
+    <span>Solución logística integral</span><i></i><span>Cortineros</span><i></i><span>Plataformas</span><i></i><span>Furgones 100% eléctricos</span><i></i><span>Tú eliges tus horas</span><i></i>
+  </div>
+</div>
+
+<!-- DOS CAMINOS -->
+<section class="caminos" id="caminos">
+  <a class="camino" href="#ruta">
+    <img src="img/almacen.webp" alt="" loading="lazy" width="1344" height="756">
+    <div class="camino-txt">
+      <span class="camino-num">Línea 01</span>
+      <h2>Logística<br>integral</h2>
+      <p>Cortineros y plataformas para mover la carga de tu empresa, de punta a punta.</p>
+      <span class="flecha">Ver servicios</span>
+    </div>
+  </a>
+  <a class="camino" href="#electrica">
+    <img src="img/noche.webp" alt="" loading="lazy" width="1344" height="756" style="object-position:75% 50%">
+    <div class="camino-txt">
+      <span class="camino-num">Línea 02</span>
+      <h2>Reparto<br>eléctrico</h2>
+      <p>Furgones 100% eléctricos de 2 toneladas, conducidos por afiliados en su tiempo libre.</p>
+      <span class="flecha">Conocer la línea eléctrica</span>
+    </div>
+  </a>
+</section>
+
+<!-- SERVICIOS -->
+<section class="ruta" id="ruta" aria-label="Servicios de logística integral">
+  <div class="ruta-fija">
+    <div class="ruta-fotos">
+      <img class="activa" src="img/almacen.webp" alt="Camión cortinero de Minami Cargo cargando pallets en un centro de distribución" width="1344" height="756" style="object-position:62% 50%">
+      <img src="img/plataforma.webp" alt="Camión plataforma de Minami Cargo con maquinaria en carretera" loading="lazy" width="1344" height="756" style="object-position:70% 50%">
+      <img src="img/reparto.webp" alt="Furgón eléctrico de Minami Cargo durante una entrega" loading="lazy" width="1344" height="756" style="object-position:62% 50%">
+      <img src="img/noche.webp" alt="Unidad de Minami Cargo circulando de noche por la ciudad" loading="lazy" width="1344" height="756" style="object-position:72% 50%">
+    </div>
+    <div class="ruta-velo"></div>
+    <p class="ruta-titulo"><span>Logística integral</span></p>
+    <div class="ruta-textos">
+      <article class="activa">
+        <span class="hora">01</span>
+        <h2>Transporte con cortinero</h2>
+        <p>Carga y descarga lateral rápida para mercadería paletizada. Tu producto viaja cubierto y sale del almacén sin demoras.</p>
+        <span class="chip">Cortinero</span>
+      </article>
+      <article>
+        <span class="hora">02</span>
+        <h2>Transporte con plataforma</h2>
+        <p>Para lo que no entra en una caja: maquinaria, materiales, estructuras y carga voluminosa, bien asegurada.</p>
+        <span class="chip">Plataforma</span>
+      </article>
+      <article>
+        <span class="hora">03</span>
+        <h2>Reparto con furgón eléctrico</h2>
+        <p>Distribución urbana y última milla en furgones de 2 toneladas. Carga cerrada, varias entregas por ruta y cero humo.</p>
+        <span class="chip chip-verde">100% eléctrico</span>
+      </article>
+      <article>
+        <span class="hora">04</span>
+        <h2>Una sola coordinación</h2>
+        <p>Planificamos rutas, asignamos la unidad correcta para cada carga y te informamos cada entrega. Tú hablas con un solo aliado.</p>
+        <span class="chip">De punta a punta</span>
+      </article>
+    </div>
+    <ol class="ruta-marcas" aria-hidden="true"><li class="activa"></li><li></li><li></li><li></li></ol>
+  </div>
+</section>
+
+<!-- CIFRAS -->
+<section class="cifras">
+  <svg class="cifras-sol" aria-hidden="true"><use href="#sol"/></svg>
+  <ul>
+    <li class="ver"><b><span data-cuenta="2">0</span></b><span>líneas de negocio</span></li>
+    <li class="ver"><b><span data-cuenta="3">0</span></b><span>tipos de unidad: cortinero, plataforma y furgón</span></li>
+    <li class="ver"><b><span data-cuenta="2">0</span> t</b><span>de carga por furgón eléctrico</span></li>
+    <li class="ver"><b><span data-cuenta="100">0</span>%</b><span>eléctrica la línea de reparto</span></li>
+  </ul>
+</section>
+
+<!-- LÍNEA ELÉCTRICA -->
+<section class="electrica" id="electrica">
+  <div class="electrica-foto">
+    <img src="img/enchufe.webp" alt="Conexión del cargador a un furgón eléctrico de Minami Cargo" loading="lazy" width="1344" height="756">
+  </div>
+  <div class="electrica-txt">
+    <p class="sobre ver"><i class="punto"></i>Línea eléctrica</p>
+    <h2 class="ver">Tu carga llega.<br><em>El humo no.</em></h2>
+    <p class="intro ver">Una flota de furgones 100% eléctricos de 2 toneladas para el reparto en ciudad. Salen de base con la batería llena y los conducen personas afiliadas a Minami.</p>
+    <ul class="ventajas">
+      <li class="ver"><b>Cero emisiones en ruta</b><span>Tu marca reparte sin contaminar la ciudad.</span></li>
+      <li class="ver"><b>Silencioso</b><span>Entregas temprano o de noche sin molestar a nadie.</span></li>
+      <li class="ver"><b>Menor costo por kilómetro</b><span>La electricidad rinde más que el combustible.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONDUCE -->
+<section class="conduce" id="conduce">
+  <img class="conduce-foto" src="img/retrato.webp" alt="Conductor afiliado junto a su furgón eléctrico de Minami Cargo" loading="lazy" width="1344" height="756">
+  <div class="conduce-velo"></div>
+  <div class="conduce-txt">
+    <p class="sobre ver"><i class="punto"></i>Maneja con Minami</p>
+    <h2 class="ver">Tú pones<br>las horas.<br><em>Nosotros<br>el camión.</em></h2>
+  </div>
+  <div class="conduce-caja ver">
+    <p>Hay quienes quieren trabajar solo en sus días libres o unas horas al día para generar un ingreso extra. Si te afilias y cumples los requisitos, te asignamos un furgón eléctrico para hacer entregas.</p>
+    <ul class="conduce-lista">
+      <li>No necesitas vehículo propio</li>
+      <li>Eliges los días y turnos que puedes</li>
+      <li>Te capacitamos antes de tu primera ruta</li>
+      <li>El furgón te espera cargado y con la ruta lista</li>
+    </ul>
+    <a href="#contacto" class="btn btn-rojo btn-ancho" data-tab="conductor">Postular ahora</a>
+  </div>
+</section>
+
+<!-- PASOS -->
+<section class="pasos" id="pasos">
+  <div class="dentro">
+    <div class="cabecera ver">
+      <p class="sobre"><i class="punto"></i>Cómo funciona</p>
+      <h2>De postulante a conductor<br>en 4 pasos</h2>
+    </div>
+    <ol class="pasos-lista" id="pasosLista">
+      <li class="ver"><span class="paso-n">01</span><h3>Postula</h3><p>Déjanos tus datos y cuéntanos qué días y horas tienes libres.</p></li>
+      <li class="ver"><span class="paso-n">02</span><h3>Validamos</h3><p>Revisamos tus documentos y que cumplas los requisitos.</p></li>
+      <li class="ver"><span class="paso-n">03</span><h3>Te capacitas</h3><p>Aprendes a manejar el furgón eléctrico y nuestro proceso de entrega.</p></li>
+      <li class="ver"><span class="paso-n">04</span><h3>Sales a ruta</h3><p>Te asignamos un furgón, haces las entregas y generas tu ingreso.</p></li>
+    </ol>
+
+    <div class="requisitos">
+      <div class="req-col ver">
+        <h3>Requisitos para afiliarte</h3>
+        <ul class="req">
+          <li>Ser mayor de edad y tener DNI vigente</li>
+          <li>Licencia de conducir vigente, de la categoría que exige el vehículo</li>
+          <li>Récord de conductor sin faltas graves</li>
+          <li>Antecedentes policiales y penales limpios</li>
+          <li>Celular con internet para recibir tus rutas</li>
+          <li>Aprobar la capacitación de Minami Cargo</li>
+        </ul>
+        <p class="nota">Lista referencial. Al postular te confirmamos los requisitos completos.</p>
+      </div>
+      <div class="req-col req-faq ver">
+        <h3>Preguntas frecuentes</h3>
+        <details><summary>¿Puedo trabajar solo los fines de semana?</summary><p>Sí. Tú indicas tu disponibilidad y te asignamos rutas dentro de esos días y horarios.</p></details>
+        <details><summary>¿Necesito tener camión?</summary><p>No. El furgón eléctrico lo pone Minami Cargo.</p></details>
+        <details><summary>Nunca manejé un vehículo eléctrico, ¿puedo postular?</summary><p>Sí. La capacitación incluye el manejo del furgón eléctrico. Es más sencillo que uno a combustible.</p></details>
+        <details><summary>¿Qué voy a repartir?</summary><p>Productos variados de las empresas que atendemos: paquetes, cajas y mercadería en general.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <svg class="contacto-sol" aria-hidden="true"><use href="#sol"/></svg>
+  <div class="contacto-txt ver">
+    <p class="sobre"><i class="punto"></i>Contacto</p>
+    <h2>Hablemos<br>hoy</h2>
+    <p class="intro">Elige tu caso, completa los datos y te respondemos por WhatsApp.</p>
+  </div>
+  <div class="form-caja ver">
+    <div class="tabs" role="tablist">
+      <button class="tab activo" role="tab" aria-selected="true" data-tab="conductor">Quiero manejar</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="empresa">Soy empresa</button>
+    </div>
+
+    <form id="formConductor" class="form">
+      <label>Nombre y apellido<input name="nombre" required autocomplete="name"></label>
+      <label>Distrito o ciudad<input name="zona" required></label>
+      <label>Categoría de tu licencia
+        <select name="licencia" required>
+          <option value="">Selecciona</option>
+          <option>A-I</option><option>A-IIa</option><option>A-IIb</option><option>A-IIIa</option><option>A-IIIb</option><option>A-IIIc</option><option>Aún no tengo</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>¿Qué días puedes?</legend>
+        <div class="dias">
+          <label><input type="checkbox" name="dia" value="Lun"><span>L</span></label>
+          <label><input type="checkbox" name="dia" value="Mar"><span>M</span></label>
+          <label><input type="checkbox" name="dia" value="Mié"><span>X</span></label>
+          <label><input type="checkbox" name="dia" value="Jue"><span>J</span></label>
+          <label><input type="checkbox" name="dia" value="Vie"><span>V</span></label>
+          <label><input type="checkbox" name="dia" value="Sáb"><span>S</span></label>
+          <label><input type="checkbox" name="dia" value="Dom"><span>D</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>¿En qué turno?</legend>
+        <div class="turnos">
+          <label><input type="radio" name="turno" value="Mañana" checked><span>Mañana</span></label>
+          <label><input type="radio" name="turno" value="Tarde"><span>Tarde</span></label>
+          <label><input type="radio" name="turno" value="Noche"><span>Noche</span></label>
+          <label><input type="radio" name="turno" value="Me acomodo"><span>Me acomodo</span></label>
+        </div>
+      </fieldset>
+      <button class="btn btn-rojo btn-ancho" type="submit">Enviar mi postulación por WhatsApp</button>
+    </form>
+
+    <form id="formEmpresa" class="form" hidden>
+      <label>Tu nombre<input name="nombre" required autocomplete="name"></label>
+      <label>Empresa<input name="empresa" required autocomplete="organization"></label>
+      <label>¿Qué servicio necesitas?
+        <select name="servicio" required>
+          <option>Logística integral</option>
+          <option>Transporte con cortinero</option>
+          <option>Transporte con plataforma</option>
+          <option>Reparto con furgón eléctrico de 2 toneladas</option>
+        </select>
+      </label>
+      <label>¿Qué necesitas mover y hacia dónde?<textarea name="detalle" rows="3" required></textarea></label>
+      <button class="btn btn-rojo btn-ancho" type="submit">Pedir cotización por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <a class="marca" href="#inicio" aria-label="Minami Cargo">
+    <svg class="marca-sol"><use href="#sol"/></svg>
+    <span class="marca-txt">
+      <svg class="marca-nombre"><use href="#minami"/></svg>
+      <span class="marca-cargo">CARGO</span>
+    </span>
+  </a>
+  <p>Solución logística integral.</p>
+  <p class="pie-bmj">Sitio de muestra. Diseño web: <a href="https://www.bmj.com.pe" target="_blank" rel="noopener">BMJ Solutions</a></p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
