@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Precios de páginas web desde S/ 120 | BMJ, Arequipa</title>
-<meta name="description" content="Página web para tu negocio desde S/ 120, con el primer año incluido. Ves tu demo gratis antes de pagar, y pagas la mitad al iniciar y la mitad al entregar.">
+<title>Páginas web en Arequipa desde S/ 120 | Precios BMJ</title>
+<meta name="description" content="Página web para tu negocio en Arequipa desde S/ 120, con el primer año incluido. Ves tu demo gratis antes de pagar, y pagas la mitad al iniciar y la mitad al entregar.">
 <link rel="canonical" href="https://www.bmj.com.pe/precios.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_PE">
 <meta property="og:url" content="https://www.bmj.com.pe/precios.html">
 <meta property="og:title" content="Tu página web desde S/ 120 | BMJ">
 <meta property="og:description" content="Primero ves tu demo gratis. Después decides.">
-<meta property="og:image" content="https://www.bmj.com.pe/assets/og.jpg">
+<meta property="og:image" content="https://www.bmj.com.pe/assets/og-portafolio.jpg">
 <meta name="theme-color" content="#45cbea">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -123,6 +123,10 @@ function up(){
     l.querySelector('.go').href='https://wa.me/51917850516?text='+encodeURIComponent(m)});
 }
 n.addEventListener('input',up);up();
+// Analytics solo si la persona ya aceptó las cookies en la portada
+try{if(localStorage.getItem('bmj_consent')==='si'){const id='G-HSQXF5BW8B';window.dataLayer=[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id);
+  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);
+  document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me"]');if(!a)return;const l=a.closest('li');gtag('event','contact_whatsapp',{origen:l?'precios '+l.dataset.d:'precios'})},true)}}catch(e){}
 </script>
 </body>
 </html>
