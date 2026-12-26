@@ -1,0 +1,48 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,400&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box}
+html,body{width:100vw;height:100vh;overflow:hidden;background:#06100c;font-family:Inter,sans-serif;color:#f6efe0}
+.photo{position:absolute;right:0;top:0;bottom:0;width:64vw;background:url(https://images.pexels.com/photos/724375/pexels-photo-724375.jpeg?auto=compress&w=1600) center 35%/cover}
+.fade{position:absolute;inset:0;background:linear-gradient(90deg,#06100c 0%,#06100c 36%,rgba(6,16,12,.85) 44%,rgba(6,16,12,.45) 54%,rgba(6,16,12,.08) 70%,rgba(6,16,12,0) 100%),radial-gradient(ellipse at 20% 50%,rgba(176,30,40,.25),transparent 60%)}
+svg.lights{position:absolute;left:0;top:0;width:100vw;height:22vh;z-index:4}
+.snow{position:absolute;border-radius:50%;background:#fff;z-index:3}
+.left{position:absolute;left:5vw;top:0;bottom:0;width:46vw;display:flex;flex-direction:column;justify-content:center;z-index:5}
+.logo{font-weight:800;letter-spacing:.5em;font-size:1.1vw;opacity:.9;margin-bottom:2.4vh}
+.logo span{font-weight:400;letter-spacing:.3em;font-size:.65vw;opacity:.6;margin-left:1vw}
+h1{font-family:Fraunces,serif;font-weight:600;font-size:7vw;line-height:.92;letter-spacing:-.02em}
+h1 .r{color:#e0394a}
+h1 i{font-weight:400;color:#f2c25b}
+.sub{margin-top:2.6vh;font-family:Fraunces,serif;font-style:italic;font-size:1.75vw;line-height:1.3;max-width:40vw}
+.sub b{font-style:normal;font-family:Inter;font-weight:800;color:#f2c25b}
+.cta{margin-top:3.6vh;display:flex;gap:1vw}
+.pill{background:#c8202f;color:#fff;font-weight:800;font-size:1vw;padding:1.3vh 1.4vw;border-radius:99px;box-shadow:0 0 30px rgba(200,32,47,.5)}
+.pill2{background:#f2c25b;color:#111;font-weight:800;font-size:1vw;padding:1.3vh 1.4vw;border-radius:99px}
+.cards{position:absolute;left:41vw;bottom:6vh;z-index:6;display:flex;gap:1.2vw}
+.card{width:15vw;aspect-ratio:4/3;border-radius:.6vw;overflow:hidden;background-size:cover;background-position:top center;box-shadow:0 20px 50px rgba(0,0,0,.8),0 0 0 2px rgba(242,194,91,.7)}
+.card:nth-child(1){transform:rotate(-5deg)} .card:nth-child(2){transform:rotate(3deg) translateY(-2vh)} .card:nth-child(3){transform:rotate(-2deg)}
+.foot{position:absolute;left:5vw;bottom:4vh;font-size:.9vw;letter-spacing:.06em;color:#d8ccb4;z-index:5}
+.foot b{color:#fff}
+</style></head><body>
+<div class="photo"></div><div class="fade"></div>
+<svg class="lights" viewBox="0 0 1000 140" preserveAspectRatio="none" id="lt"></svg>
+<div id="sn"></div>
+<div class="left">
+ <div class="logo">B M J<span>WEBS · LANDING PAGES · APPS</span></div>
+ <h1><span class="r">Empieza</span><br><i>el 2027</i> ✨</h1>
+ <p class="sub">¿Te gusta algún diseño, o varios?<br><b>Te armo tu web personalizada</b>.<br>Tu negocio en internet desde enero.</p>
+ <div class="cta"><span class="pill">Demo gratis · WhatsApp 917 850 516</span><span class="pill2">www.bmj.com.pe</span></div>
+</div>
+<div class="cards">
+ <div class="card" style="background-image:url(https://raw.githubusercontent.com/mateobartra-arch/bmj/main/assets/demo-amarebakery.jpg)"></div>
+ <div class="card" style="background-image:url(https://raw.githubusercontent.com/mateobartra-arch/bmj/main/assets/demo-terraalta.jpg)"></div>
+ <div class="card" style="background-image:url(https://raw.githubusercontent.com/mateobartra-arch/bmj/main/assets/demo-imperiumfitness.jpg)"></div>
+</div>
+<div class="foot">Gracias por acompañarnos este 2026 · <b>BMJ Solutions</b> · Arequipa</div>
+<script>
+const lt=document.getElementById('lt');let h='';const cols=['#ff4d5e','#ffd166','#4ade80','#60a5fa','#fff3c4'];
+[[0,1000,20,70],[0,1000,-10,110]].forEach(([a,b,y0,sag],w)=>{let p='M0 '+(y0+10);const pts=[];for(let x=0;x<=1000;x+=10){const t=x/1000;const y=y0+10+sag*4*t*(1-t)*(1+.25*Math.sin(t*12+w));p+=` L${x} ${y}`;if(x%40==20)pts.push([x,y]);}
+h+=`<path d="${p}" stroke="#1b2a20" stroke-width="2" fill="none"/>`;pts.forEach((q,i)=>{const c=cols[(i+w)%5];h+=`<circle cx="${q[0]}" cy="${q[1]+7}" r="9" fill="${c}" opacity=".35" filter="url(#g)"/><ellipse cx="${q[0]}" cy="${q[1]+7}" rx="3.2" ry="5" fill="${c}"/>`})});
+lt.innerHTML='<defs><filter id="g" x="-2" y="-2" width="5" height="5"><feGaussianBlur stdDeviation="4"/></filter></defs>'+h;
+const sn=document.getElementById('sn');for(let i=0;i<90;i++){const e=document.createElement('div');e.className='snow';const s=2+Math.random()*5;e.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}vw;top:${Math.random()*100}vh;opacity:${.25+Math.random()*.6};filter:blur(${Math.random()*1.5}px)`;sn.appendChild(e)}
+</script></body></html>
