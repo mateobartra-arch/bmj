@@ -9,7 +9,9 @@
 <meta name="theme-color" content="#faf6f0">
 <meta property="og:title" content="Cumbre Colca Lodge · Hospedaje en Yanque, Valle del Colca">
 <meta property="og:description" content="Lodge en Av. Principal 123, Yanque, Valle del Colca. Habitaciones cómodas, desayuno incluido, wifi y estacionamiento. Reserva directo por WhatsApp.">
-<meta property="og:image" content="img/portada.webp">
+<meta property="og:image" content="https://www.bmj.com.pe/webs/demos/terraalta/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_PE">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -160,6 +162,25 @@ body::before{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;
 @media(prefers-reduced-motion:reduce){body::before{display:none}.hero-bg img,.hero picture img,.hero .wrap>*{animation:none!important}}
 </style>
 <style id="tipo">h1,h2,h3,h4,.brand span{font-weight:400!important;font-synthesis:none}</style>
+<style id="titular">
+.hero .wrap{position:relative;z-index:1}
+.hero h1.tt{max-width:none!important;margin:14px 0 22px;line-height:.9;text-transform:none;letter-spacing:0}
+.tt .s{display:block;font-size:clamp(21px,2.9vw,42px);line-height:1.12;letter-spacing:0;text-shadow:0 2px 24px rgba(0,0,0,.7)}
+.tt .g{display:block;font-size:var(--gs,clamp(64px,12vw,184px));line-height:.86;letter-spacing:-.01em}
+.tt svg{display:block;overflow:visible;height:auto}
+@keyframes ttUp{from{opacity:0;transform:translateY(.4em)}}
+@keyframes ttIn{from{opacity:0}}
+@keyframes ttDraw{from{stroke-dashoffset:var(--dl,1800)}}
+@keyframes ttFill{from{fill-opacity:0}}
+@media(prefers-reduced-motion:reduce){.tt *,.tt *::before,.tt *::after,.ttx,.ttx *{animation:none!important}}
+
+.tt .g{--gs:clamp(60px,10vw,150px);font-style:italic}
+.cielo{position:absolute;left:0;right:0;bottom:50.5%;z-index:-2;text-align:center;font-family:var(--head);font-style:italic;font-size:min(30vw,46svh);line-height:.75;color:#ffe7c7;text-shadow:0 0 80px rgba(255,170,90,.6);animation:asoma 2.8s cubic-bezier(.2,.8,.2,1) 1.4s both}
+.fg{position:absolute;inset:0;z-index:-2;pointer-events:none}
+.fg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+@keyframes asoma{from{transform:translateY(55%);opacity:.2}}
+@media(max-width:800px){.cielo{bottom:62.5%;font-size:31vw}}</style>
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <header class="top" id="top"><div class="wrap">
@@ -170,9 +191,10 @@ body::before{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;
 
 <section class="hero" id="inicio">
 <div class="hero-bg"><picture><source media="(max-width:800px)" srcset="img/portada-m.webp"><img src="img/portada.webp" alt="Cumbre Colca Lodge al atardecer, en Yanque" width="1920" height="1080" fetchpriority="high" decoding="async"></picture></div>
+<div class="ttx cielo" aria-hidden="true">cielo</div><div class="ttx fg"><picture><source media="(max-width:800px)" srcset="img/portada-fg-m.webp"><img src="img/portada-fg.webp" alt="" width="1920" height="1080" decoding="async"></picture></div>
 <div class="wrap">
 <span class="eyebrow">Lodge · Yanque · Valle del Colca</span>
-<h1>Tu casa en <em>el Valle del Colca</em></h1>
+<h1 class="tt"><span class="s">Aquí el cielo queda</span><span class="g">más cerca.</span></h1>
 <p class="lead">Piedra, madera y techos de paja a unas cuadras de la plaza de Yanque. Habitaciones abrigadas, desayuno incluido y vista a las montañas. Reserva directo con nosotros.</p>
 <div class="hero-cta"><a class="btn btn-acc" href="https://wa.me/51999000333?text=Hola%20Cumbre%20Colca%20Lodge%2C%20quiero%20consultar%20disponibilidad." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.96 1.35-.5.05-1.13.07-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>Consultar disponibilidad</a><a class="btn btn-ghost" href="#servicios">Ver habitaciones</a></div>
 <div class="chips"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>5.0</b> en Google</span></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Desayuno</b> incluido</span></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Av. Principal 123, Yanque</span></span></div>
@@ -231,5 +253,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 const lb=document.getElementById('lb'),li=lb.querySelector('img');document.querySelectorAll('[data-full]').forEach(b=>b.onclick=()=>{li.src=b.dataset.full;lb.classList.add('on')});lb.onclick=e=>{if(e.target!==li)lb.classList.remove('on')};
 document.getElementById('q').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);let m="Hola Cumbre Colca Lodge, quiero consultar disponibilidad."+'\n\n*Nombre:* '+d.get('n')+'\n*Habitación:* '+d.get('s');if(d.get('x'))m+='\n*Fechas:* '+d.get('x');if(d.get('m'))m+='\n*Detalle:* '+d.get('m');open('https://wa.me/51999000333?text='+encodeURIComponent(m),'_blank')};})();
 </script>
+<a id="bmj-muestra" href="https://wa.me/51917850516?text=Hola%20Mateo%2C%20vi%20un%20dise%C3%B1o%20de%20muestra%20en%20bmj.com.pe%20y%20quiero%20mi%20web." target="_blank" rel="noopener" style="position:fixed;left:14px;bottom:14px;z-index:9000;display:flex;align-items:center;gap:8px;padding:9px 14px 9px 10px;border-radius:999px;background:rgba(10,10,10,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;font:500 13px/1.2 system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.35),inset 0 0 0 1px rgba(255,255,255,.14)"><b style="background:#45cbea;color:#031116;border-radius:999px;padding:3px 8px;font-weight:800;letter-spacing:.04em">BMJ</b><span><i class="bm1" style="font-style:normal">Diseño de muestra · </i><u style="text-underline-offset:3px">¿Te gusta? Te armo tu web</u></span></a>
+<style>@media(max-width:600px){#bmj-muestra .bm1{display:none}#bmj-muestra{bottom:76px!important}}</style><script>if(window.top!==window.self){var _m=document.getElementById('bmj-muestra');_m&&_m.remove();}</script>
 </body>
 </html>
